@@ -1009,6 +1009,44 @@
     }
    ]
   },
+  "angry-birds": {
+   "id": "angry-birds",
+   "answer": "Angry Birds",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This game was its Finnish studio's 52nd, made when the company was nearing bankruptcy.",
+     "verdict": "ok",
+     "evidence": "Rovio's own history page: '51 games later, near bankruptcy, and in need of a big hit, Rovio develops its 52nd game, Angry Birds, in eight months.' https://www.rovio.com/rovio-history/",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "To promote this game's 2012 space edition, NASA astronaut Don Pettit filmed a physics demo aboard the International Space Station.",
+     "verdict": "ok",
+     "evidence": "NASA astronaut and ISS flight engineer Don Pettit filmed a demo using a bungee cord as a slingshot ('Launching Red Bird into space') to promote Angry Birds Space, due March 22 (2012). https://www.space.com/14843-angry-birds-space-game-astronaut.html",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "A 2016 animated film based on this mobile game cast Jason Sudeikis as its short-tempered hero, Red.",
+     "verdict": "ok",
+     "evidence": "The animated film was released in May 2016; Jason Sudeikis voices Red, 'a red bird with a short temper'. https://en.wikipedia.org/wiki/The_Angry_Birds_Movie",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This 2009 slingshot game from Rovio topped Apple's App Store charts in the UK and the US in early 2010.",
+     "verdict": "ok",
+     "evidence": "Released December 11, 2009; it 'became the top-selling paid application on Apple's UK App Store in February 2010' and 'reached the top spot on the US App Store a few weeks later'. https://en.wikipedia.org/wiki/Angry_Birds_(video_game)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "animal-crossing": {
    "id": "animal-crossing",
    "answer": "Animal Crossing",
@@ -1200,6 +1238,14 @@
      "evidence": "Born from sea foam; birth 'generally said to have been near the island of Cyprus'. https://en.wikipedia.org/wiki/Aphrodite",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 3,
+     "text": "This goddess hid the baby Adonis in a chest and left him with Persephone, then fought her for him until Zeus split his year into thirds.",
+     "verdict": "ok",
+     "evidence": "Apollodorus, Library 3.14.4: Aphrodite hid the infant Adonis in a chest unknown to the gods and entrusted him to Persephone; Persephone would not give him back, the case was tried before Zeus, and the year was divided into three parts (one by himself, one with Persephone, one with Aphrodite). 'Fought' stands for this dispute; in Hyginus a different judge (Calliope) splits the year in halves, but the clue follows Apollodorus. https://www.theoi.com/Text/Apollodorus3.html",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -1818,6 +1864,24 @@
      "evidence": "Wikipedia: 'avalanches are not triggered by loud sound'; the sound pressure is 'orders of magnitude too small'; cited study rules out shouting. https://en.wikipedia.org/wiki/Avalanche",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 1,
+     "text": "This hazard, reportedly set off by lightning above Wellington, Washington, in 1910, hit two stranded trains and killed 96 people — the deadliest of its kind in US history.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: just after 1 a.m. on March 1, 1910, 'as a result of a lightning strike' during a thunderstorm, a slab broke loose and hit a passenger train and a mail train; 96 people were killed, and it was the deadliest avalanche in US history. https://en.wikipedia.org/wiki/Wellington_avalanche",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Once one of these stops moving, its debris sets almost as hard as concrete, so people buried in it can rarely dig themselves out.",
+     "verdict": "loose",
+     "evidence": "ABC4 Utah: avalanche debris 'settles like concrete' and once buried 'it can be close to impossible to dig yourself out'. Search results quote the Utah Avalanche Center using the same 'like concrete' comparison and noting dense debris is still 60-70 percent air. https://www.abc4.com/news/local-news/what-every-utahn-needs-to-know-about-avalanches/amp/",
+     "problem": "The cited source says debris 'settles like concrete', a simile. 'Sets almost as hard as concrete' turns that into a literal hardness claim, which overstates it: rescuers dig debris out with ordinary shovels. The point that buried people almost never dig themselves out is supported.",
+     "fix": "Once one of these stops moving, its debris packs tight and sets up like concrete, so people buried in it can rarely dig themselves out.",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -2928,6 +2992,14 @@
      "evidence": "Scar where the umbilical cord detached; innie/outie. https://en.wikipedia.org/wiki/Navel",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 2,
+     "text": "Naturalist Philip Henry Gosse's 1857 book, titled with the Greek word for this body part, argued that God made Adam with one even though he was never born.",
+     "verdict": "ok",
+     "evidence": "Wikipedia's Omphalos hypothesis article says Gosse published Omphalos in 1857 and argued God created Adam and Eve 'with fully grown hair, fingernails, and navels', i.e. signs of a development they never went through. Omphalos is the Greek word for navel; Gosse is widely described as an English naturalist. https://en.wikipedia.org/wiki/Omphalos_hypothesis",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -3444,6 +3516,14 @@
      "evidence": "Wikipedia: 'occurred in Europe from 1346 to 1353', killing 'around 30% to 60% of the European population'. https://en.wikipedia.org/wiki/Black_Death",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 1,
+     "text": "During this disaster, Pope Clement VI's physician kept him in his Avignon palace surrounded by fires, believing they would purify the air.",
+     "verdict": "ok",
+     "evidence": "Hektoen International says that in 1348 the pope 'remained in the papal palace, surrounded by fires' that his physician Guy de Chauliac believed would purify the air of the vapours thought to cause the disease (https://hekint.org/2025/12/08/the-popes-and-the-black-death-in-avignon/). Wikipedia's Clement VI article puts it slightly differently: his physicians advised him to surround himself with torches, and he later grew skeptical of the advice. Both support the core claim. https://en.wikipedia.org/wiki/Pope_Clement_VI",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -3968,6 +4048,14 @@
      "evidence": "16 Dec 1773; some in Mohawk costume; three ships, Beaver, Dartmouth and Eleanor. https://en.wikipedia.org/wiki/Boston_Tea_Party",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 4,
+     "text": "In this December 1773 protest against a British tax, colonists, some disguised as Mohawk warriors, dumped 342 chests from three ships into the harbor.",
+     "verdict": "ok",
+     "evidence": "Wikipedia gives the date as December 16, 1773: a protest against the Tea Act and the Townshend tea duty (taxation without representation). Three ships were boarded (Dartmouth, Eleanor, Beaver), and some of the men were disguised as Mohawks (https://en.wikipedia.org/wiki/Boston_Tea_Party). The Massachusetts Historical Society says the men 'dump 342 chests of tea into the sea'. Wikipedia notes that the UK National Archives gives 340, but 342 is the standard US figure. https://www.masshist.org/revolution/teaparty.php",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -4936,6 +5024,14 @@
      "evidence": "Apollodorus and Euripides make it the last labour; Diodorus the eleventh. 'In most tellings' is fair. https://en.wikipedia.org/wiki/Cerberus",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 1,
+     "text": "Ancient writers linked this creature to the poisonous plant aconite, saying the foam it spilled when dragged into daylight either created the plant or poisoned it.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Herodorus of Heraclea and Euphorion said that when Heracles brought Cerberus up, it 'vomited bile' from which aconite grew; Ovid says Cerberus' poison-foam on the shores of Scythia made the aconite plants growing there poisonous. https://en.wikipedia.org/wiki/Cerberus. Encyclopaedia Romana on Ovid: as Hercules drags Cerberus out, the dog's froth lands on the fields and 'these flecks are thought to have taken root', gaining harmful power from the soil, so the foam also creates the plant. https://penelope.uchicago.edu/encyclopaedia_romana/aconite/aconite.html",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -5012,6 +5108,14 @@
      "evidence": "The name is protected in the EU (and by the 1891 Madrid treaty) for wine from the Champagne region in northeast France. https://en.wikipedia.org/wiki/Champagne",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 4,
+     "text": "This sparkling wine from one region of northeast France is the classic drink for New Year's Eve toasts and for spraying from the Formula One podium.",
+     "verdict": "ok",
+     "evidence": "Wikipedia says the Champagne wine region is 'in the northeast of France', about 160 km east of Paris (https://en.wikipedia.org/wiki/Champagne_wine_region). The podium claim is current: Moet & Chandon came back as F1's Official Champagne in 2025 under LVMH's 10-year deal, and the top three drivers and the winning team celebrate with it on the podium. This replaced Ferrari Trento, an Italian sparkling wine used from 2021 to 2024. https://www.formula1.com/en/latest/article/moet-and-chandon-returns-as-the-official-champagne-of-formula-1.5ys8u5lq4Z6eXQRPtCaa5g",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -5830,6 +5934,14 @@
      "evidence": "Wikipedia: first sold in Atlanta in 1886 for five cents a glass; formula moved from a bank vault (86 years) to the Vault of the Secret Formula at World of Coca-Cola, opened 8 Dec 2011. https://en.wikipedia.org/wiki/Coca-Cola https://www.atlantamagazine.com/list/you-asked-we-answered-34-things-you-probably-dont-know-about-atlanta/what-goes-into-protecting-the-coca-cola-formula/",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 3,
+     "text": "Starting in 1931, illustrator Haddon Sundblom painted the warm, plump Santa Claus of this drink's Christmas ads, helping shape how Santa is pictured today.",
+     "verdict": "ok",
+     "evidence": "Coca-Cola says Sundblom's Santa first appeared in its ads in 1931 and that he painted his last version in 1964. It describes 'a warm, friendly, pleasantly plump and human Santa' under the heading 'Coca-Cola Helped Shape the Image of Santa'. The page also notes that Santa already wore red before Sundblom, but the clue does not claim otherwise. https://www.coca-colacompany.com/about-us/history/haddon-sundblom-and-the-coca-cola-santas",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -6182,6 +6294,14 @@
      "evidence": "Wikipedia: Newmark began it in 1995 as an email list of local events in the San Francisco Bay Area. https://en.wikipedia.org/wiki/Craigslist",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 4,
+     "text": "This barebones classified-ads website, named after its founder, began in San Francisco in 1995 as an email to friends about local events.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: 'Craig Newmark began the service in 1995 as an email distribution list to friends, featuring local events in the San Francisco Bay Area.' The list was called Craigslist, and Newmark later registered craigslist.org. https://en.wikipedia.org/wiki/Craigslist",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -7266,6 +7386,14 @@
      "evidence": "Added 'Dr.' because his father wanted him to practice medicine; left Oxford without a degree. He received honorary doctorates later (Dartmouth 1956), but held none when he adopted the name, so the clue is accurate. https://en.wikipedia.org/wiki/Dr._Seuss",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 4,
+     "text": "This children's author wrote The Cat in the Hat, Green Eggs and Ham and How the Grinch Stole Christmas!",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Geisel completed The Cat in the Hat using 236 words from a list, and his later favorites include Green Eggs and Ham (1960) and How the Grinch Stole Christmas! (1957). https://en.wikipedia.org/wiki/Dr._Seuss",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -7580,6 +7708,14 @@
      "evidence": "Gygax and Arneson; Dungeon Master; d20. https://en.wikipedia.org/wiki/Dungeons_%26_Dragons",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 4,
+     "text": "Gary Gygax and Dave Arneson created this tabletop role-playing game, in which one player narrates the adventure and the others roll a 20-sided die.",
+     "verdict": "ok",
+     "evidence": "Wikipedia says the game was 'originally created and designed by Gary Gygax and Dave Arneson', that the Dungeon Master 'serves as referee and storyteller', and that 'a twenty-sided die is used to determine whether a hit is made in combat' (other polyhedral dice are used too, so the d20 is central but not the only die). https://en.wikipedia.org/wiki/Dungeons_%26_Dragons",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -7660,6 +7796,14 @@
      "evidence": "Wikipedia: made by glands in the outer ear canal; swabs push most of the wax farther into the canal. https://en.wikipedia.org/wiki/Earwax",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 4,
+     "text": "Doctors warn that cotton swabs just push this sticky yellowish gunk deeper, and it usually works its way out on its own as you chew and talk.",
+     "verdict": "ok",
+     "evidence": "Wikipedia says 'cotton swabs are not recommended as they push most of the earwax farther into the ear canal', that the canal cleans itself by epithelial migration 'aided by jaw movement', and lists yellowish among earwax colors, with wet earwax being sticky. https://en.wikipedia.org/wiki/Earwax Harvard Health says 'jaw movement from chewing or talking helps propel those secretions through the canal to the ear opening' and that a cotton swab 'tends to push the earwax back into the ear.' https://www.harvardhealth.org/healthy-aging-and-longevity/got-an-ear-full",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -8790,6 +8934,24 @@
      "evidence": "Wikipedia: 'Even identical twins ... do not have identical fingerprints'; loops, whorls, arches. https://en.wikipedia.org/wiki/Fingerprint",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 1,
+     "text": "This body feature can wear away in people taking the cancer drug capecitabine, after the drug leaves the skin of the palms and soles red, swollen and peeling.",
+     "verdict": "loose",
+     "evidence": "CURE: 'the chemotherapy agent capecitabine (Xeloda) can cause fingerprint loss'; about 14% of patients had severe fingerprint quality loss within eight weeks, and 'there was no correlation between HFS and HFSR and fingerprint loss'. https://www.curetoday.com/view/chemotherapy-agent-may-cause-fingerprint-loss-in-patients-with-cancer",
+     "problem": "Capecitabine can cause fingerprint loss, but the clue presents it as following from hand-foot syndrome (red, swollen, peeling palms and soles). Case reports describe that sequence, but a prospective study found 'no correlation between HFS and HFSR and fingerprint loss'. The cause-and-effect link is disputed.",
+     "fix": "This body feature can fade in some people taking the cancer drug capecitabine, a drug that can also leave the skin of the palms and soles red, swollen and peeling.",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Even identical twins don't share these, whose ridges form loops, whorls and arches and can be used to unlock many smartphones.",
+     "verdict": "ok",
+     "evidence": "'Even identical twins (who share their DNA) do not have identical fingerprints'; 'The three basic patterns of fingerprint ridges are the arch, loop, and whorl'; phones such as the iPhone 5S and Galaxy S5 use fingerprint sensors. https://en.wikipedia.org/wiki/Fingerprint",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -9097,6 +9259,44 @@
      "verdict": "ok",
      "evidence": "Wikipedia: the floss dance emote was featured in Fortnite Battle Royale by Epic Games, and 'Flossing became popular in schools due to the popularity of Fortnite.' The Battle Royale article confirms the game is free-to-play with a seasonal Battle Pass. https://en.wikipedia.org/wiki/Floss_(dance)",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "fortune-cookie": {
+   "id": "fortune-cookie",
+   "answer": "Fortune Cookie",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This snack most likely grew out of a Japanese cracker, and the man who ran San Francisco's Japanese Tea Garden is often credited with bringing it to America.",
+     "verdict": "ok",
+     "evidence": "The cookies 'most likely originated from cookies made by Japanese immigrants', with a very similar cookie made in Kyoto; Makoto Hagiwara of the Japanese Tea Garden 'is reported to have been the first person in the U.S. to have served the modern version of the cookie' (https://en.wikipedia.org/wiki/Fortune_cookie). KQED: the Japanese version is the tsujiura senbei cracker, and Hagiwara, who tended the garden, served them with green tea. https://www.kqed.org/news/11742748/unwrapping-the-california-origins-of-the-fortune-cookie",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This snack is barely known in China, yet about three billion of them are made each year, mostly in the United States.",
+     "verdict": "ok",
+     "evidence": "'There are approximately 3 billion fortune cookies made each year globally, the majority of them consumed in the US'; 'most cookies are produced in the United States'; Wonton Food's 1992 attempt to sell them in China failed because they were seen as 'too American'. https://en.wikipedia.org/wiki/Fortune_cookie",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In a 2005 Powerball drawing, 110 people won second prizes with the same numbers, all printed on slips inside these snacks from one factory in Queens, New York.",
+     "verdict": "ok",
+     "evidence": "In the March 30, 2005 drawing, 110 people won second prizes (one plus 'an additional 109') using the same numbers from fortune cookies made by Wonton Food, 'a Queens-based company' (https://www.heraldnet.com/news/cookies-fortunes-pay-off-for-lucky-110). NBC: all 110 bet on fortune cookie numbers from 'the Queens factory'. https://www.nbcnews.com/news/amp/wbna7818686",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This folded, crisp treat hides a slip of paper inside and is handed out after a Chinese-American meal.",
+     "verdict": "ok",
+     "evidence": "'A crisp and sugary cookie wafer' with 'a piece of paper inside', 'often served as a dessert in Chinese restaurants in the United States'. https://en.wikipedia.org/wiki/Fortune_cookie",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -9738,6 +9938,14 @@
      "evidence": "First YouTube video to reach a billion views, Dec 21, 2012. https://en.wikipedia.org/wiki/Gangnam_Style",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 1,
+     "text": "This song's singer said he stayed up for about 30 nights testing animal-inspired dance moves, including a panda and a kangaroo, before settling on its signature step.",
+     "verdict": "ok",
+     "evidence": "Wikipedia, citing a New York Times interview: Psy 'stayed up late for about 30 nights' to create the dance, testing 'cheesy' animal-inspired moves with choreographer Lee Ju-sun, including panda and kangaroo moves, before choosing the horse trot. https://en.wikipedia.org/wiki/Gangnam_Style",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -9814,6 +10022,14 @@
      "evidence": "Standard facts. https://en.wikipedia.org/wiki/Garfield",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 2,
+     "text": "In 2017 Wikipedia locked this character's page after an edit war over its gender, fueled by its creator once saying it was 'not really male or female.'",
+     "verdict": "ok",
+     "evidence": "WHDH (AP), dated March 3, 2017, says Wikipedia locked changes to the character's page after editors argued over whether the cat is male, two years after creator Jim Davis told Mental Floss that, as a cat, the character is 'not really male or female'; Davis then told The Washington Post the cat is male. https://whdh.com/entertainment/debate-prompts-garfield-creator-to-clarify-cats-gender/",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -12666,6 +12882,22 @@
      "evidence": "Saffir-Simpson scale: Category 1 starts at 74 mph, Category 5 is 157 mph or higher. 'Western Pacific' is a slight simplification of 'western North Pacific'. https://www.nhc.noaa.gov/aboutsshws.php",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 2,
+     "text": "In 1943 Army pilot Joseph Duckworth flew a trainer plane into one of these storms near Galveston, Texas, some say to win a bet.",
+     "verdict": "ok",
+     "evidence": "Wikipedia says that on July 27, 1943 Duckworth 'flew an AT-6 single engine trainer into a small but strong hurricane' in the Gulf of Mexico near Galveston, Texas. https://en.wikipedia.org/wiki/Joseph_Duckworth Today I Found Out calls him a U.S. Army Air Force lieutenant colonel at Bryan Field and tells the bet with British pilot trainees over a highball; other accounts dispute the bet, so the clue's 'some say' hedge fits. https://www.todayifoundout.com/index.php/2026/03/the-incredible-story-of-the-first-hurricane-hunter/ (The cited NOAA AOML blog returned 403.)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The deadliest storm of this kind on record in the Western Hemisphere tore through the Lesser Antilles in October 1780, killing an estimated 22,000 people.",
+     "verdict": "ok",
+     "evidence": "Wikipedia calls it 'the deadliest tropical cyclone in the Western Hemisphere' and says 'an estimated 22,000 people died throughout the Lesser Antilles' as it passed through from October 10 to 16, 1780 (estimates run from 22,000 to about 28,500). https://en.wikipedia.org/wiki/Great_Hurricane_of_1780",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -12780,6 +13012,14 @@
      "evidence": "Standard facts. https://en.wikipedia.org/wiki/I_Love_Lucy",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 1,
+     "text": "This sitcom's stars took a $1,000-a-week pay cut to cover the cost of shooting on 35 mm film, and in return they, not CBS, got ownership of the films.",
+     "verdict": "ok",
+     "evidence": "Wikipedia says 'the couple offered to take a $1,000-a-week pay cut in order to cover the additional expense' of filming, and that 'Ball and Arnaz demanded, and were given, 80% ownership in the I Love Lucy films' (the other 20% went to producer Jess Oppenheimer, not CBS). https://en.wikipedia.org/wiki/I_Love_Lucy",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -13538,6 +13778,14 @@
      "evidence": "Launched 25 December 2021; gold-coated beryllium mirror; infrared; about 1.5 million km from Earth. https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 3,
+     "text": "This spacecraft's tennis-court-sized sunshield has five layers, each about as thin as a human hair, giving it a sun protection factor of about 1,000,000.",
+     "verdict": "ok",
+     "evidence": "NASA: the five-layer sunshield is about the size of a tennis court at full size, each sheet is 'about as thin as a human hair', and its protection is 'on the order of more than SPF 1 million'. https://www.nasa.gov/?p=129726",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -13958,6 +14206,14 @@
      "evidence": "Well known; https://en.wikipedia.org/wiki/Johnny_Cash",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 3,
+     "text": "This singer duets with Bob Dylan on the opening track of Dylan's 1969 album Nashville Skyline and won a Grammy for writing that album's liner notes.",
+     "verdict": "ok",
+     "evidence": "Grammy.com: Johnny Cash, album notes writer, won the 1970 (12th) Grammy for Best Album Notes for Bob Dylan's 'Nashville Skyline'. https://www.grammy.com/awards/categories/best-album-notes/1970/. Wikipedia: track 1 of the 1969 album is 'Girl from the North Country', a duet with Cash on vocals and guitar. https://en.wikipedia.org/wiki/Nashville_Skyline",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -13996,6 +14252,14 @@
      "evidence": "Well known; https://en.wikipedia.org/wiki/Jules_Verne",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 1,
+     "text": "This writer walked with a limp for the rest of his life after his nephew Gaston shot him in the leg in 1886.",
+     "verdict": "ok",
+     "evidence": "New World Encyclopedia: on March 9, 1886, his nephew Gaston fired at him and 'the second bullet entered Verne's left leg, giving him a permanent limp.' Search results (Mental Floss, Biography) agree on 1886, Gaston and the lasting limp. https://newworldencyclopedia.org/entry/Jules_Verne",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -14826,6 +15090,14 @@
      "evidence": "Wikipedia gives 794 to 1868 in one place and to 1869 (move of the court to Tokyo) in another; 1869 is defensible. Kyoto Protocol 1997. https://en.wikipedia.org/wiki/Kyoto",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 2,
+     "text": "Nintendo was founded in this city in 1889 to make hanafuda playing cards, and it still has its headquarters here.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Nintendo was founded as Nintendo Koppai on 23 September 1889 in Shimogyo-ku, Kyoto, by Fusajiro Yamauchi to produce playing cards, most notably hanafuda; the headquarters is at Kamitoba Hokodatecho, Minami-ku, Kyoto. https://en.wikipedia.org/wiki/Nintendo",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -14982,6 +15254,14 @@
      "evidence": "Well established. https://en.wikipedia.org/wiki/Las_Vegas",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 2,
+     "text": "The designer of this city's 1959 welcome sign never copyrighted it, calling it her 'gift to the city', so the design now appears freely on countless souvenirs.",
+     "verdict": "ok",
+     "evidence": "Wikipedia says the sign was completed in 1959 while Betty Willis worked at Western Neon, that 'she never copyrighted the logo or profited from the sign directly', and that she told The New York Times, 'It's my gift to the city.' https://en.wikipedia.org/wiki/Betty_Willis_(artist)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -15514,6 +15794,14 @@
      "evidence": "Wikipedia: released after 19 years in the Bagne of Toulon, 5 for stealing bread plus 14 for escape attempts. https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 2,
+     "text": "This novel's street urchin makes his home inside a rat-infested plaster elephant, a real full-size model of a bronze monument Napoleon planned for the Place de la Bastille.",
+     "verdict": "ok",
+     "evidence": "Napoleon conceived the elephant in 1808 for the Place de la Bastille. It was meant to be cast in bronze from captured guns, but only a full-scale plaster model was built, finished in 1814. Neighbours complained about rats living in it, and in Hugo's 1862 novel the street urchin Gavroche uses it as a shelter. https://en.wikipedia.org/wiki/Elephant_of_the_Bastille",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -15974,6 +16262,14 @@
      "evidence": "Standard facts. https://en.wikipedia.org/wiki/Lost_(TV_series)",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 1,
+     "text": "The network chairman who dreamed up this drama on a Hawaii vacation was fired before it aired, then went on to voice its 'previously on' recaps.",
+     "verdict": "ok",
+     "evidence": "Lost article: Lloyd Braun, head of ABC, conceived the series while on vacation in Hawaii in 2003, and Disney fired him before Lost's broadcast debut. Braun's own article: he was Chairman of ABC Entertainment Group 2001-2004, was forced out shortly after greenlighting the pilot, and later provided his voice to the intros of each episode; search results also name him as the 'Previously on Lost' voice. https://en.wikipedia.org/wiki/Lost_(TV_series) https://en.wikipedia.org/wiki/Lloyd_Braun",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -16516,6 +16812,30 @@
      "evidence": "Challenger Deep ~10,935 m, 'more than 2 km farther from sea level than the peak of Mount Everest'. https://en.wikipedia.org/wiki/Mariana_Trench",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 1,
+     "text": "This deep-sea feature was placed inside a new U.S. marine national monument by President George W. Bush in January 2009, under the Antiquities Act.",
+     "verdict": "ok",
+     "evidence": "Proclamation 8335 of January 6, 2009, issued under the Antiquities Act, established the Marianas Trench Marine National Monument, which includes 'the Mariana Trench (the \"Trench Unit\")'. The Jan 5, 2009 White House briefing announced the designation for the next day. https://www.presidency.ucsb.edu/documents/proclamation-8335-establishment-the-marianas-trench-marine-national-monument https://georgewbush-whitehouse.archives.gov/news/releases/2009/01/print/20090105-7.html",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Jacques Piccard said he saw a foot-long flatfish at the bottom of this deep-sea spot in 1960, though many biologists suspect it was really a sea cucumber.",
+     "verdict": "ok",
+     "evidence": "Nautilus: Piccard described the fish in National Geographic as 'apparently of the sole family, about a foot long and half as wide'; scientists suspect it was a flattened invertebrate, 'perhaps a pancake-shaped holothurian' (sea cucumber). Wikipedia also says many marine biologists suspect a sea cucumber. https://nautil.us/this-legendary-deep_sea-fish-sighting-continues-to-be-debated-after-60-years-235601 https://en.wikipedia.org/wiki/Mariana_Trench",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Film director James Cameron piloted a submersible called Deepsea Challenger to the bottom of this ocean feature in March 2012.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: James Cameron made his dive to the Challenger Deep on 26 March 2012 in the submersible Deepsea Challenger. https://en.wikipedia.org/wiki/Mariana_Trench",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -17090,6 +17410,14 @@
      "evidence": "Baltimore, eight golds in Beijing, 23 Olympic golds. https://en.wikipedia.org/wiki/Michael_Phelps",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 1,
+     "text": "This athlete's 13th individual Olympic title, won in 2016, broke a record held for more than 2,000 years by Leonidas of Rhodes, an ancient Greek runner.",
+     "verdict": "ok",
+     "evidence": "WFAE/NPR: his win in the 200m individual medley at Rio 2016 was his 13th individual Olympic title, breaking 'a 2,168-year-old record' for most individual Olympic titles held by Leonidas of Rhodes since 152 BC; Leonidas 'was a runner'. His 12th (200m butterfly, also Rio) tied the record, so the 13th broke it. https://www.wfae.org/2016-08-12/step-aside-leonidas-michael-phelps-breaks-2-000-year-old-olympic-record",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -17953,6 +18281,44 @@
     }
    ]
   },
+  "mr-bean": {
+   "id": "mr-bean",
+   "answer": "Mr. Bean",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This TV show's star, who holds a master's degree in electrical engineering, co-created it; its first episode aired on New Year's Day 1990.",
+     "verdict": "ok",
+     "evidence": "Rowan Atkinson's Wikipedia page says he 'graduated with an MSc degree in Electrical Engineering' at The Queen's College, Oxford (https://en.wikipedia.org/wiki/Rowan_Atkinson). The show's article says it was 'created by Rowan Atkinson and Richard Curtis' and the pilot aired on ITV 'on 1 January 1990'. https://en.wikipedia.org/wiki/Mr._Bean",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This show's title character keeps clashing with a light-blue three-wheeled Reliant van, which gets tipped over, crashed into or bumped out of its parking space.",
+     "verdict": "ok",
+     "evidence": "The car is a 'three-wheeled, light-blue 1972 Reliant Regal Supervan III', which Bean, in his Mini, usually has 'turned over, crashed out of its parking space and so forth'. https://en.wikipedia.org/wiki/Mr._Bean",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This show's title character appeared at the London 2012 Olympics opening ceremony, playing one repeated note of 'Chariots of Fire.'",
+     "verdict": "ok",
+     "evidence": "Atkinson appeared at the 2012 Summer Olympics opening ceremony 'as Mr. Bean' during 'Chariots of Fire', 'playing a repeated single note on synthesizer' (https://en.wikipedia.org/wiki/Rowan_Atkinson). Minor note: the show's article quotes Danny Boyle joking that the character was strictly 'Derek', but the appearance is universally reported as the title character. https://en.wikipedia.org/wiki/Mr._Bean",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This nearly silent British sitcom stars Rowan Atkinson as a bumbling, childlike man in a tweed jacket.",
+     "verdict": "ok",
+     "evidence": "The show 'uses very little intelligible dialogue', Bean 'rarely speaks', and he is 'almost always seen in his trademark tweed jacket and a skinny red tie'; created by and starring Rowan Atkinson. https://en.wikipedia.org/wiki/Mr._Bean",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "mr-potato-head": {
    "id": "mr-potato-head",
    "answer": "Mr. Potato Head",
@@ -18794,6 +19160,22 @@
      "evidence": "Posted April 2, 2011; cat with a Pop-Tart torso flying through space leaving a rainbow trail. https://en.wikipedia.org/wiki/Nyan_Cat",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 1,
+     "text": "This meme's creator and the owner of Keyboard Cat sued Warner Bros. in 2013 over their characters' use in Scribblenauts games, and the case was settled.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: in May 2013 Chris Torres and Charles Schmidt (Keyboard Cat) sued 5th Cell and Warner Bros. over the characters' use in Scribblenauts; 'The suit was settled in September 2013', with both paid for the characters. A Spokesman-Review report (Oct 2013) also records the settlement. https://en.wikipedia.org/wiki/Nyan_Cat",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This animation's looping soundtrack began as a 2010 Japanese song made with singing-synthesizer software, and a YouTube user paired a cover of it with the GIF three days after it appeared.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the song 'Nyanyanyanyanyanyanya!' was uploaded to Niconico by daniwell on July 25, 2010, using the Vocaloid Hatsune Miku; the video used a January 2011 cover made with the UTAU voice Momone Momo. YouTuber saraj00n combined it with the animation and uploaded it on April 5, 2011, 'three days after Torres had uploaded his animation'. https://en.wikipedia.org/wiki/Nyan_Cat",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -18832,6 +19214,14 @@
      "evidence": "Wikipedia: acorns poisonous to cattle and horses in large amounts, pigs can be fed on them; national tree of the US, Germany, Wales and others. https://en.wikipedia.org/wiki/Oak",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 1,
+     "text": "This tree gives the Northern Irish city of Derry its name, from the Irish 'Doire', meaning a grove of these trees.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the name Derry is 'an anglicisation of the Irish Daire or Doire, which translates as \"oak-grove/oak-wood\".' https://en.wikipedia.org/wiki/Derry",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -19840,6 +20230,14 @@
      "evidence": "Athena gave Bellerophon a golden bridle. https://en.wikipedia.org/wiki/Pegasus",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 3,
+     "text": "The Hippocrene, a spring on Mount Helicon sacred to the Muses whose name means 'horse's fountain', was said to gush up where this creature struck the ground with its hoof.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Hippocrene is a spring on Mount Helicon, sacred to the Muses; the name translates as 'Steed/Horse's Fountain'; it formed when the winged horse Pegasus struck his hoof into the ground. https://en.wikipedia.org/wiki/Hippocrene",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -20354,6 +20752,14 @@
      "evidence": "Sam Panopoulos, born in Greece, is widely credited with creating Hawaiian pizza at the Satellite Restaurant in Chatham, Ontario, in 1962. https://www.legacy.com/news/sam-panopoulos-1934-2017 (the Canadian Encyclopedia page did not load)",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 2,
+     "text": "On his estate in Stirlingshire, Scotland, the 4th Earl of Dunmore crowned a garden summerhouse with a huge stone dome carved in the shape of this fruit.",
+     "verdict": "ok",
+     "evidence": "The Dunmore Pineapple is a folly in Dunmore Park, near Airth in Stirlingshire. John Murray, 4th Earl of Dunmore built the walled garden building in 1761, and the upper pavilion or summerhouse with its carved stone pineapple cupola, about 14 m high, was added after he came back from Virginia (probably 1776 or later). The designer is uncertain, but the clue only says the earl had it built. https://en.wikipedia.org/wiki/Dunmore_Pineapple",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -20860,6 +21266,14 @@
      "evidence": "Lies less than 1 degree from the north celestial pole (0.66 deg in 2018). https://en.wikipedia.org/wiki/Polaris",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 3,
+     "text": "Despite its fame, this yellow supergiant in the constellation Ursa Minor is not even among the 40 brightest stars in the night sky.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: a yellow supergiant (Polaris Aa, F7Ib) in Ursa Minor; its apparent magnitude of about 1.98 'places it at only the 47th brightest star'. https://en.wikipedia.org/wiki/Polaris",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -20900,6 +21314,24 @@
      "evidence": "NBC News: Polaroid said 'shaking or waving can actually damage the image', responding to 'Hey Ya!'. https://www.nbcnews.com/id/wbna4286818",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 3,
+     "text": "This company's founder said the idea for its signature product came when his three-year-old daughter asked why she couldn't see a photo he had just taken of her.",
+     "verdict": "ok",
+     "evidence": "Land recalled that in 1943 in Santa Fe 'my little daughter asked why she could not see at once the picture I had just taken of her' (https://www.library.hbs.edu/hc/polaroid/instant-photography/the-idea-of-instant-photography). Wikipedia gives her as his three-year-old eldest daughter, Jennifer. https://en.wikipedia.org/wiki/Edwin_H._Land",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "An OutKast hit told listeners to shake their photos like this brand's instant pictures, though the company warned that shaking can actually damage them.",
+     "verdict": "loose",
+     "evidence": "NBC: 'Hey Ya!' references the shaking motion photographers use on self-developing film; Polaroid said the image 'never touches air, so shaking or waving has no effect' and 'shaking or waving can actually damage the image'. https://www.nbcnews.com/id/wbna4286818",
+     "problem": "The lyric in 'Hey Ya!' is 'shake it like a Polaroid picture'. It tells listeners to shake 'it' (dance), not to shake their photos. Polaroid's warning about damaging the photos is accurate.",
+     "fix": "An OutKast hit urged listeners to shake it like one of this brand's pictures, though the company warned that shaking its instant photos can actually damage them.",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -20937,6 +21369,46 @@
      "verdict": "ok",
      "evidence": "Buried in AD 79 'under 4 to 6 m of volcanic ash and pumice'; Alcubierre began excavating the site in 1748; 'Largely preserved under the ash'. (The cited cambridgescp page returned an error.) https://en.wikipedia.org/wiki/Pompeii",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "pong": {
+   "id": "pong",
+   "answer": "Pong",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This game's first test machine, in a California bar, stopped working because its coin box had overflowed with quarters.",
+     "verdict": "ok",
+     "evidence": "In August 1972 the prototype was installed at Andy Capp's Tavern; when it developed faults, Alcorn found 'the problem was due to the coin mechanism overflowing with quarters'. https://en.wikipedia.org/wiki/Pong",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This game was handed to newly hired engineer Allan Alcorn as a secret warm-up exercise, yet Atari released it in 1972.",
+     "verdict": "ok",
+     "evidence": "Bushnell hired Alcorn soon after the company's founding and 'gave him a project secretly meant to be a warm-up exercise', with a cover story about a General Electric contract; Atari announced the game on November 29, 1972. https://en.wikipedia.org/wiki/Pong",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Magnavox sued over this game because Atari's Nolan Bushnell had played the Odyssey console's tennis game at a demo months before it came out.",
+     "verdict": "loose",
+     "evidence": "Pong article: in May 1972 Bushnell visited the Magnavox Profit Caravan and 'played the Magnavox Odyssey demonstration, specifically the table tennis game'; Magnavox sued in April 1974 (https://en.wikipedia.org/wiki/Pong). Odyssey article: released 'in September 1972'; 'Magnavox sued Atari along with several competitors' in April 1974 'for infringing on its patents for video games played on a television screen', naming Allied Leisure, Bally Midway and Empire too. https://en.wikipedia.org/wiki/Magnavox_Odyssey",
+     "problem": "The clue says Magnavox sued because Bushnell had played the Odyssey. Magnavox actually sued Atari and several other companies in April 1974 for infringing its video game patents. Bushnell's May 1972 visit to the Odyssey demo was background and evidence, not the reason for the suit.",
+     "fix": "Magnavox sued Atari over this game for infringing its patents; Nolan Bushnell had played the Odyssey console's tennis game at a demo months before it came out.",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This bare-bones Atari arcade game, a simple electronic version of table tennis, was one of the first video game hits.",
+     "verdict": "ok",
+     "evidence": "Described as 'a two-dimensional sports game that simulates table tennis', developed and published by Atari for arcades, and 'the first commercially successful video game'. https://en.wikipedia.org/wiki/Pong",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -21690,6 +22162,22 @@
      "evidence": "Peaked in the 1960s, 'when almost 3% of all films showed characters sinking in clay, mud, or sand' (2010 Slate, cited). https://en.wikipedia.org/wiki/Quicksand",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 3,
+     "text": "This natural trap has a density of about 2 grams per cubic centimeter, so a person floats in it, and a piece of aluminum rests on top until movement liquefies it.",
+     "verdict": "ok",
+     "evidence": "National Geographic on the 2005 Bonn study: quicksand has a density of about 2 grams per milliliter, humans (about 1 g/ml) float in it, and an aluminum bead stayed on the surface at rest despite its higher density, then sank to the bottom when shaken hard. Wikipedia: aluminum floats on quicksand 'until motion causes the sand to liquefy'. https://www.nationalgeographic.com/science/article/quicksand-science-why-it-traps-how-to-escape/ https://en.wikipedia.org/wiki/Quicksand",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This soupy, waterlogged ground was a favorite movie peril in the 1960s, when almost 3% of all films showed a character sinking into it or into mud or clay.",
+     "verdict": "ok",
+     "evidence": "Slate (Daniel Engber, 2010): for the 1960s heyday, 'nearly 3 percent of the films in that era, one in 35, showed someone sinking in mud or sand or oozing clay', based on a fan-compiled list combined with MPAA totals. https://www.slate.com/articles/health_and_science/science/2010/08/terra_infirma.single.html",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -21976,6 +22464,16 @@
      "evidence": "Wikipedia: from Latin rete, 'net'; holds rods and cones. https://en.wikipedia.org/wiki/Retina",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 1,
+     "text": "Gram for gram, this tissue has the greatest continuous energy demand of any part of the human body, greater even than the brain.",
+     "verdict": "loose",
+     "evidence": "Quanta Magazine (2026): the retina is 'one of the body's most energetically expensive tissues' and 'consumes two to three times more energy than the same mass of typical brain tissue.' https://www.quantamagazine.org/how-the-bird-eye-was-pushed-to-an-evolutionary-extreme-20260513/. Wikipedia states 'the greatest continuous energy demand' and that its energy needs exceed the brain's. https://en.wikipedia.org/wiki/Retina",
+     "problem": "'Greater than the brain' is supported, but 'the greatest of any part of the body' is a superlative that research sources hedge: Quanta calls it 'one of the body's most energetically expensive tissues', and the 2003 JBC neuroglobin paper says it is 'assumed' to be one of the highest oxygen-demanding tissues per gram. Wikipedia states the flat superlative without a measured ranking.",
+     "fix": "Gram for gram, this tissue is among the most energy-hungry in the human body, using two to three times as much energy as typical brain tissue.",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -22504,6 +23002,14 @@
      "evidence": "Wikipedia: 'the original Shakespeare play does not contain a balcony'; Juliet appears at a window. https://en.wikipedia.org/wiki/Romeo_and_Juliet",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 3,
+     "text": "This play gave the world the curse 'A plague o' both your houses!', cried three times by a dying friend of the hero.",
+     "verdict": "ok",
+     "evidence": "In Act 3 Scene 1, the dying Mercutio says 'A plague o' both your houses!' three times in this text, and then 'your houses!' once more. Note that some editions, such as Folger, print the third one as 'A plague o' your houses!' https://shakespeare.mit.edu/Tragedy/romeoandjuliet/romeo_juliet.3.1.html",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -22892,6 +23398,14 @@
      "fix": "This towering cactus grows wild only in the Sonoran Desert, and it can take 50 to 100 years to sprout its first upturned arm.",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 3,
+     "text": "This plant's white blossom opens at night for the lesser long-nosed bat and stays open the next day for bees and doves, and it has been Arizona's state flower since 1931.",
+     "verdict": "ok",
+     "evidence": "Wikipedia says the flowers open well after sunset and close in midafternoon, stay open less than 24 hours and keep producing nectar after sunrise; the lesser long-nosed bat is the main night pollinator, and honey bees and white-winged doves are main pollinators. It says that 'on March 16, 1931, it became the state flower' (territorial flower since 1901). https://en.wikipedia.org/wiki/Saguaro",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -23082,6 +23596,16 @@
      "evidence": "Well established. https://en.wikipedia.org/wiki/Saturday_Night_Live",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 2,
+     "text": "Until March 1977 this show had to drop the last word of its title, because rival ABC already had a variety show by that name hosted by Howard Cosell.",
+     "verdict": "loose",
+     "evidence": "Wikipedia's season 2 page says NBC renamed the show for the 17th episode, hosted by Jack Burns on March 26, 1977, 'but only for this week'; the 18th episode (Julian Bond, April 9, 1977) went back to 'NBC's Saturday Night', and the name did not return until the third season. https://en.wikipedia.org/wiki/Saturday_Night_Live_season_2 The main article says the original title was used because the name was in use by ABC's 'Saturday Night Live with Howard Cosell', cancelled in 1976, and that NBC officially changed the title at the start of the 1977-78 season. https://en.wikipedia.org/wiki/Saturday_Night_Live",
+     "problem": "The March 1977 date overstates the change. The show was retitled for one episode only (Jack Burns, March 26, 1977), went back to 'NBC's Saturday Night' on April 9, 1977, and did not use the full title again until season 3 (fall 1977). Also, ABC's Cosell show was cancelled in 1976, so the show no longer 'had to' use the short title by March 1977. The ABC/Cosell reason is correct.",
+     "fix": "This show debuted in 1975 without the last word of its title, because rival ABC already had a variety show by that name hosted by Howard Cosell.",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -27792,6 +28316,22 @@
      "evidence": "Standard plot. https://en.wikipedia.org/wiki/The_Sound_of_Music_(film)",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 1,
+     "text": "This 1965 film flopped in Austria and West Germany, where audiences already knew its story from two popular German films of the 1950s.",
+     "verdict": "ok",
+     "evidence": "Wikipedia says the film was a success nearly everywhere except 'the two countries where the story originated, Austria and (West) Germany'. It 'was a flop in West Germany' and had to compete with the much-loved Die Trapp-Familie (1956) and its sequel Die Trapp-Familie in Amerika (1958), which were major successes and are still seen as the authoritative version of the story. https://en.wikipedia.org/wiki/The_Sound_of_Music_(film)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Singer Bill Lee dubbed the long sung passages of Christopher Plummer's role in this film.",
+     "verdict": "ok",
+     "evidence": "In the cited interview, Plummer says Bill Lee dubbed him 'for the long passages', while 'the entrances and exits from the songs were my voice'. Wikipedia also says Plummer's singing voice was dubbed by Bill Lee. https://www.wamc.org/2012-11-24/the-unsung-overdub-star-in-sound-of-music",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -28037,6 +28577,44 @@
      "verdict": "ok",
      "evidence": "Wikipedia: the official residence and workplace of the U.S. president in Washington, D.C. https://en.wikipedia.org/wiki/White_House",
      "checkedOn": "2026-10-12",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "the-x-files": {
+   "id": "the-x-files",
+   "answer": "The X-Files",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This TV series filmed its first five seasons in Vancouver before production moved to Los Angeles for season six.",
+     "verdict": "ok",
+     "evidence": "'After five seasons in Vancouver, British Columbia, Canada, production of The X-Files moved to Los Angeles'; season 6 was the first filmed in LA. https://en.wikipedia.org/wiki/The_X-Files_season_6",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This TV series' creator named its heroine after a Los Angeles Dodgers baseball broadcaster.",
+     "verdict": "ok",
+     "evidence": "'Creator Chris Carter named Agent Dana Scully (played by Gillian Anderson) after Vin Scully', 'the voice of baseball team Los Angeles Dodgers for 67 years'. https://www.euronews.com/culture/2022/08/03/legendary-american-broadcaster-and-voice-of-baseball-vin-scully-dies-aged-94",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Its writers had the heroine abducted by aliens to cover the lead actress's absence when she gave birth during the second season.",
+     "verdict": "ok",
+     "evidence": "'Gillian Anderson's pregnancy altered the storyline for the season'; instead of recasting, producers had Scully abducted, and Anderson 'was giving birth to her daughter at the time of filming' of the episode '3', in which she does not appear. https://en.wikipedia.org/wiki/The_X-Files_season_2",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This 1990s sci-fi drama starred David Duchovny and Gillian Anderson, with an 'I Want to Believe' UFO poster on the office wall.",
+     "verdict": "ok",
+     "evidence": "The poster hung 'on the wall of Fox Mulder's office' and 'on Mulder's wall for the first three seasons'; David Duchovny and Gillian Anderson play Mulder and Scully. The series premiered in 1993. https://supercluster.com/editorial/the-bizarre-tale-of-the-classic-x-files-i-want-to-believe-poster",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -28536,6 +29114,14 @@
      "evidence": "Basic anatomy. https://en.wikipedia.org/wiki/Tongue",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 1,
+     "text": "Several muscles of this organ are anchored to the hyoid, the only bone in the human body that doesn't directly join any other bone.",
+     "verdict": "ok",
+     "evidence": "The hyoid is 'the only bone in the human body that does not articulate with any other bone directly'; the genioglossus, hyoglossus and chondroglossus all attach to it. https://www.kenhub.com/en/library/anatomy/hyoid-bone",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -29314,6 +29900,14 @@
      "evidence": "Wikipedia: depicted as a white horse with a spiral-grooved horn; narwhal tusks sold as unicorn horns. https://en.wikipedia.org/wiki/Unicorn",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 1,
+     "text": "This creature's name is conventionally given to the most common animal on the Bronze Age Indus Valley seals, a cow-bodied beast, though some scholars dispute the label.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: a single-horned animal 'is the most common image on the soapstone stamp seals' of the Indus Valley civilisation, with 'a body more like a cow than a horse'; it is 'conventionally called a unicorn' and the bovine-unicorn reading 'remains controversial'. https://en.wikipedia.org/wiki/Unicorn",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -29507,6 +30101,44 @@
     }
    ]
   },
+  "vanilla": {
+   "id": "vanilla",
+   "answer": "Vanilla",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This spice's crop was transformed in 1841, when a 12-year-old enslaved boy on Réunion worked out how to pollinate its flowers by hand.",
+     "verdict": "ok",
+     "evidence": "Albius was born c. 1829 into slavery and devised his hand-pollination method in 1841 on Réunion, aged about 12; it 'revolutionized the cultivation of vanilla'. A rival claim by botanist Richard 'has been debunked'. https://en.wikipedia.org/wiki/Edmond_Albius",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "After saffron, it is usually the world's second most expensive spice.",
+     "verdict": "ok",
+     "evidence": "'Measured by weight, vanilla is the world's second-most expensive spice after saffron.' https://en.wikipedia.org/wiki/Vanilla",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Less than 1% of the flavoring sold under this spice's name comes from the real plant; most is made in labs from wood pulp or petrochemicals.",
+     "verdict": "ok",
+     "evidence": "'Less than 1 percent of vanilla flavor comes from vanilla orchids'; some of the rest is made from pine bark, clove oil, rice bran and lignin, and 'the vast majority -- about 85 percent -- is synthesized from guaiacol, a petrochemical' (https://www.sciencedaily.com/releases/2016/09/160915133106.htm). Vanillin article: about 15% is made from lignin wastes from wood pulp. https://en.wikipedia.org/wiki/Vanillin",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This is the flavor of America's best-selling ice cream, so standard that its name has come to mean 'plain.'",
+     "verdict": "ok",
+     "evidence": "Instacart's 2025 order data (published July 2026) calls vanilla 'America's most-ordered flavor at about 21% of all ice cream orders' (https://company.instacart.com/data-trends/pint-sized-obsessions-instacart-maps-america-s-favorite-ice-cream). Wiktionary gives the adjective sense 'Plain; conventional; unimaginative' (https://en.wiktionary.org/wiki/vanilla). Note: IDFA's 2026 consumer survey of favorite flavors ranked vanilla third behind chocolate and butter pecan, but that is stated preference, not sales. https://www.idfa.org/news/chocolate-returns-to-no-1-and-butter-pecan-surpasses-vanilla-ahead-of-national-ice-cream-day",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "velcro": {
    "id": "velcro",
    "answer": "Velcro",
@@ -29542,6 +30174,14 @@
      "evidence": "Wikipedia: conceived in 1941 after a hunting trip with his dog; Velcro Companies also describes a 1941 hunting trip. Some sources say a walk or hike, but hunting trip is the company's own account. https://en.wikipedia.org/wiki/Hook-and-loop_fastener, https://www.velcro.com/?p=7429",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 2,
+     "text": "This product's name blends the French words for 'velvet' and 'hook', and in 2017 its maker released a music video of singing 'lawyers' pleading that it not be used generically.",
+     "verdict": "ok",
+     "evidence": "TIME (Sept 25, 2017): the brand released a music video in which its 'lawyers' sing, asking people not to use the name as a generic noun or verb and to say 'hook and loop' instead; the name combines the French words for velvet and hook ('velour' and 'crochet'). https://time.com/4956370/velcro-music-video",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -30400,6 +31040,14 @@
      "evidence": "Wikipedia: name is a play on 'what's up'; 3 billion monthly active users as of May 2025. https://en.wikipedia.org/wiki/WhatsApp",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 4,
+     "text": "This Meta-owned messaging app, used by billions, takes its name from a pun on a casual greeting that asks how someone is doing.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: 'The name of the app is meant to sound like \"what's up\"'; it is owned by Meta Platforms and had 3 billion monthly active users as of May 2025. https://en.wikipedia.org/wiki/WhatsApp",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -30786,6 +31434,14 @@
      "evidence": "Wikipedia: 'a bear of very little brain'; Hundred Acre Wood characters. https://en.wikipedia.org/wiki/Winnie-the-Pooh",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 3,
+     "text": "This character took part of his name from a black bear at London Zoo that a Canadian army officer had brought to Britain during the First World War.",
+     "verdict": "ok",
+     "evidence": "Harry Colebourn was a Canadian veterinarian and officer in the Canadian Army Veterinary Corps. In 1914 he bought a female black bear cub in White River, Ontario, named her Winnie after Winnipeg, took her to Salisbury Plain, and then left her at London Zoo, where she stayed until she died in 1934. Christopher Robin Milne named his teddy bear after her. https://en.wikipedia.org/wiki/Harry_Colebourn",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -31342,6 +31998,14 @@
      "evidence": "General description; contagious yawning is covered in Wikipedia. https://en.wikipedia.org/wiki/Yawn",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 3,
+     "text": "Ultrasound scans have caught unborn babies doing this as early as 11 weeks into pregnancy.",
+     "verdict": "ok",
+     "evidence": "The cited page (Petrikovsky, Kaplan and Holsten, 1999) states that 'fetal yawning has been observed as early as 11 weeks of pregnancy.' A search also turned up a Genetics in Medicine report documenting a yawn on ultrasound at 11 weeks, and other sources giving onset at about 11-12 weeks. https://baillement.com/fetalyawning.html",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },

@@ -9890,7 +9890,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "This game's first test machine, in a California bar, stopped working because its coin box had overflowed with quarters." },
       { position: 2, text: "This game was handed to newly hired engineer Allan Alcorn as a secret warm-up exercise, yet Atari released it in 1972." },
-      { position: 3, text: "Magnavox sued over this game because Atari's Nolan Bushnell had played the Odyssey console's tennis game at a demo months before it came out." },
+      { position: 3, text: "Magnavox sued Atari over this game for infringing its patents; Nolan Bushnell had played the Odyssey console's tennis game at a demo months before it came out." },
       { position: 4, text: "This bare-bones Atari arcade game, a simple electronic version of table tennis, was one of the first video game hits." },
     ],
     decoys: [
@@ -10163,7 +10163,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Human Body",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "This body feature can wear away in people taking the cancer drug capecitabine, after the drug leaves the skin of the palms and soles red, swollen and peeling." },
+      { position: 1, text: "This body feature can fade in some people taking the cancer drug capecitabine, a drug that can also leave the skin of the palms and soles red, swollen and peeling." },
       { position: 2, text: "Argentine police first solved a murder with one of these in 1892, matching a bloody mark on a door to the victims' own mother." },
       { position: 3, text: "In 1934 gangster John Dillinger paid a doctor to destroy his with hydrochloric acid, but they healed back mostly intact." },
       { position: 4, text: "Even identical twins don't share these, whose ridges form loops, whorls and arches and can be used to unlock many smartphones." },
@@ -10204,7 +10204,7 @@ export const EXTRA_QUESTIONS: Question[] = [
       { position: 1, text: "This company first put 57 of its new cameras on sale at a Boston department store before Christmas 1948, and every one sold on the first day." },
       { position: 2, text: "After a 14-year patent fight, a court ordered Kodak to pay this company $909.5 million, far short of the $12 billion it had asked for." },
       { position: 3, text: "This company's founder said the idea for its signature product came when his three-year-old daughter asked why she couldn't see a photo he had just taken of her." },
-      { position: 4, text: "An OutKast hit told listeners to shake their photos like this brand's instant pictures, though the company warned that shaking can actually damage them." },
+      { position: 4, text: "An OutKast hit urged listeners to shake it like one of this brand's pictures, though the company warned that shaking its instant photos can actually damage them." },
     ],
     decoys: [
       { text: "Kodak", eliminatedByClue: 2 },
@@ -10406,7 +10406,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "This TV show is made in a Rockefeller Center studio that was the world's largest radio studio when built in 1933, and later home to Arturo Toscanini's NBC Symphony Orchestra." },
-      { position: 2, text: "Until March 1977 this show had to drop the last word of its title, because rival ABC already had a variety show by that name hosted by Howard Cosell." },
+      { position: 2, text: "This show debuted in 1975 without the last word of its title, because rival ABC already had a variety show by that name hosted by Howard Cosell." },
       { position: 3, text: "Comedian George Carlin hosted the very first episode of this show, on October 11, 1975." },
       { position: 4, text: "This NBC sketch comedy show, created by Lorne Michaels, has a different celebrity host each week and launched stars from John Belushi to Tina Fey." },
     ],
@@ -10706,7 +10706,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "This hazard, reportedly set off by lightning above Wellington, Washington, in 1910, hit two stranded trains and killed 96 people — the deadliest of its kind in US history." },
-      { position: 2, text: "Once one of these stops moving, its debris sets almost as hard as concrete, so people buried in it can rarely dig themselves out." },
+      { position: 2, text: "Once one of these stops moving, its debris packs tight and sets up like concrete, so people buried in it can rarely dig themselves out." },
       { position: 3, text: "On the Austrian-Italian front in World War I, an estimated 40,000 to 80,000 soldiers were killed by these, many of them set off by artillery fire." },
       { position: 4, text: "Contrary to popular belief, a loud shout cannot set off one of these sudden slides of snow down a mountainside." },
     ],
@@ -11822,7 +11822,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Human Body",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "Gram for gram, this tissue has the greatest continuous energy demand of any part of the human body, greater even than the brain." },
+      { position: 1, text: "Gram for gram, this tissue is among the most energy-hungry in the human body, using two to three times as much energy as typical brain tissue." },
       { position: 2, text: "The tiny bright dots that dart about when you stare at a clear blue sky are white blood cells in vessels lying in front of this tissue." },
       { position: 3, text: "This tissue grows out of the embryonic brain, and it is the only part of the nervous system that can be seen without an invasive procedure." },
       { position: 4, text: "This thin layer at the back of the eye holds the rods and cones, and its name comes from the Latin word for 'net'." },
