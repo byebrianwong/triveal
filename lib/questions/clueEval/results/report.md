@@ -12,7 +12,7 @@ The rules it checks are in `lib/questions/README.md`, under "What makes a good q
 | | 1 | 2 | 3 | 4 | never |
 | --- | --- | --- | --- | --- | --- |
 | Judge: typical player solves on clue | 13 | 635 | 202 | 4 | 0 |
-| Simulated player solved on clue | 209 | 46 | 6 | 1 | 1 |
+| Simulated player solved on clue | 212 | 48 | 7 | 1 | 1 |
 
 | Difficulty | easy | medium | hard |
 | --- | --- | --- | --- |
