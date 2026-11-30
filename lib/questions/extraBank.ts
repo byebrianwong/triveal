@@ -11971,7 +11971,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "Elias Howe, a sewing-machine pioneer, patented an early version of this device in 1851 but never seriously tried to sell it." },
       { position: 2, text: "Swedish-born engineer Gideon Sundbäck patented the modern form of this device in 1917 and also built the machine that made it in bulk." },
-      { position: 3, text: "Close to half of these devices worldwide come from a single Japanese firm, founded in Tokyo in 1934, whose three initials appear on many of them." },
+      { position: 3, text: "A 2003 estimate gave a single Japanese firm, founded in Tokyo in 1934, about 45 percent of the world market for these devices, and its three initials appear on many of them." },
       { position: 4, text: "This fastener got its name from rubber galoshes that B.F. Goodrich launched in 1923 and named after the sound the device makes." },
     ],
     decoys: [
@@ -12060,7 +12060,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Technology",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "This gadget's maker built PackBot military robots, which searched the World Trade Center rubble and were the first to assess Japan's wrecked Fukushima nuclear plant." },
+      { position: 1, text: "This gadget's maker built PackBot military robots, which searched the World Trade Center rubble and were the first robots inside the reactor buildings at Japan's wrecked Fukushima plant." },
       { position: 2, text: "This gadget's prototype was called DustPuppy, because like a puppy it would try very hard to please but might sometimes mess up." },
       { position: 3, text: "Amazon agreed in 2022 to buy this gadget's maker for about $1.7 billion, but the deal collapsed in January 2024 over EU competition concerns." },
       { position: 4, text: "This disc-shaped robot vacuum, launched by iRobot in 2002, is held by the Smithsonian as 'the first successful domestic robot.'" },
@@ -12244,7 +12244,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "This baked good has served as the emblem of bakers and their guilds in southern Germany since at least the 12th century." },
       { position: 2, text: "Because it could be made from just flour and water, this snack could be eaten during Lent, when eggs, lard and dairy were forbidden." },
-      { position: 3, text: "In January 2002, George W. Bush told reporters he had choked on one of these and passed on his mother's advice: 'chew before you swallow.'" },
+      { position: 3, text: "In January 2002, George W. Bush briefly fainted after swallowing one of these, then joked to reporters with his mother's advice: 'chew before you swallow.'" },
       { position: 4, text: "Legend says a monk first twisted this knotted snack to look like arms crossed in prayer, and today it is sold both soft and hard." },
     ],
     decoys: [
@@ -12762,7 +12762,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Human Body",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "An ancient Greek book of 'Problems' credited to Aristotle asks why the sun's heat brings on this reflex, and guesses that the heat makes moisture the body has to expel." },
+      { position: 1, text: "An ancient Greek book of 'Problems' credited to Aristotle asks why looking at the sun brings on this reflex, and guesses that its heat turns moisture into breath that must escape." },
       { position: 2, text: "Donna Griffiths of the UK began a record-long fit of these on 13 January 1981 and had her first day free of them in September 1983." },
       { position: 3, text: "One of the oldest surviving copyrighted American films, shot by Edison's company in 1894, is five seconds of an assistant taking a pinch of snuff and doing this." },
       { position: 4, text: "Dust or pollen irritating the inside of your nose sets off this explosive reflex, and people nearby often answer it with 'Bless you'." },
@@ -12802,7 +12802,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "This star's faint companion, first seen in 1862 by Alvan Graham Clark while testing a new 18.5-inch telescope lens, turned out to be a white dwarf about the size of Earth." },
       { position: 2, text: "Ancient Egyptians worshipped this star as the goddess Sopdet, and its first dawn appearance each year came just before the Nile's annual flood." },
-      { position: 3, text: "The Greeks linked this star's late-summer reappearance to the hottest stretch of the year, which is why that season is still called the 'dog days'." },
+      { position: 3, text: "The Greeks linked this star's midsummer reappearance to the hottest stretch of the year, which is why that season is still called the 'dog days'." },
       { position: 4, text: "About 8.6 light-years away in the constellation Canis Major, this star is the brightest in Earth's night sky." },
     ],
     decoys: [
@@ -12820,7 +12820,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "This novel's treacherous coxswain Israel Hands takes his name from a real member of Blackbeard's crew, whom Blackbeard reportedly shot in the knee." },
-      { position: 2, text: "This novel's author wanted to call it 'The Sea Cook', and it first ran in a boys' magazine under the pen name 'Captain George North'." },
+      { position: 2, text: "This novel's author wanted to call it 'The Sea Cook', and it first ran in a children's magazine under the pen name 'Captain George North'." },
       { position: 3, text: "This adventure story grew out of a rainy 1881 holiday in Braemar, Scotland, when its author set out to amuse his young stepson with a map." },
       { position: 4, text: "This Robert Louis Stevenson novel follows young Jim Hawkins and the one-legged ship's cook Long John Silver, whose parrot is named Captain Flint." },
     ],
@@ -13156,7 +13156,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "Italian driver Ugo Sivocci painted this symbol on his Alfa Romeo for the 1923 Targa Florio, won the race, and Alfa adopted it as its racing badge." },
       { position: 2, text: "In 2023 a Wisconsin woman set a Guinness world record when witnesses at a public library certified 118,791 of these finds from her collection." },
-      { position: 3, text: "A 2017 survey of about 5.7 million plants in six European countries found this variety once in every 5,076, twice as often as the oft-quoted 1 in 10,000." },
+      { position: 3, text: "A 2017 survey of about 5.7 million sprigs in six European countries found this variety once in every 5,076, nearly twice as often as the oft-quoted 1 in 10,000." },
       { position: 4, text: "This good-luck charm is a rare mutant sprig of a common three-part lawn plant, and by tradition each of its parts stands for faith, hope, love or luck." },
     ],
     decoys: [
@@ -13226,7 +13226,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Mythology",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "The foul smell of the river Anigrus in Greece was said to come from this monster's poison, washed from the arrows a hero had used to shoot a centaur." },
+      { position: 1, text: "Greece's river Anigrus was said to stink because a centaur, shot by a hero, washed this monster's poison out of his wound in its waters." },
       { position: 2, text: "Hera sent a giant crab to distract the hero fighting this creature; he crushed it underfoot, and she set the crab among the stars as Cancer." },
       { position: 3, text: "According to Apollodorus, King Eurystheus refused to count this monster's killing because the hero's nephew Iolaus had helped." },
       { position: 4, text: "Heracles fought this many-headed swamp serpent as his second labour, and in many tellings two heads grew back for every one he cut off." },
@@ -13301,7 +13301,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "This mushroom can hold up to 400 times more vanadium than typical plants and fungi, stored in an unusual compound called amavadin." },
-      { position: 2, text: "Among the Koryak of Siberia, poor people drank the urine of richer ones who had eaten this mushroom, since its mind-altering compounds pass through the body largely unchanged." },
+      { position: 2, text: "One report from Siberia's Koryak people said the poor drank the urine of richer ones who had eaten this mushroom, since much of its mind-altering chemistry passes through the body unchanged." },
       { position: 3, text: "This mushroom's common name is thought to come from its old use as an insecticide: Albertus Magnus wrote before 1256 that it was powdered in milk to kill household pests." },
       { position: 4, text: "This toadstool's red cap flecked with white spots makes it the classic fairy-tale mushroom, and Super Mario's power-up mushrooms are based on it." },
     ],
@@ -13340,7 +13340,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "This sitcom's creators first considered an American take on Fawlty Towers set in a hotel, and its lead was originally written as a retired football player." },
       { position: 2, text: "When actor Nicholas Colasanto died in 1985, this sitcom wrote his character's death into the show and brought in a young Woody Harrelson." },
-      { position: 3, text: "This sitcom's producers picked a real pub out of a phone book and paid its owner $1 for photos of it, and that pub now draws nearly a million visitors a year." },
+      { position: 3, text: "This sitcom's producers picked a real pub out of a phone book and paid its owner $1 for photos of it, and by the 1990s that pub drew nearly a million visitors a year." },
       { position: 4, text: "This NBC sitcom about the staff and regulars of a Boston bar, with a theme song about a place 'where everybody knows your name', ended in 1993." },
     ],
     decoys: [
@@ -13434,7 +13434,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "These toys grew out of the handmade 'Doll Babies' a Kentucky folk artist sold at craft fairs; she sued the man behind them and settled out of court." },
-      { position: 2, text: "Coleco shipped 3.3 million of these in 1983, but after it filed for bankruptcy in 1988, Hasbro took over the line." },
+      { position: 2, text: "Coleco shipped about 3 million of these in 1983, but after it filed for bankruptcy in 1988, Hasbro took over the line." },
       { position: 3, text: "At their 'hospital' in Cleveland, Georgia, staff in scrubs stage 'live births' of these and joke that they have never needed a C-section." },
       { position: 4, text: "These soft, round-faced dolls set off shopping riots in late 1983, and each one came with a birth certificate and adoption papers." },
     ],
@@ -13472,7 +13472,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "This game show's 1973 pilot was called 'Shopper's Bazaar', and for years its winners spent their money on prizes in onstage shopping rounds." },
-      { position: 2, text: "NBC's president rejected this show's 1981 pick for host, a Los Angeles TV weatherman, as 'too local', until the show's creator halted tapings." },
+      { position: 2, text: "NBC's president vetoed this show's 1981 pick for host, a Los Angeles TV weatherman, as 'too local', but he soon lost his job and the weatherman was hired." },
       { position: 3, text: "In 1983 creator Merv Griffin replaced this show's theme with 'Changing Keys', a tune he wrote himself so he could collect royalties on both its network and syndicated versions." },
       { position: 4, text: "Vanna White has revealed the letters on this show's puzzle board since 1982, and Ryan Seacrest took over from Pat Sajak as its host in 2024." },
     ],
@@ -13599,7 +13599,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "This drink was long clarified with isinglass, made from fish bladders, so vegans could not drink it until its brewer stopped using it in the late 2010s." },
       { position: 2, text: "In 1759 this drink's founder signed a 9,000-year lease on an unused brewery, at a rent of £45 a year." },
-      { position: 3, text: "This drink's harp logo faces right, and when Ireland's government adopted a harp emblem it made its own face left to avoid clashing with the brewer's older trademark." },
+      { position: 3, text: "This drink's harp logo faces right, and when Ireland's government registered its harp emblem in 1984 it listed only left-facing versions, after warnings about clashing with the brewer." },
       { position: 4, text: "This dark Irish stout, brewed at St James's Gate in Dublin, also lent its name to a famous book of world records." },
     ],
     decoys: [

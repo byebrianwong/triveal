@@ -930,6 +930,14 @@
      "fix": "Charles Messier listed this spiral as number 31, and it is heading toward the Milky Way at about 110 km per second, though astronomers disagree on how likely a collision is.",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 4,
+     "text": "Charles Messier listed this spiral as number 31 in his catalog, and it is closing in on the Milky Way at about 110 km per second.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: 'Charles Messier cataloged Andromeda as object M31 in 1764' and 'The Andromeda Galaxy is approaching the Milky Way at about 110 kilometres (68 miles) per second' (the ~300 km/s figure is relative to the Sun). The cited arXiv paper 2603.22863 is about merger odds and gives no km/s figure. https://en.wikipedia.org/wiki/Andromeda_Galaxy",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -1197,6 +1205,44 @@
      "verdict": "ok",
      "evidence": "Wikipedia: depicted as 'a man with a canine head' / 'the head of a jackal'; 'associated with mummification'; shown 'guiding individuals across the threshold from the world of the living to the afterlife'. https://en.wikipedia.org/wiki/Anubis",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "aol": {
+   "id": "aol",
+   "answer": "AOL",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This company traces its roots to Control Video Corporation, whose only product was GameLine, a 1983 service for the Atari 2600 console.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: AOL began in 1983 as Control Video Corporation; 'Its sole product was an online service called GameLine for the Atari 2600 video game console.' https://en.wikipedia.org/wiki/AOL",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "In January 1997 this internet service agreed with 36 US states to refund users after its December 1996 switch to a flat $19.95 monthly fee left them facing busy signals.",
+     "verdict": "ok",
+     "evidence": "Washington AG release, Jan 1997: Washington and 35 other states (36) reached an agreement with AOL to refund or credit users for Dec 1996 and Jan 1997 after demand from its new flat-rate plan locked people out with busy signals. Wikipedia confirms the switch to a flat $19.95 monthly rate in December 1996. https://atg.wa.gov/news/news-releases/washington-reaches-agreement-america-online-0 https://en.wikipedia.org/wiki/AOL",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This company's famous greeting voice belonged to Elwood Edwards, who was paid $200 in 1989 to record the lines in his living room on a cassette deck.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Edwards first recorded the AOL voice in 1989; he was paid $200, and the greetings were 'all recorded in his own living room on a cassette deck.' https://en.wikipedia.org/wiki/Elwood_Edwards",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This dial-up internet giant mailed out free trial CDs by the million and merged with Time Warner in 2001, then the largest merger in US history.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: AOL mass-mailed floppy disks and CD-ROMs (at one point 50% of CDs produced worldwide carried its logo); the Time Warner deal closed in January 2001 and is described as the largest merger in US history. https://en.wikipedia.org/wiki/AOL",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -2203,6 +2249,44 @@
     }
    ]
   },
+  "badminton": {
+   "id": "badminton",
+   "answer": "Badminton",
+   "checks": [
+    {
+     "position": 1,
+     "text": "In a 2023 test at a racket maker's factory in Japan, an Indian player set this sport's Guinness record for the fastest hit, clocked at 565 km/h.",
+     "verdict": "ok",
+     "evidence": "Guinness World Records: Satwiksairaj Rankireddy (India), 565 km/h, 14 April 2023, at a gymnasium at Yonex Co., Ltd. Tokyo Factory in Soka, Saitama, Japan. https://www.guinnessworldrecords.com/world-records/92507-fastest-badminton-hit-male",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "British officers in 19th-century India played an early form of this sport called 'Poona', after the garrison town where it caught on.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the game developed in the mid-19th century among expatriate officers of British India and was known early on as Poona or Poonah after the garrison town of Poona (Pune). https://en.wikipedia.org/wiki/Badminton",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This sport is named after the Duke of Beaufort's country house in Gloucestershire, though nobody is sure exactly why.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the name derives from the Duke of Beaufort's Badminton House in Gloucestershire, 'but why or when remains unclear.' https://en.wikipedia.org/wiki/Badminton",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Players of this sport, an Olympic event since 1992, use light rackets to hit a feathered shuttlecock over a high net.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: demonstration event in 1972 and 1988; became an official Summer Olympic sport at Barcelona 1992; net is 1.55 m high at the edges. https://en.wikipedia.org/wiki/Badminton",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "bagel": {
    "id": "bagel",
    "answer": "Bagel",
@@ -2392,6 +2476,14 @@
      "evidence": "Wikipedia: 'listed in Guinness World Records as the world's longest place name at 168 letters'. https://en.wikipedia.org/wiki/Bangkok",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 2,
+     "text": "This city's Chatuchak Weekend Market has more than 15,000 stalls and draws over 200,000 visitors every weekend.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Chatuchak 'has more than 15,000 stalls and 11,505 vendors (2019)' (citing Bangkok Post, 29 Jan 2019) and is 'the world's largest and most diverse weekend market, with over 200,000 visitors every weekend.' Travel sources found by search repeat 15,000 stalls and about 200,000 weekend visitors; some give other estimates, so the figures are approximate but widely reported. https://en.wikipedia.org/wiki/Chatuchak_Weekend_Market",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -2835,6 +2927,44 @@
     }
    ]
   },
+  "baywatch": {
+   "id": "baywatch",
+   "answer": "Baywatch",
+   "checks": [
+    {
+     "position": 1,
+     "text": "By the end of this series' 11-season run, not a single member of its original cast was still on the show.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the show ran 11 seasons, and 'By the end of the 11-season run, not a single member of the original cast was still in the cast.' https://en.wikipedia.org/wiki/Baywatch",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "NBC cancelled this drama after its first season, but its lead actor helped revive it in first-run syndication in 1991 and was made an executive producer.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: canceled after its first season on NBC, revived for the first-run syndication market in 1991; Hasselhoff 'was given the title of executive producer for his work on bringing the show back'. https://en.wikipedia.org/wiki/Baywatch",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Guinness World Records credited this series with the largest TV audience of any show, at more than 1.1 billion viewers a week.",
+     "verdict": "ok",
+     "evidence": "Guinness record 'Largest TV audience - series': Baywatch 'became the most widely viewed TV series in the world ever' with 'an estimated weekly audience of more than 1.1 billion in 142 countries in 1996'. https://www.guinnessworldrecords.com/world-records/66933-largest-tv-audience-series",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This series followed Los Angeles County lifeguards in red swimsuits, played by David Hasselhoff, Pamela Anderson and others.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: lifeguards 'who patrol the beaches of Los Angeles County, California'; the red swimsuits became iconic; cast includes David Hasselhoff and Pamela Anderson. https://en.wikipedia.org/wiki/Baywatch",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "beanie-babies": {
    "id": "beanie-babies",
    "answer": "Beanie Babies",
@@ -3047,6 +3177,44 @@
      "verdict": "ok",
      "evidence": "ushistory.org: he invented swim fins 'At the ripe old age of 11', strapped to the hands, and was inducted into the International Swimming Hall of Fame in 1968; Swimming World also confirms the 1968 induction as a contributor. https://www.ushistory.org/Franklin/science/swimfins.htm",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "beowulf": {
+   "id": "beowulf",
+   "answer": "Beowulf",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This poem survives in just one manuscript, copied around the year 1000, which was scorched in a 1731 fire at Ashburnham House in London.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the poem survives in a single copy, the Nowell Codex, produced between AD 975 and 1025; it was damaged in the 1731 fire at Ashburnham House in London, where the Cotton collection was kept, and its margins were charred. https://en.wikipedia.org/wiki/Beowulf",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "A 2020 translation of this poem by Maria Dahvana Headley turned its famous first word, 'Hwæt!', into 'Bro!'",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Maria Dahvana Headley's 2020 translation renders the opening 'Hwæt!' as 'Bro!' https://en.wikipedia.org/wiki/Beowulf",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Seamus Heaney's translation of this poem beat 'Harry Potter and the Prisoner of Azkaban' to the Whitbread Book of the Year prize in 2000.",
+     "verdict": "ok",
+     "evidence": "Publishers Weekly, 7 Feb 2000: Heaney's Beowulf won the Whitbread Book of the Year by a 5-4 judges' vote; Harry Potter and the Prisoner of Azkaban had been widely expected to win and took the children's award instead. Wikipedia calls it the 1999 Whitbread Book of the Year, announced in January 2000. https://publishersweekly.com/pw/print/20000207/21975-pw-heaney-takes-u-k-s-whitbread-prize.html",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This Old English epic's hero kills the monster Grendel and then Grendel's mother, and fifty years later is mortally wounded fighting a dragon.",
+     "verdict": "ok",
+     "evidence": "Wikipedia plot: Beowulf kills Grendel, then defeats Grendel's mother; 'Fifty years later, Beowulf defeats a dragon, but is mortally wounded in the battle.' https://en.wikipedia.org/wiki/Beowulf",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -4096,6 +4264,14 @@
      "evidence": "Maximum score 300, twelve strikes in a row, called a perfect game. https://en.wikipedia.org/wiki/Ten-pin_bowling",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 2,
+     "text": "Political scientist Robert Putnam built a 1995 essay and a 2000 book on the decline of league play in this sport, even as the number of people playing it rose.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Putnam's essay 'Bowling Alone: America's Declining Social Capital' appeared in the Journal of Democracy in 1995 and the book in 2000; he noted 'the number of people who bowled had increased in the last 20 years' while 'the number of people who bowled in leagues had decreased.' A textbook excerpt found by search quotes the essay: total bowlers up 10 percent while league bowling fell 40 percent (to 1993). Bowling is the central illustration of a broader argument about civic decline. https://en.wikipedia.org/wiki/Bowling_Alone",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -4367,6 +4543,44 @@
     }
    ]
   },
+  "bubble-wrap": {
+   "id": "bubble-wrap",
+   "answer": "Bubble Wrap",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This plastic product was first sold under the name Air Cap, and its inventors made the first version by sealing shower curtains together.",
+     "verdict": "ok",
+     "evidence": "Wikipedia (brand): the inventors 'sealed two shower curtains together' and the brand was originally called 'Air Cap.' https://en.wikipedia.org/wiki/Bubble_Wrap_(brand)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This product's first big customer was IBM, which used it to protect its new 1401 computer during shipping.",
+     "verdict": "ok",
+     "evidence": "Wikipedia (brand): IBM was 'Bubble Wrap's first client' and used it to protect the IBM 1401 computer during shipment; Wikipedia (bubble wrap) dates this to 1960 shipments of the new 1401. https://en.wikipedia.org/wiki/Bubble_Wrap_(brand) https://en.wikipedia.org/wiki/Bubble_wrap",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Two engineers in Hawthorne, New Jersey, invented this in 1957 while trying to make textured wallpaper, then tried selling it as greenhouse insulation.",
+     "verdict": "ok",
+     "evidence": "Wikipedia (brand): engineers Alfred Fielding and Marc Chavannes invented it in 1957 in Hawthorne, New Jersey, tried to sell it as wallpaper, then as greenhouse insulation. TodayIFoundOut: they were 'trying to create a textured wallpaper.' https://en.wikipedia.org/wiki/Bubble_Wrap_(brand) https://www.todayifoundout.com/index.php/2011/11/bubble-wrap-was-originally-designed-to-be-used-as-w",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "The last Monday of January is an appreciation day for this cushioning packing sheet, whose rows of air-filled pockets people love to pop.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: 'Bubble Wrap Appreciation Day is celebrated on the last Monday of January.' https://en.wikipedia.org/wiki/Bubble_wrap",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "bugs-bunny": {
    "id": "bugs-bunny",
    "answer": "Bugs Bunny",
@@ -4517,6 +4731,84 @@
      "verdict": "ok",
      "evidence": "Wikipedia: he stepped onto the surface at 03:15:16 UTC, 'nineteen minutes after Armstrong first touched the surface'. https://en.wikipedia.org/wiki/Buzz_Aldrin",
      "checkedOn": "2026-10-23",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "cabbage-patch-kids": {
+   "id": "cabbage-patch-kids",
+   "answer": "Cabbage Patch Kids",
+   "checks": [
+    {
+     "position": 1,
+     "text": "These toys grew out of the handmade 'Doll Babies' a Kentucky folk artist sold at craft fairs; she sued the man behind them and settled out of court.",
+     "verdict": "ok",
+     "evidence": "Kentucky folk artist Martha Nelson Thomas made 'Doll Babies' and sold them at craft fairs around Louisville; she sued Xavier Roberts and the case 'was settled out of court for an undisclosed amount' https://en.wikipedia.org/wiki/Martha_Nelson_Thomas",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Coleco shipped 3.3 million of these in 1983, but after it filed for bankruptcy in 1988, Hasbro took over the line.",
+     "verdict": "loose",
+     "evidence": "Wikipedia: 'shipping 3.3 million dolls in 1983'; 'Hasbro took over the rights ... in 1988 after Coleco filed for Chapter 11 bankruptcy' https://en.wikipedia.org/wiki/Cabbage_Patch_Kids ; EBSCO: 'sales of nearly 3 million units in 1983' https://ebsco.com/research-starters/marketing/cabbage-patch-kids",
+     "problem": "The 1983 figure varies by source: Wikipedia says Coleco shipped 3.3 million, EBSCO says sales of 'nearly 3 million', other reports say 3.2 million or 2.5 million. The exact '3.3 million' is too precise to state as fact. The bankruptcy and Hasbro part is supported.",
+     "fix": "Coleco shipped about 3 million of these in 1983, but after it filed for bankruptcy in 1988, Hasbro took over the line.",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "At their 'hospital' in Cleveland, Georgia, staff in scrubs stage 'live births' of these and joke that they have never needed a C-section.",
+     "verdict": "ok",
+     "evidence": "At BabyLand General Hospital in Cleveland, Georgia, employees dress in scrubs, visitors witness a 'live birth' from Mother Cabbage, and the 'OB/GYN' jokes they have never had a C-section, 'C' standing for cabbage https://gardenandgun.com/cabbage-patch-kids-babyland-general-hospital",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "These soft, round-faced dolls set off shopping riots in late 1983, and each one came with a birth certificate and adoption papers.",
+     "verdict": "ok",
+     "evidence": "By October 1983 'riots were breaking out in stores'; the dolls came with a birth certificate and adoption papers https://en.wikipedia.org/wiki/Cabbage_Patch_Kids ; 1983 fistfights, stampedes and near-riots, and dolls' backstories printed on their birth certificates https://www.history.com/articles/cabbage-patch-doll-craze-1983",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "caesar-salad": {
+   "id": "caesar-salad",
+   "answer": "Caesar Salad",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The restaurant credited with creating this dish dresses it with lime juice today, though most modern recipes use lemon juice or vinegar.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: 'the original Caesar's in Tijuana uses lime juice in their current recipe' and 'most modern recipes use lemon juice or vinegar.' https://en.wikipedia.org/wiki/Caesar_salad",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "According to its creator's daughter, the original version of this dish had no anchovies; its savory kick came from Worcestershire sauce.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Cardini's daughter and several other sources testified that the original recipe used only Worcestershire sauce, not anchovies, mustard or herbs. https://en.wikipedia.org/wiki/Caesar_salad",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Julia Child remembered eating this dish in the 1920s, when its whole lettuce leaves were meant to be lifted by the stem and eaten with the fingers.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Julia Child said she ate the salad at Cardini's in the 1920s; it was made with whole romaine leaves meant to be lifted by the stem and eaten with the fingers. https://en.wikipedia.org/wiki/Caesar_salad",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This romaine dish was created in Tijuana in 1924 by an Italian-born restaurateur, though a popular myth credits the Roman general who shares its name.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: created July 4, 1924, by Caesar Cardini at Caesar's in Tijuana; 'A popular myth attributes its invention to Julius Caesar.' Cardini was born in 1896 in Baveno, Italy. https://en.wikipedia.org/wiki/Caesar_salad https://en.wikipedia.org/wiki/Caesar_Cardini",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -5357,6 +5649,46 @@
     }
    ]
   },
+  "cheers": {
+   "id": "cheers",
+   "answer": "Cheers",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This sitcom's creators first considered an American take on Fawlty Towers set in a hotel, and its lead was originally written as a retired football player.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the creators first considered 'an American version of the British Fawlty Towers' set in a hotel or inn, and 'The character of Sam Malone was originally intended to be a retired football player.' https://en.wikipedia.org/wiki/Cheers",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "When actor Nicholas Colasanto died in 1985, this sitcom wrote his character's death into the show and brought in a young Woody Harrelson.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Colasanto 'died of a heart attack at his home on February 12, 1985'; the season four opener addressed Coach's death and introduced Woody Harrelson as his replacement. https://en.wikipedia.org/wiki/Cheers",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This sitcom's producers picked a real pub out of a phone book and paid its owner $1 for photos of it, and that pub now draws nearly a million visitors a year.",
+     "verdict": "loose",
+     "evidence": "Wikipedia: the Bull & Finch Pub 'was chosen from a phone book'; owner Tom Kershaw agreed to photos, 'charging $1'; the pub 'draws nearly one million visitors annually', cited to Bjorklund, Toasting Cheers (McFarland, 1997). https://en.wikipedia.org/wiki/Cheers",
+     "problem": "The 'nearly one million visitors annually' figure in Wikipedia is cited to Bjorklund's 1997 book Toasting Cheers, so 'now' is out of date; no current figure was found.",
+     "fix": "This sitcom's producers picked a real pub out of a phone book and paid its owner $1 for photos of it, and by the 1990s that pub drew nearly a million visitors a year.",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This NBC sitcom about the staff and regulars of a Boston bar, with a theme song about a place 'where everybody knows your name', ended in 1993.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the NBC sitcom set in a Boston bar ended May 20, 1993; its theme is 'Where Everybody Knows Your Name' by Gary Portnoy and Judy Hart Angelo. https://en.wikipedia.org/wiki/Cheers",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "cheese": {
    "id": "cheese",
    "answer": "Cheese",
@@ -5979,6 +6311,44 @@
      "verdict": "ok",
      "evidence": "Wikipedia: the two most commonly grown types are C. arabica and C. robusta. https://en.wikipedia.org/wiki/Coffee",
      "checkedOn": "2026-10-12",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "collarbone": {
+   "id": "collarbone",
+   "answer": "Collarbone",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This part of the skeleton is the first to begin ossifying in an embryo, in the fifth or sixth week of pregnancy, yet one of the last to finish, at about 21 to 25.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the clavicle is 'the first bone to begin the process of ossification' during the fifth and sixth weeks of gestation and 'one of the last bones to finish ossification at about 21-25 years of age'. https://en.wikipedia.org/wiki/Clavicle",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Its Latin anatomical name means 'little key', for the way it rotates like a key when the shoulder moves.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: from Latin clavicula, 'little key', 'because the bone rotates along its axis like a key when the shoulder is abducted'; no source found giving a competing reason. https://en.wikipedia.org/wiki/Clavicle",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "People born with cleidocranial dysplasia can lack this part of the skeleton partly or completely, so their shoulders can be pushed together in front of the body.",
+     "verdict": "ok",
+     "evidence": "MedlinePlus: in cleidocranial dysostosis the collarbones 'may be missing or abnormally developed', which 'pushes the shoulders together in front of the body'; Wikipedia says they can be partly or completely absent. https://medlineplus.gov/ency/article/001589.htm https://en.wikipedia.org/wiki/Clavicle",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This slender horizontal strut running from the sternum to the shoulder is one of the most commonly broken parts of the human skeleton.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the clavicle serves as a strut between the shoulder blade and sternum, is the only long bone lying horizontally, and 'is the most commonly broken bone'. https://en.wikipedia.org/wiki/Clavicle",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -7348,6 +7718,52 @@
      "evidence": "Treehouse of Horror IV, 'The Devil and Homer Simpson': Homer sells his soul for a doughnut. https://en.wikipedia.org/wiki/Treehouse_of_Horror_IV",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 3,
+     "text": "Maine sea captain Hanson Gregory claimed that in 1847, as a teenage sailor, he gave this fried treat its now-familiar shape using a tin pepper box.",
+     "verdict": "ok",
+     "evidence": "Down East: a Rockport plaque says Gregory 'first invented the hole in the doughnut in the year 1847,' and he told the Boston Post and Washington Post he used a tin pepper box (he later told another paper a biscuit cutter). Today I Found Out: Gregory, a sailor, claimed in his 1916 account to have done it in 1847 at age 16, saying he 'took the cover off the ship's tin pepper box.' The clue says 'claimed,' which covers the shifting details. https://downeast.com/features/doughnuts-in-maine-from-inception-to-perfection https://www.todayifoundout.com/index.php/2012/05/why-do-doughnuts-have-holes/",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "downton-abbey": {
+   "id": "downton-abbey",
+   "answer": "Downton Abbey",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This drama was filmed mostly at the Hampshire home of the earls of Carnarvon, whose 5th Earl paid for Howard Carter's search for Tutankhamun's tomb.",
+     "verdict": "ok",
+     "evidence": "Highclere Castle in Hampshire 'is used for exterior shots of Downton Abbey and most of the interior filming' https://en.wikipedia.org/wiki/Downton_Abbey ; Highclere is the country seat of the Earls of Carnarvon and the 5th Earl 'employed archaeologist Howard Carter in the search for the tomb of Tutankhamun' https://en.wikipedia.org/wiki/Highclere_Castle",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This series was first planned as a spin-off of Gosford Park, the 2001 film whose screenplay won the show's creator, Julian Fellowes, an Oscar.",
+     "verdict": "ok",
+     "evidence": "The show was 'originally planned as a spin-off of Gosford Park'; Fellowes won the Academy Award for Best Original Screenplay for Gosford Park (2001) https://en.wikipedia.org/wiki/Downton_Abbey",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This show opens the day after the Titanic sinks, when a family learns that both heirs to its estate died aboard.",
+     "verdict": "ok",
+     "evidence": "'The series begins the day after the sinking of RMS Titanic on 15 April 1912', when news arrives that both heirs, James and Patrick, have perished https://en.wikipedia.org/wiki/Downton_Abbey",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This British period drama follows the Crawley family and their servants on a Yorkshire estate, with Maggie Smith as the Dowager Countess of Grantham.",
+     "verdict": "ok",
+     "evidence": "Set on the fictional Yorkshire country estate, following the Crawley family and their servants; 'Maggie Smith is Robert Crawley's mother Violet, Dowager Countess of Grantham' https://en.wikipedia.org/wiki/Downton_Abbey",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -7923,6 +8339,44 @@
     }
    ]
   },
+  "edgar-degas": {
+   "id": "edgar-degas",
+   "answer": "Edgar Degas",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This French painter's only work bought by a museum in his lifetime showed his uncle's cotton office in New Orleans, the city his Creole mother came from.",
+     "verdict": "ok",
+     "evidence": "Degas's mother was 'a Creole from New Orleans'; A Cotton Office in New Orleans 'was his only work purchased by a museum (the Pau) during his lifetime' https://en.wikipedia.org/wiki/Edgar_Degas ; the painting shows his uncle Michel Musson's cotton factoring firm, bought by Pau's museum in 1878 https://en.wikipedia.org/wiki/A_Cotton_Office_in_New_Orleans",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "During the Dreyfus Affair this artist's antisemitism came to the fore, and he broke with all of his Jewish friends.",
+     "verdict": "ok",
+     "evidence": "The Dreyfus Affair 'intensified his antisemitism' and by the mid-1890s he 'had broken off relations with all of his Jewish friends' https://en.wikipedia.org/wiki/Edgar_Degas",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Though he took a leading role in organizing the Impressionist exhibitions, this artist rejected the label and preferred to be called a realist.",
+     "verdict": "ok",
+     "evidence": "Degas 'took a leading role in organizing the exhibitions' and 'rejected the term' Impressionist, 'preferring to be called a realist' https://en.wikipedia.org/wiki/Edgar_Degas",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "More than half of this artist's works show ballet dancers, and his wax sculpture of a 14-year-old ballerina wore real hair and a cloth tutu.",
+     "verdict": "ok",
+     "evidence": "'more than half of his works depict dancers'; Little Dancer Aged Fourteen was 'a nearly life-size wax figure with real hair and dressed in a cloth tutu' https://en.wikipedia.org/wiki/Edgar_Degas",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "edinburgh": {
    "id": "edinburgh",
    "answer": "Edinburgh",
@@ -8473,6 +8927,44 @@
     }
    ]
   },
+  "escalator": {
+   "id": "escalator",
+   "answer": "Escalator",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This invention's name was trademarked for the 1900 Paris Exposition, where the machine won first prize, but in 1950 the word was ruled generic.",
+     "verdict": "ok",
+     "evidence": "Seeberger 'trademarked the word escalator in 1900, to coincide with his device's debut at the Exposition universelle'; it 'won first prize at the 1900 Paris Exposition Universelle'; in 1950 (Haughton Elevator Co. v. Seeberger) the term was ruled generic https://en.wikipedia.org/wiki/Escalator",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "When Harrods unveiled England's first one in 1898, staff reportedly waited at the top with brandy and smelling salts for shaken shoppers.",
+     "verdict": "ok",
+     "evidence": "'the first escalator in England ... November 16th, 1898. In Harrods'; 'Nervous customers were offered brandy at the top ... Or ... smelling salts' https://walks.com/podcast/today-november-16-in-london-history-derring-do-at-harrods ; Wikipedia also says shopmen dispensed smelling salts and cognac https://en.wikipedia.org/wiki/Escalator",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The first working one, which its inventor Jesse Reno called an 'inclined elevator', ran beside a pier at Coney Island in 1896.",
+     "verdict": "ok",
+     "evidence": "Reno 'produced the first working escalator (called the inclined elevator)', installed beside the Old Iron Pier at Coney Island in 1896, 'accepted as the world's first operable escalator installation' https://en.wikipedia.org/wiki/Escalator",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Riders on this moving staircase stand on the left in Tokyo, but on the right in Osaka.",
+     "verdict": "ok",
+     "evidence": "In Tokyo and most other Japanese cities 'riders who wish to stand do so on the left'; 'in Osaka, riders stand on the right' https://en.wikipedia.org/wiki/Escalator",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "et-the-extra-terrestrial": {
    "id": "et-the-extra-terrestrial",
    "answer": "E.T. the Extra-Terrestrial",
@@ -8595,6 +9087,44 @@
     }
    ]
   },
+  "europa-moon": {
+   "id": "europa-moon",
+   "answer": "Europa",
+   "checks": [
+    {
+     "position": 1,
+     "text": "In Arthur C. Clarke's novel '2010: Odyssey Two', HAL keeps broadcasting that every world is humanity's to explore except this moon, where no landing may be attempted.",
+     "verdict": "ok",
+     "evidence": "Academic Kids summary of 2010: Odyssey Two: as the Leonov leaves, HAL 'begins repeatedly broadcasting' the message 'ALL THESE WORLDS ARE YOURS EXCEPT EUROPA. ATTEMPT NO LANDINGS THERE.' https://academickids.com/encyclopedia/index.php/2010:_Odyssey_Two",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The astronomer Simon Marius named this moon after a Phoenician woman of Greek myth, the mother of King Minos of Crete.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: 'Marius later named it after Europa, the Phoenician mother of King Minos of Crete and lover of Zeus.' https://en.wikipedia.org/wiki/Europa_(moon)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Galileo spotted this moon in January 1610; the smallest of his four, it is a bit smaller than Earth's Moon and the smoothest known solid body in the Solar System.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: discovered by Galileo on 8 January 1610; the smallest of the four Galilean moons, slightly smaller than Earth's Moon; 'the smoothest known solid object in the Solar System'. https://en.wikipedia.org/wiki/Europa_(moon)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This icy moon of Jupiter, thought to hide an ocean with two to three times the water of Earth's oceans, is the target of NASA's Clipper probe launched in 2024.",
+     "verdict": "ok",
+     "evidence": "Wikipedia gives the ocean volume as two to three times Earth's oceans and says Europa Clipper launched 14 October 2024; NASA says the ocean holds 'more than twice as much water as all of Earth's oceans combined'. https://en.wikipedia.org/wiki/Europa_(moon) https://science.nasa.gov/mission/europa-clipper/why-europa-europa-up-close",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "everything-everywhere-all-at-once": {
    "id": "everything-everywhere-all-at-once",
    "answer": "Everything Everywhere All at Once",
@@ -8705,6 +9235,44 @@
      "verdict": "ok",
      "evidence": "Zuckerberg began coding TheFacebook in January 2004 and launched it in February 2004. https://en.wikipedia.org/wiki/History_of_Facebook",
      "checkedOn": "2026-10-12",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "fahrenheit-451": {
+   "id": "fahrenheit-451",
+   "answer": "Fahrenheit 451",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This novel began as a 25,000-word story typed in nine days on a rented typewriter in a UCLA library basement, at ten cents a half hour — $9.80 in all.",
+     "verdict": "ok",
+     "evidence": "Bradbury's 2006 letter: he wrote the 25,000-word version of 'The Fireman' in nine days in the basement of a UCLA library, renting a typewriter for ten cents a half hour; his dimes totaled $9.80. Wikipedia confirms Powell Library, 25,000 words, nine days. https://laughingsquid.com/ray-bradbury-on-writing-fahrenheit-451-in-a-library/ https://en.wikipedia.org/wiki/Fahrenheit_451",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "In 1966 François Truffaut turned this novel into a film starring Oskar Werner and Julie Christie.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the film 'written and directed by François Truffaut and starring Oskar Werner and Julie Christie was released in 1966'. https://en.wikipedia.org/wiki/Fahrenheit_451",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In 2015 the internet's standards body approved an error code for web pages blocked for legal reasons, numbered after this novel's title.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: in 2015 the Internet Engineering Steering Group approved publication of the spec (RFC 7725) for HTTP status 451, for resources blocked for legal reasons. https://en.wikipedia.org/wiki/Fahrenheit_451",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "In this Ray Bradbury novel, the fireman Guy Montag's job is burning books, and its title is the temperature at which paper supposedly catches fire.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Guy Montag is a fireman employed to burn outlawed books; the title is given as the temperature at which book paper catches fire, a figure Bradbury was told and that studies only roughly support (424-475 F). https://en.wikipedia.org/wiki/Fahrenheit_451",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -8896,6 +9464,22 @@
      "evidence": "Wikipedia: fingernails grow about 3.5 mm a month; toenails about half as fast (1.6 mm a month), so 'roughly twice as fast' is right. https://en.wikipedia.org/wiki/Nail_(anatomy)",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 2,
+     "text": "A doctor tracked the one on his own left thumb for about 35 years and found its growth slowed from 0.123 mm a day at age 32 to 0.095 mm a day at 67.",
+     "verdict": "ok",
+     "evidence": "Australian Geographic (Dr Karl): William Bean began at age 32 in 1941, narrowed his focus to his left thumb, measured it every month for 35 years, and its average daily growth 'dropped from 0.123mm a day when he was 32, to just 0.095mm a day when he was 67.' Discover gives the same figures; the paper is 'Nail growth: thirty-five years of observation,' Arch Intern Med 1980. https://www.australiangeographic.com.au/need-to-know-with-dr-karl/2025/08/dr-karl-nails-down-the-facts-about-fingernails/ https://discovermagazine.com/health/this-professor-measured-his-fingernail-growth-for-35-years-the-results-will-amaze-you",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "These hard keratin plates on your hands grow about 3.5 mm a month, roughly twice as fast as their counterparts on your toes.",
+     "verdict": "ok",
+     "evidence": "Wikipedia, citing Yaemsiri et al. 2010: fingernails grow about 3.5 mm a month and toenails about 1.6 mm a month, so fingers grow roughly twice as fast (the article also notes rates up to four times faster in another source). https://en.wikipedia.org/wiki/Nail_(anatomy)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -9103,6 +9687,46 @@
      "verdict": "ok",
      "evidence": "Wikipedia says many programs 'continue to use save icons that look like floppy disks well into the 21st century'. https://en.wikipedia.org/wiki/Floppy_disk",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "fly-agaric": {
+   "id": "fly-agaric",
+   "answer": "Fly Agaric",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This mushroom can hold up to 400 times more vanadium than typical plants and fungi, stored in an unusual compound called amavadin.",
+     "verdict": "ok",
+     "evidence": "German Wikipedia on amavadin: the fly agaric and two relatives 'reichern Vanadium in bis zu 400-mal höheren Konzentrationen an als andere Pilze oder Pflanzen' (up to 400 times higher than other fungi or plants); English Wikipedia says the vanadium is held in amavadine. https://de.wikipedia.org/wiki/Amavadin https://en.wikipedia.org/wiki/Amanita_muscaria",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Among the Koryak of Siberia, poor people drank the urine of richer ones who had eaten this mushroom, since its mind-altering compounds pass through the body largely unchanged.",
+     "verdict": "loose",
+     "evidence": "Wikipedia: 'Among the Koryaks, one report said that the poor would consume the urine of the wealthy, who could afford to buy the mushrooms' and 'a substantial fraction of ibotenic acid is excreted unmetabolised in the urine'. https://en.wikipedia.org/wiki/Amanita_muscaria",
+     "problem": "Wikipedia hedges the rich/poor detail as coming from 'one report', but the clue states it as fact. 'Largely unchanged' also overstates it: Wikipedia says 'a substantial fraction of ibotenic acid is excreted unmetabolised'.",
+     "fix": "One report from Siberia's Koryak people said the poor drank the urine of richer ones who had eaten this mushroom, since much of its mind-altering chemistry passes through the body unchanged.",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This mushroom's common name is thought to come from its old use as an insecticide: Albertus Magnus wrote before 1256 that it was powdered in milk to kill household pests.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the name is thought to come from its use as an insecticide; Albertus Magnus wrote in De vegetabilibus, before 1256, that it is called the fly mushroom 'because it is powdered in milk to kill flies'. https://en.wikipedia.org/wiki/Amanita_muscaria",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This toadstool's red cap flecked with white spots makes it the classic fairy-tale mushroom, and Super Mario's power-up mushrooms are based on it.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: known for 'a bright red cap covered with white warts', 'iconic in fairy tales', and used in the Mario franchise, 'specifically two of the Super Mushroom power-up items' and some stage platforms 'based on a fly agaric'. https://en.wikipedia.org/wiki/Amanita_muscaria",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -9335,6 +9959,46 @@
      "verdict": "ok",
      "evidence": "Wikipedia: fossils include 'objects preserved in amber', and tracks left by living organisms are trace fossils (ichnofossils). https://en.wikipedia.org/wiki/Fossil",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "four-leaf-clover": {
+   "id": "four-leaf-clover",
+   "answer": "Four-Leaf Clover",
+   "checks": [
+    {
+     "position": 1,
+     "text": "Italian driver Ugo Sivocci painted this symbol on his Alfa Romeo for the 1923 Targa Florio, won the race, and Alfa adopted it as its racing badge.",
+     "verdict": "ok",
+     "evidence": "TFLcar: in April 1923 Ugo Sivocci painted a four-leaf clover on a white square on his RL Corsa, won the 14th Targa Florio (Alfa's first win there), and the Quadrifoglio adorned Alfa race cars from 1923 through the 1960s. https://tflcar.com/2023/02/alfa-romeo-quadrifoglio-100-years-autodelta-anniversary/",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "In 2023 a Wisconsin woman set a Guinness world record when witnesses at a public library certified 118,791 of these finds from her collection.",
+     "verdict": "ok",
+     "evidence": "WMTV, Feb 2023: Fitchburg, Wisconsin resident Gabriella Gerhardt set a new Guinness world record; witnesses at the Fitchburg Public Library certified a tally of 118,791. Her site gives the date as 25 Feb 2023. https://www.wmtv15news.com/2023/02/26/fitchburg-woman-sets-new-guinness-world-record-largest-four-leaf-clover-collection/ https://www.fourleafcloverhunter.com/",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "A 2017 survey of about 5.7 million plants in six European countries found this variety once in every 5,076, twice as often as the oft-quoted 1 in 10,000.",
+     "verdict": "loose",
+     "evidence": "Wikipedia: a survey of approximately 5.7 million clovers in six European countries found one four-leaf for every 5076 normal three-leaf clovers, almost twice the commonly stated 10,000 to 1; the Weather Network dates it to a 2017 analysis of 5.7 million clovers in six countries. https://en.wikipedia.org/wiki/Four-leaf_clover https://www.theweathernetwork.com/en/news/nature/outdoors/odds-of-finding-a-four-leaf-clover-st-patricks-day",
+     "problem": "The survey counted about 5.7 million clovers (individual three-part leaves), not 5.7 million plants; one clover plant carries many leaves. The sources also say the rate is 'almost twice' the 1 in 10,000 figure, not exactly twice.",
+     "fix": "A 2017 survey of about 5.7 million sprigs in six European countries found this variety once in every 5,076, nearly twice as often as the oft-quoted 1 in 10,000.",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This good-luck charm is a rare mutant sprig of a common three-part lawn plant, and by tradition each of its parts stands for faith, hope, love or luck.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: a rare mutation of the common three-leaf clover, most notably white clover; the leaves have been used to represent hope, faith, love and luck, one attribute per leaflet. https://en.wikipedia.org/wiki/Four-leaf_clover",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -9861,6 +10525,44 @@
      "verdict": "ok",
      "evidence": "Wikipedia says he 'has been called the father of ... modern science' and has a section on the Leaning Tower of Pisa experiment, a story of uncertain truth. https://en.wikipedia.org/wiki/Galileo_Galilei",
      "checkedOn": "2026-10-12",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "game-boy": {
+   "id": "game-boy",
+   "answer": "Game Boy",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This handheld missed its company president's ¥10,000 price target because its screen was costly, so it launched in Japan in 1989 at ¥12,500.",
+     "verdict": "ok",
+     "evidence": "Yamauchi wanted it 'priced under ¥10,000'; 'The target price of ¥10,000 was ultimately not met due to the cost of the display'; it retailed for ¥12,500 and launched in Japan on April 21, 1989 https://en.wikipedia.org/wiki/Game_Boy",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "One of these was charred and its buttons melted when fire hit its owner's Gulf War barracks, yet it still worked and went on show in its maker's New York store.",
+     "verdict": "ok",
+     "evidence": "An explosive hit the barracks of Army nurse Stephan Scoggins in the Gulf; the fire left the Game Boy 'charred and blistered' and melted its A and B buttons, but it still worked and Nintendo put it on display in its New York City store https://www.military.com/off-duty/games/game-boy-survived-iraqi-bombing-during-gulf-war.html",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This device was less advanced than the Atari Lynx because its screen had no color, but its low price and up to 30 hours on four AA batteries won out.",
+     "verdict": "ok",
+     "evidence": "It was 'less technically advanced than the Game Gear, Atari Lynx' notably 'by not supporting color'; powered by four AA batteries with 'Up to 30 hours' of battery life https://en.wikipedia.org/wiki/Game_Boy",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Nintendo launched this handheld in 1989 and bundled Tetris with it in every region except Japan.",
+     "verdict": "ok",
+     "evidence": "Released in Japan April 1989; 'Tetris was bundled with the Game Boy in every region except Japan' https://en.wikipedia.org/wiki/Game_Boy",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -11571,6 +12273,46 @@
     }
    ]
   },
+  "guinness": {
+   "id": "guinness",
+   "answer": "Guinness",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This drink was long clarified with isinglass, made from fish bladders, so vegans could not drink it until its brewer stopped using it in the late 2010s.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: isinglass, derived from fish bladders, was used until about 2016; Diageo adopted a new filtration process in 2017 and announced in February 2018 that isinglass was discontinued, making it suitable for vegans. https://en.wikipedia.org/wiki/Guinness",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "In 1759 this drink's founder signed a 9,000-year lease on an unused brewery, at a rent of £45 a year.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: on 31 December 1759 Arthur Guinness signed a 9,000-year lease at £45 per annum for the unused St James's Gate brewery. https://en.wikipedia.org/wiki/Guinness",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This drink's harp logo faces right, and when Ireland's government adopted a harp emblem it made its own face left to avoid clashing with the brewer's older trademark.",
+     "verdict": "loose",
+     "evidence": "Irish Times (2013, on 1980s state papers): Guinness had used a right-facing harp for decades before the state; the attorney general wanted both directions registered, but on patent agents' advice the government registered a harp facing only left in 1984 because it feared a Guinness challenge. Wikipedia's coat of arms article says the same and does not say the original design was chosen to avoid Guinness. https://www.irishtimes.com/culture/state-feared-guinness-objections-over-plan-to-make-harp-logo-a-trademark-1.1637930 https://en.wikipedia.org/wiki/Coat_of_arms_of_Ireland",
+     "problem": "The state harp was not designed to face left because of Guinness; it is based on the Trinity College harp. What is documented is that in 1984 the government registered only left-facing harps with WIPO, after patent agents warned that registering both directions could clash with Guinness's right-facing harp, used since the 19th century.",
+     "fix": "This drink's harp logo faces right, and when Ireland's government registered its harp emblem in 1984 it listed only left-facing versions, after warnings about clashing with the brewer.",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This dark Irish stout, brewed at St James's Gate in Dublin, also lent its name to a famous book of world records.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: brewed at St James's Gate Brewery in Dublin since 1759; the Guinness Book of Records started as a Guinness marketing giveaway from an idea by managing director Sir Hugh Beaver. https://en.wikipedia.org/wiki/Guinness",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "guitar": {
    "id": "guitar",
    "answer": "Guitar",
@@ -11605,6 +12347,44 @@
      "verdict": "ok",
      "evidence": "Wikipedia says it typically has six strings, is used in flamenco and is widely used in rock music. https://en.wikipedia.org/wiki/Guitar",
      "checkedOn": "2026-10-12",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "gullivers-travels": {
+   "id": "gullivers-travels",
+   "answer": "Gulliver's Travels",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This 1726 satire has astronomers on a flying island find two moons of Mars, 151 years before Asaph Hall actually spotted them; a crater on one is named after its author.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Swift's Gulliver's Travels (1726) refers to two moons in Part 3, Chapter 3 (the Laputa voyage); Phobos and Deimos were both discovered by Asaph Hall in August 1877 (1877 - 1726 = 151 years); 'two craters on Deimos are named Swift and Voltaire'. https://en.wikipedia.org/wiki/Moons_of_Mars",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "In 1980 computer scientist Danny Cohen took the terms 'big-endian' and 'little-endian' from this book's quarrel over which end of a boiled egg to crack.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the terms were 'introduced by Danny Cohen in an Internet Experiment Note published in 1980' (IEN 137, 1 April 1980); 'Cohen borrowed the terms from an absurd episode in the satirical novel Gulliver's Travels', a debate over 'how correctly to break the shell of a boiled egg'. https://en.wikipedia.org/wiki/Endianness",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This book gave English the word 'yahoo', its name for the brutish, humanlike creatures in a land run by intelligent horses.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the OED defines 'yahoo' as 'a rude, noisy, or violent person', with its origin attributed to Swift's Gulliver's Travels; the Yahoos are 'deformed savage humanoid creatures' in the land of the Houyhnhnms, 'a race of intelligent, civilized horses'. https://en.wikipedia.org/wiki/Gulliver%27s_Travels",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "In this Jonathan Swift satire, a ship's surgeon washes ashore after a shipwreck on Lilliput and is taken prisoner by people less than six inches tall.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Gulliver is 'First a Surgeon, and then a Captain of Several Ships'; on the first voyage he 'is washed ashore after a shipwreck and finds himself a prisoner of a race of tiny people less than 6 inches (15 cm) tall' in Lilliput. https://en.wikipedia.org/wiki/Gulliver%27s_Travels",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -12896,6 +13676,54 @@
      "text": "The deadliest storm of this kind on record in the Western Hemisphere tore through the Lesser Antilles in October 1780, killing an estimated 22,000 people.",
      "verdict": "ok",
      "evidence": "Wikipedia calls it 'the deadliest tropical cyclone in the Western Hemisphere' and says 'an estimated 22,000 people died throughout the Lesser Antilles' as it passed through from October 10 to 16, 1780 (estimates run from 22,000 to about 28,500). https://en.wikipedia.org/wiki/Great_Hurricane_of_1780",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "hydra": {
+   "id": "hydra",
+   "answer": "Hydra",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The foul smell of the river Anigrus in Greece was said to come from this monster's poison, washed from the arrows a hero had used to shoot a centaur.",
+     "verdict": "loose",
+     "evidence": "Theoi quotes Pausanias: a centaur 'shot by Herakles' fled wounded to the Anigrus and 'washed his hurt in it', and the Hydra's poison gave the river its smell; Strabo says centaurs washed off Hydra poison there. https://www.theoi.com/Potamos/PotamosAnigros.html (Wikipedia's version, 'washed from the arrows Heracles used on the centaur', at https://en.wikipedia.org/wiki/Lernaean_Hydra)",
+     "problem": "In the ancient sources the poison was not washed from the arrows. Pausanias says a centaur (Chiron or Pylenor) shot by Heracles fled to the river and washed his wound in it; Strabo says centaurs washed off the Hydra poison there. Wikipedia's 'washed from the arrows' wording garbles this.",
+     "fix": "The foul smell of the river Anigrus in Greece was said to come from this monster's poison, washed off in its waters by a centaur a hero had shot with an arrow.",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Hera sent a giant crab to distract the hero fighting this creature; he crushed it underfoot, and she set the crab among the stars as Cancer.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: 'Hera sent a giant crab to distract him. He crushed it under his mighty foot', and Hera turned the crab into the constellation Cancer; the Cancer article adds Hera 'placed the crab among the stars'. https://en.wikipedia.org/wiki/Lernaean_Hydra https://en.wikipedia.org/wiki/Cancer_(constellation)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "According to Apollodorus, King Eurystheus refused to count this monster's killing because the hero's nephew Iolaus had helped.",
+     "verdict": "ok",
+     "evidence": "Apollodorus 2.5.2: 'Eurystheus said that this labour should not be reckoned among the ten because he had not got the better of the hydra by himself, but with the help of Iolaus.' Wikipedia calls Iolaus Heracles' nephew. https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:2.5.2-2.5.5",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Heracles fought this many-headed swamp serpent as his second labour, and in many tellings two heads grew back for every one he cut off.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the Hydra was 'the second of his Twelve Labours', lived in 'the swamp near Lake Lerna', had many heads, and in later versions 'for every head chopped off, the Hydra would regrow two heads'. https://en.wikipedia.org/wiki/Lernaean_Hydra",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "Greece's river Anigrus was said to stink because a centaur, shot by a hero, washed this monster's poison out of his wound in its waters.",
+     "verdict": "ok",
+     "evidence": "Theoi quotes Pausanias 5.5.9: the Anigrus's water 'stinks horribly'; some Greeks say Chiron, others the centaur Pylenor, 'when shot by Herakles fled wounded to this river and washed his hurt in it', and 'it was the Hydra's poison which gave the Anigros its nasty smell.' Strabo 8.3.19 adds that the river smells foul for twenty stadia and that centaurs washed off the Hydra's poison there. The clue's 'was said to' frames it as a legend, and Pausanias gives it as one account among others, so the claim holds. https://www.theoi.com/Potamos/PotamosAnigros.html",
      "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
@@ -14493,6 +15321,44 @@
     }
    ]
   },
+  "kentucky-derby": {
+   "id": "kentucky-derby",
+   "answer": "Kentucky Derby",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This horse race was founded by a grandson of William Clark of the Lewis and Clark Expedition.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Meriwether Lewis Clark Jr., 'grandson of William Clark of the Lewis and Clark Expedition,' founded the Louisville Jockey Club that organized the race. https://en.wikipedia.org/wiki/Kentucky_Derby",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Black jockeys won 15 of the first 28 runnings of this race, starting with Oliver Lewis aboard Aristides in the very first one in 1875.",
+     "verdict": "ok",
+     "evidence": "History.com: 'African American riders won 15 of the first 28 Kentucky Derbies'; Oliver Lewis won the first Derby on 17 May 1875 aboard Aristides (also Kentucky Historical Society). A few sources give 16, but 15 is the usual figure. https://www.history.com/articles/early-black-jockeys-kentucky-derby-winners https://history.ky.gov/stories-and-blogs/african-american-jockeys-at-the-kentucky-derby",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In 1973 Secretariat set this race's speed record, running its mile and a quarter in 1:59.4.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: 'Secretariat set the record for speed in 1973 with a time of 1:59.4'; the race is 1 1/4 miles. https://en.wikipedia.org/wiki/Kentucky_Derby",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Nicknamed 'the Run for the Roses', this race at Churchill Downs in Louisville drapes its winner in a blanket of 554 red roses.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: known as 'The Run for the Roses' because a blanket of 554 red roses is awarded to the winner each year; run at Churchill Downs in Louisville. https://en.wikipedia.org/wiki/Kentucky_Derby",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "kermit-the-frog": {
    "id": "kermit-the-frog",
    "answer": "Kermit the Frog",
@@ -14626,6 +15492,14 @@
      "evidence": "Wikipedia: cat in blue shirt 'plays' an Ensoniq Mirage sampling keyboard; used to play people offstage like a vaudeville hook. https://en.wikipedia.org/wiki/Keyboard_Cat",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 4,
+     "text": "This viral video shows a feline in a blue shirt playing a jaunty tune on a synthesizer, while its owner secretly moves its paws, his hands hidden by the shirt.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Fatso wears an infant's blue T-shirt and appears to play an upbeat rhythm on an Ensoniq Mirage sampling keyboard (an electronic synth-style keyboard), while Charlie Schmidt moved the cat's paws, 'with the shirt used to cover his hands doing this.' Know Your Meme likewise says he manipulated the paws so the cat appeared to play. https://en.wikipedia.org/wiki/Keyboard_Cat https://knowyourmeme.com/memes/keyboard-cat",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -16075,6 +16949,44 @@
     }
    ]
   },
+  "loch-ness-monster": {
+   "id": "loch-ness-monster",
+   "answer": "Loch Ness Monster",
+   "checks": [
+    {
+     "position": 1,
+     "text": "In 1975 naturalist Sir Peter Scott gave this creature a scientific name, which a Scottish politician noticed was an anagram of a phrase calling it a hoax by 'Sir Peter S.'",
+     "verdict": "ok",
+     "evidence": "Wikipedia: in 1975 Sir Peter Scott announced the scientific name Nessiteras rhombopteryx; Scottish politician Nicholas Fairbairn noted it was an anagram of 'monster hoax by Sir Peter S'. https://en.wikipedia.org/wiki/Loch_Ness_Monster",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Footprints of this creature found by big-game hunter Marmaduke Wetherell in 1933 turned out to have been made with a stuffed hippo's foot, the kind once used as an umbrella stand.",
+     "verdict": "ok",
+     "evidence": "Hoaxes.org: big-game hunter Wetherell found the tracks 'in December 1933', and museum researchers found 'they had been made with a dried hippo's foot, of the kind that were popularly used as umbrella stands'. https://hoaxes.org/nessie.html",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "A 2018 survey of environmental DNA in the lake this creature supposedly calls home found no reptile DNA at all, but a great deal of eel DNA.",
+     "verdict": "ok",
+     "evidence": "Wikipedia describes the 2018 survey led by Neil Gemmell, which found no large-reptile DNA but 'a lot of eel DNA'; CORDIS quotes Gemmell: 'There is absolutely no evidence of any reptilian sequences in our samples.' https://en.wikipedia.org/wiki/Loch_Ness_Monster https://cordis.europa.eu/article/id/406927-trending-science-is-the-loch-ness-monster-a-really-big-eel",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This long-necked beast, often pictured as a surviving plesiosaur, is said to lurk in a deep, murky lake in the Scottish Highlands.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: described as 'large, long-necked, and with one or more humps', compared to a plesiosaur, and said to live in Loch Ness in the Scottish Highlands. https://en.wikipedia.org/wiki/Loch_Ness_Monster",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "loki": {
    "id": "loki",
    "answer": "Loki",
@@ -17296,6 +18208,14 @@
      "fix": "The Spanish built this capital on the ruins of the Aztec city of Tenochtitlan, putting its cathedral on the Aztecs' sacred precinct beside their main temple.",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 3,
+     "text": "After his graphics for the 1968 Olympics, New Jersey-born designer Lance Wyman gave this city's Metro stations picture icons, partly so riders who could not read could find their stop.",
+     "verdict": "ok",
+     "evidence": "Wikipedia Lance Wyman: born 1937 in Newark, New Jersey; worked on the design campaign for the 1968 Olympics, then designed the graphics for the Mexico City Metro. Wikipedia Mexico City Metro: Wyman designed the station logos, introduced when illiteracy was common so riders could find their way regardless of reading ability. Designboom: the icons helped passengers who are 'illiterate or do not speak spanish'. https://en.wikipedia.org/wiki/Lance_Wyman https://en.wikipedia.org/wiki/Mexico_City_Metro https://www.designboom.com/design/lance-wyman-interview-10-14-2014-2/",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -18626,6 +19546,14 @@
      "evidence": "Fell in love with his reflection in a pool; narcissus flower named for him. https://en.wikipedia.org/wiki/Narcissus_(mythology)",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 1,
+     "text": "In one ancient telling of this Greek youth's story, a spurned admirer named Ameinias killed himself with a sword at his door, calling on the gods to avenge him.",
+     "verdict": "ok",
+     "evidence": "Theoi quotes Conon, Narrations 24: Ameinias 'took his sword and killed himself by the door, calling on the goddess Nemesis to avenge him.' Wikipedia gives the same Conon version: Ameinias killed himself at Narcissus's door with a sword and prayed to the gods to teach Narcissus a lesson. https://www.theoi.com/Heros/Narkissos.html https://en.wikipedia.org/wiki/Narcissus_(mythology)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -18701,6 +19629,44 @@
      "verdict": "ok",
      "evidence": "Wikipedia says he 'served 27 years in prison' and became the country's first black head of state on 10 May 1994. https://en.wikipedia.org/wiki/Nelson_Mandela",
      "checkedOn": "2026-10-12",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "neopets": {
+   "id": "neopets",
+   "answer": "Neopets",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This website's American CEO in the early 2000s ran the company with Scientology's 'Org Board' chart, though its British creators kept Scientology off the site.",
+     "verdict": "ok",
+     "evidence": "The Outline: then-CEO Doug Dohring ran the company with L. Ron Hubbard's Org Board; Williams wrote that she and Powell made sure Scientology never made it onto the site. Mental Floss calls the creators 'The UK couple'. https://theoutline.com/post/4190/neopets-was-run-by-scientologists https://www.mentalfloss.com/article/90815/10-playful-facts-about-neopets",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "In 2021 this website announced an NFT 'Metaverse' spin-off, then formally cancelled it in July 2023 after heavy criticism from its own community.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the NFT Metaverse was announced 22 September 2021, drew significant community criticism, and was 'formally canceled in July 2023'. https://en.wikipedia.org/wiki/Neopets",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Viacom bought this site for $160 million in 2005, amid criticism that the children playing on it might not realize they were being advertised to.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Viacom 'purchased Neopets, Inc. on 20 June 2005 for $160 million'; critics of its immersive advertising said 'children may not know that they are being advertised to'. https://en.wikipedia.org/wiki/Neopets",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This website, launched in 1999, let millions of kids adopt, feed and dress up virtual creatures such as Shoyrus and Kacheeks.",
+     "verdict": "ok",
+     "evidence": "Canton Public Library: launched November 15, 1999; Shoyru historically the most popular species, Kacheek also popular; about 5 million daily users in 2004-05. Wikipedia cites about 35 million unique users. https://www.cantonpl.org/blogs/post/25-fun-facts-for-neopets-25th-anniversary/ https://en.wikipedia.org/wiki/Neopets",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -19121,6 +20087,82 @@
      "verdict": "ok",
      "evidence": "Wikipedia: the 3310 was announced 1 September 2000 and released in Q4 2000; '126 million units sold worldwide'; games include 'the hugely popular Snake II'; it is jokingly called 'indestructible'. https://en.wikipedia.org/wiki/Nokia_3310",
      "checkedOn": "2026-10-19",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "norman-rockwell": {
+   "id": "norman-rockwell",
+   "answer": "Norman Rockwell",
+   "checks": [
+    {
+     "position": 1,
+     "text": "Turned down by the US Navy in World War I for being underweight, this artist reportedly gorged on bananas and doughnuts overnight and was accepted the next day.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: refused by the Navy in WWI for being underweight, he 'spent one night gorging himself on bananas, liquids and doughnuts' and 'weighed enough to enlist the next day.' https://en.wikipedia.org/wiki/Norman_Rockwell",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This illustrator's work for the Boy Scouts spanned 64 years, and he finished his last scouting painting at age 82.",
+     "verdict": "ok",
+     "evidence": "Wikipedia and Mental Floss: his association with the Boy Scouts spanned 64 years; his last BSA commission, The Spirit of 1976, was completed when he was 82. https://en.wikipedia.org/wiki/Norman_Rockwell https://mentalfloss.com/article/74842/norman-rockwell-facts",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This painter's image of six-year-old Ruby Bridges walking to a New Orleans school between U.S. marshals hung in the White House in 2011.",
+     "verdict": "ok",
+     "evidence": "Obama White House blog, 15 July 2011: the painting shows 'six-year-old Ruby' escorted by four U.S. marshals to the William Franz school in New Orleans, and it hung in a West Wing hallway from June 22 to October 31, 2011. https://obamawhitehouse.archives.gov/realitycheck/blog/2011/07/15/president-obama-meets-civil-rights-icon-ruby-bridges",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This illustrator painted more than 300 covers for The Saturday Evening Post from 1916 to 1963, and his name became shorthand for wholesome small-town America.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: 322 original Saturday Evening Post covers, first in 1916, last in 1963 (Mental Floss gives 323). https://en.wikipedia.org/wiki/Norman_Rockwell https://mentalfloss.com/article/74842/norman-rockwell-facts",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "nutella": {
+   "id": "nutella",
+   "answer": "Nutella",
+   "checks": [
+    {
+     "position": 1,
+     "text": "Under Italian law this product can't be labeled a 'chocolate cream', because it falls short of the minimum amount of cocoa solids.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: 'Under Italian law, it cannot be labelled as a chocolate cream' because it does not meet minimum cocoa solids concentration criteria. https://en.wikipedia.org/wiki/Nutella",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This product grew out of a spread called Supercrema, sold from 1951, and its first jar under its new name left a factory in Alba, Italy, in April 1964.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Ferrero began selling a spreadable version in 1951 as Supercrema gianduja; 'The first jar of Nutella left the factory in Alba on 20 April 1964.' https://en.wikipedia.org/wiki/Nutella",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In April 2026 a jar of this drifted through the Orion capsule on NASA's Artemis II livestream, and its maker boasted it had traveled further than any spread in history.",
+     "verdict": "ok",
+     "evidence": "Wanted in Rome (7 April 2026): a jar floated past Christina Koch during NASA's Artemis II livestream; Nutella's X account posted 'Honored to have traveled further than any spread in history.' Wikipedia dates the livestream to 6 April 2026 and names the Orion vehicle Integrity. https://www.wantedinrome.com/news/floating-nutella-jar-steals-the-show-as-artemis-ii-circles-the-moon.html https://en.wikipedia.org/wiki/Nutella",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Made by the Italian company Ferrero, this sweet hazelnut-and-cocoa spread has its own World Day every February 5.",
+     "verdict": "ok",
+     "evidence": "Ferrero's World Nutella Day 2026 news page: 'This 5 February, fans worldwide are once again united in simultaneous celebrations.' https://www.ferrero.com/int/en/news-stories/news/world-nutella-day-2026-nutella-unveils-innovations-and-cultural-milestone-to-spread-even-more-smiles",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -19610,6 +20652,44 @@
      "evidence": "Origami = ori (fold) + kami (paper); the crane is the classic model. https://en.wikipedia.org/wiki/Origami",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    }
+   ]
+  },
+  "orion": {
+   "id": "orion",
+   "answer": "Orion",
+   "checks": [
+    {
+     "position": 1,
+     "text": "Finns call part of this constellation Väinämöinen's scythe, and in Lakota tradition its best-known row of stars is the spine of a bison.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: 'The Finns call Orion's Belt and the stars below it Väinämöinen's scythe'; in Lakota tradition Tayamnicankhu (Orion's Belt) is the spine of a bison. https://en.wikipedia.org/wiki/Orion_(constellation)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The meteor shower named after this constellation each October is made of dust shed by Halley's Comet.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the Orionids peak around 20 October each year and the shower's parent body is Halley's Comet. https://en.wikipedia.org/wiki/Orion_(constellation)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In one Greek myth a scorpion killed this figure, which is why he and the Scorpion are never in the night sky at the same time.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: in the myth Gaia sent a scorpion to kill Orion, given as the reason 'the constellations of Scorpius and Orion are never in the sky at the same time'. https://en.wikipedia.org/wiki/Orion_(constellation)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This constellation of a mythical hunter holds the red supergiant Betelgeuse and a famous belt of three bright stars in a row.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Betelgeuse is an M-type red supergiant; the Belt consists of three bright stars (Alnitak, Alnilam, Mintaka); the constellation is named for the hunter of Greek myth. https://en.wikipedia.org/wiki/Orion_(constellation)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -20190,6 +21270,14 @@
      "evidence": "Wikipedia: Carver is often credited but 'did not invent peanut butter'. https://en.wikipedia.org/wiki/Peanut_butter",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 2,
+     "text": "In the Netherlands this spread is sold as 'pindakaas', a name that calls it a kind of cheese.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: in Dutch it is 'pindakaas' ('peanut cheese'); when it reached the Netherlands in 1948 it could not be called butter because 'the word butter was specifically reserved for real butter'. https://en.wikipedia.org/wiki/Peanut_butter",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -20351,6 +21439,44 @@
      "verdict": "ok",
      "evidence": "Element 118, oganesson, is the heaviest named element, and hydrogen is element 1, as the IUPAC naming announcement confirms for 118. https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
      "checkedOn": "2026-10-12",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "persephone": {
+   "id": "persephone",
+   "answer": "Persephone",
+   "checks": [
+    {
+     "position": 1,
+     "text": "In Ovid's telling, the Sirens were once this goddess's maiden companions, who prayed for wings so they could search the seas for her after she was carried off.",
+     "verdict": "ok",
+     "evidence": "Theoi quotes Ovid, Metamorphoses 5.552 ff: the Sirens, Persephone's companions, searched every land in vain and 'prayed for wings to carry them across the waves, so that the seas should know their search.' https://theoi.com/Pontios/Seirenes.html",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Zeus settled this goddess's quarrel with Aphrodite over the youth Adonis by splitting his year into thirds: one with each goddess and one on his own.",
+     "verdict": "ok",
+     "evidence": "Apollodorus 3.14.4: Persephone would not give Adonis back; the case was tried before Zeus and the year was divided into three parts, one by himself, one with Persephone, one with Aphrodite. https://www.theoi.com/Text/Apollodorus3.html",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In many tellings, Orpheus's music moved this goddess so deeply that she persuaded her husband to let Eurydice return to the living.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: charmed by Orpheus's music, Persephone 'persuaded her husband to let the unfortunate hero take his wife back.' https://en.wikipedia.org/wiki/Persephone",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This daughter of Demeter ate pomegranate seeds in the underworld, which bound her to spend part of every year there as Hades's queen.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: after Hades tricked her into eating pomegranate seeds, she was forced to spend four (or six) months of each year with Hades in the underworld. https://en.wikipedia.org/wiki/Persephone",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -20874,6 +22000,52 @@
      "evidence": "General description of the service. https://en.wikipedia.org/wiki/Pinterest",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 4,
+     "text": "This image-sharing site lets users save recipes, home ideas and outfits to themed digital boards.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: a service for discovering 'recipes, home, style, motivation, and inspiration' through image sharing; pins are saved to 'Boards', which 'are collections of pins dedicated to a theme'; the site 'has a very large fashion profile'. https://en.wikipedia.org/wiki/Pinterest",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "pituitary-gland": {
+   "id": "pituitary-gland",
+   "answer": "Pituitary Gland",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This small structure is found in every vertebrate, and in fish part of it is believed to control how they change color.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: 'The pituitary gland is found in all vertebrates'; 'in fish, it is believed to control physiological color change' (via the intermediate lobe's MSH). https://en.wikipedia.org/wiki/Pituitary_gland",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This structure's name comes from a Latin word for slime, from an old belief, going back to Galen, that it produced nasal mucus.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Galen described the gland as part of a series of organs for excreting nasal mucus; Vesalius called it the 'gland in which slime (pituita) drips'; the mucus idea was debunked in the 17th century. https://en.wikipedia.org/wiki/Pituitary_gland",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Robert Wadlow grew to 8 ft 11.1 in because this structure was enlarged and pumping out too much growth hormone.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Wadlow's height was 8 ft 11.1 in (2.72 m), caused by hypertrophy of his pituitary gland, which produced an abnormally high level of human growth hormone. https://en.wikipedia.org/wiki/Robert_Wadlow",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This pea-sized structure hanging below the brain is called the 'master' of the endocrine system, because it directs the thyroid, adrenals, ovaries and testes.",
+     "verdict": "ok",
+     "evidence": "Pituitary Network Association: a 'small, pea-sized gland located at the base of the brain', called 'The Master Gland', that signals the thyroid gland, adrenal glands, ovaries and testes. https://pituitary.org/item/pituitary-gland/",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -21489,6 +22661,44 @@
     }
    ]
   },
+  "poppy": {
+   "id": "poppy",
+   "answer": "Poppy",
+   "checks": [
+    {
+     "position": 1,
+     "text": "In 2009 Tasmania's attorney-general claimed that wallabies were eating this crop, getting 'as high as a kite' and leaving crop circles in the fields.",
+     "verdict": "ok",
+     "evidence": "AP, June 25, 2009: Tasmania Attorney-General Lara Giddings said wallabies enter poppy fields 'getting as high as a kite and going around in circles' and 'We see crop circles in the poppy industry from wallabies that are high' https://www.nbcnews.com/id/wbna31539546",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Claude Monet's 1873 painting of a woman with a parasol and a child near Argenteuil, shown at the first Impressionist exhibition, is named for this red flower.",
+     "verdict": "ok",
+     "evidence": "Monet's Les Coquelicots (Poppy Field near Argenteuil), completed 1873, shows a woman with a parasol accompanied by a child and was shown the next year at the First Impressionist Exhibition https://en.wikipedia.org/wiki/The_Poppy_Field_near_Argenteuil",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In 1903 California made a golden-orange wild species of this its official state flower; its petals close at night and in cloudy weather.",
+     "verdict": "ok",
+     "evidence": "California poppy became the official state flower of California in 1903; petals close at night and in cold, windy weather and may stay shut on overcast days https://en.wikipedia.org/wiki/Eschscholzia_californica",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Inspired by John McCrae's 1915 poem 'In Flanders Fields', people have worn a red paper or silk version of this flower since World War I to remember the war dead.",
+     "verdict": "ok",
+     "evidence": "McCrae's poem was written and published in 1915; Moina Michael read it in November 1918, two days before the armistice, vowed to wear a red poppy and bought fabric/silk poppies; the Poppy Factory made fabric and paper blooms https://www.history.com/articles/world-war-i-poppy-remembrance-symbol-veterans-day",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "poseidon": {
    "id": "poseidon",
    "answer": "Poseidon",
@@ -21678,6 +22888,16 @@
      "fix": "Legend says a monk first twisted this knotted snack to look like arms crossed in prayer, and today it is sold both soft and hard.",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 3,
+     "text": "In January 2002, George W. Bush told reporters he had choked on one of these and passed on his mother's advice: 'chew before you swallow.'",
+     "verdict": "loose",
+     "evidence": "Public Papers, 'Remarks on Departure for East Moline, Illinois, and an Exchange With Reporters,' Jan 14, 2002: Bush says 'My mother always said when you're eating pretzels, chew before you swallow' and 'I hit the deck and woke up'; he never says he choked (same text at https://georgewbush-whitehouse.archives.gov/news/releases/2002/01/print/20020114-1.html). AP report: Dr. Richard Tubb said 'He fainted due to a temporary decrease in heart rate brought on by swallowing a pretzel' and that Bush said it 'didn't seem to go down right.' https://www.govinfo.gov/content/pkg/PPP-2002-book1/html/PPP-2002-book1-doc-pg57.htm https://www.heraldnet.com/news/bush-recovers-quickly-after-choking-on-pretzel-fainting/",
+     "problem": "Bush never told reporters he choked. On Jan 14, 2002 he said only 'My mother always said when you're eating pretzels, chew before you swallow. Listen to your mother' and that he 'hit the deck and woke up.' The White House doctor said he fainted from a drop in heart rate brought on by swallowing the snack, and officials avoided the word 'choking.' The quote and the mother's advice are correct.",
+     "fix": "In January 2002, George W. Bush briefly fainted after swallowing one of these, then joked to reporters with his mother's advice: 'chew before you swallow.'",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -23086,6 +24306,16 @@
      "evidence": "Wikipedia: introduced September 2002; the National Museum of American History holds an original, noted as 'the first successful domestic robot'. https://en.wikipedia.org/wiki/Roomba",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 1,
+     "text": "This gadget's maker built PackBot military robots, which searched the World Trade Center rubble and were the first to assess Japan's wrecked Fukushima nuclear plant.",
+     "verdict": "loose",
+     "evidence": "Wikipedia PackBot: used 'to aid searching through the debris of the World Trade Center after 9/11' and 'the first to assess the site' at Fukushima. PopSci (18 April 2011): PackBots went through the doors of the Unit 3 and Unit 1 reactor buildings on Sunday; a bomb-disposal robot 'became the first robot to enter' a reactor building; Japanese monitoring robots were reportedly at the site earlier. IEEE Spectrum (20 April 2011): the T-Hawk drone surveyed the reactor buildings of Units 1, 3 and 4 on Friday, 15 April 2011. https://en.wikipedia.org/wiki/PackBot https://www.popsci.com/technology/article/2011-04/video-robots-finally-enter-crippled-japanese-nuclear-reactor-find-high-radiation-levels/ https://spectrum.ieee.org/robotic-aerial-vehicle-at-fukushima-reactors",
+     "problem": "PackBots were the first robots to enter the Fukushima reactor buildings (17 April 2011), but not the first robots to assess the plant. A Honeywell T-Hawk drone surveyed the reactor buildings of Units 1, 3 and 4 from the air on 15 April 2011, two days earlier, and PopSci notes reports of Japanese monitoring robots at the site before the PackBots. The World Trade Center search is supported.",
+     "fix": "This gadget's maker built PackBot military robots, which searched the World Trade Center rubble and were the first robots inside the reactor buildings at Japan's wrecked Fukushima plant.",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -23443,6 +24673,44 @@
      "verdict": "ok",
      "evidence": "The world's largest hot desert; the name comes from Arabic ṣaḥrāʾ, meaning 'desert'. https://en.wikipedia.org/wiki/Sahara",
      "checkedOn": "2026-10-12",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "saliva": {
+   "id": "saliva",
+   "answer": "Saliva",
+   "checks": [
+    {
+     "position": 1,
+     "text": "In 2006 French scientists found opiorphin, a painkiller in this bodily fluid that worked up to six times better than morphine in tests on rats.",
+     "verdict": "ok",
+     "evidence": "Nature News (13 November 2006): Catherine Rougeot's team at the Pasteur Institute in Paris found opiorphin by analysing human saliva samples; it was 'up to six times more potent than morphine when tested in rats'. https://www.nature.com/news/2006/061113/full/news061113-4.html",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "An early Japanese rice drink called kuchikamizake relied on an enzyme in this fluid to turn the grain's starch into sugar for wild yeast to ferment.",
+     "verdict": "ok",
+     "evidence": "Wikipedia (https://en.wikipedia.org/wiki/Kuchikamizake): made from chewed rice with saliva as the fermentation starter, and 'one of the earliest types of Japanese alcoholic drinks'. Kikkoman: 'Amylase in saliva breaks down starch into sugars', which are then fermented by yeast as the mixture ferments naturally. https://www.kikkoman.com/en/kiifc/journal/no36_koujikin.html",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Edible-nest swiftlets build their cup-shaped nests almost entirely from strands of this, which harden in air and are later cooked into a pricey Chinese soup.",
+     "verdict": "ok",
+     "evidence": "Wikipedia (https://en.wikipedia.org/wiki/Edible-nest_swiftlet): the nest is 'made exclusively of solidified saliva' and is the main ingredient of bird's nest soup, a pricey Chinese delicacy. Frontiers in Pharmacology: the nest cement 'is soft and viscous, but gradually dries and hardens when exposed to air'; nests are 'half bowl shaped', with only traces of feathers. https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2021.631136/full",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Ivan Pavlov's dogs famously learned to start producing this watery mouth fluid at a signal such as a metronome or buzzer, before any food arrived.",
+     "verdict": "ok",
+     "evidence": "Wikipedia (https://en.wikipedia.org/wiki/Classical_conditioning): Pavlov 'presented a stimulus (e.g. the sound of a metronome) and then gave the dog food; after a few repetitions, the dogs started to salivate in response to the stimulus.' OUP blog: the English 'bell' is a mistranslation of zvonok (buzzer). https://blog.oup.com/2014/11/ivan-pavlov-surprising-facts/",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -24233,6 +25501,44 @@
     }
    ]
   },
+  "silly-putty": {
+   "id": "silly-putty",
+   "answer": "Silly Putty",
+   "checks": [
+    {
+     "position": 1,
+     "text": "Credit for inventing this toy is disputed, with claims for a General Electric engineer in New Haven and a Dow Corning chemist, both hunting for a wartime rubber substitute.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: 'Credit for the invention of Silly Putty is disputed', with Earl Warrick of Dow Corning and James Wright of General Electric in New Haven credited, amid government-funded wartime research into synthetic rubber. Wright's own article calls him 'an engineer at General Electric's New Haven laboratory' seeking a rubber substitute in WWII. https://en.wikipedia.org/wiki/Silly_Putty https://en.wikipedia.org/wiki/James_Wright_(inventor)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The Apollo 8 crew took this toy into lunar orbit in 1968 and used its stickiness to hold tools in place in zero gravity.",
+     "verdict": "ok",
+     "evidence": "Mental Floss: 'In 1968, Apollo 8 astronauts took Silly Putty to lunar orbit with them in a specially crafted sterling-silver egg... It was used to hold down tools in zero gravity.' Wikipedia agrees on lunar orbit and securing tools. https://www.mentalfloss.com/fun/toys/15-facts-about-silly-putty",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Its marketer borrowed $147 to pack one-ounce portions into plastic eggs sold for $1, and after a New Yorker mention he sold over 250,000 in three days.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Peter Hodgson borrowed $147, packed one-ounce portions into plastic eggs sold for $1, and after a New Yorker mention 'sold over 250,000 eggs of silly putty in three days'. https://en.wikipedia.org/wiki/Silly_Putty",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This stretchy silicone toy bounces when dropped, snaps when yanked sharply, and could once copy pictures straight off a newspaper page.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: it 'bounces when dropped from a height, but breaks when struck or stretched sharply' and could once 'transfer newspaper images to other surfaces' before soy-based inks. https://en.wikipedia.org/wiki/Silly_Putty",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "simone-biles": {
    "id": "simone-biles",
    "answer": "Simone Biles",
@@ -24343,6 +25649,46 @@
      "verdict": "ok",
      "evidence": "Wikipedia: Odysseus had 'all of his sailors plug their ears with beeswax and tie him to the mast' (https://en.wikipedia.org/wiki/Siren_(mythology)); Starbucks' logo is based on 'a twin-tailed mermaid, or Siren', which is now the brand's only symbol. This page does not mention the crown, but the logo's crowned siren is well documented. https://www.starkinsider.com/2011/01/starbucks-unveils-new-40th-anniversary-logo-branding-news.html",
      "checkedOn": "2026-10-19",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "sirius": {
+   "id": "sirius",
+   "answer": "Sirius",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This star's faint companion, first seen in 1862 by Alvan Graham Clark while testing a new 18.5-inch telescope lens, turned out to be a white dwarf about the size of Earth.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: 'On 31 January 1862, American telescope-maker and astronomer Alvan Graham Clark first observed the faint companion' during testing of an 18.5-inch (470 mm) aperture refractor for Dearborn Observatory; Sirius B, a white dwarf, 'has nearly the diameter of the Earth'. https://en.wikipedia.org/wiki/Sirius",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Ancient Egyptians worshipped this star as the goddess Sopdet, and its first dawn appearance each year came just before the Nile's annual flood.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the Egyptians 'worshipped it as the goddess Sopdet'; its heliacal rising came just before the Nile's annual flood. https://en.wikipedia.org/wiki/Sirius",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The Greeks linked this star's late-summer reappearance to the hottest stretch of the year, which is why that season is still called the 'dog days'.",
+     "verdict": "loose",
+     "evidence": "Wikipedia: Greek observers saw the star's morning appearance as one that 'heralded the hot and dry summer'; 'The season following the star's reappearance came to be known as the dog days.' https://en.wikipedia.org/wiki/Sirius",
+     "problem": "The star's reappearance did not come in late summer. Wikipedia says the Greeks saw its morning rising as the herald of the hot, dry summer; in ancient Greece the heliacal rising fell in July, about a month after the solstice, which is midsummer. The dog days followed it.",
+     "fix": "The Greeks linked this star's midsummer reappearance to the hottest stretch of the year, which is why that season is still called the 'dog days'.",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "About 8.6 light-years away in the constellation Canis Major, this star is the brightest in Earth's night sky.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: 'Sirius is the brightest star in the night sky, located in the southern constellation of Canis Major'; 'At a distance of 2.64 parsecs (8.6 ly)'. https://en.wikipedia.org/wiki/Sirius",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -24485,6 +25831,44 @@
      "problem": "The eyelid figure (about 0.5 mm whole-skin) is supported, but the sources I opened put the top of the range at about 4 mm, and on the heels, not on the palms and soles in general: Leeds says 4.0 mm and Medical News Today says up to 4 mm. None supports 'more than 4 mm', and none gives the palms a 4 mm thickness. The palms-and-soles figure that is usually quoted, 1.5 mm, is for the epidermis only.",
      "fix": "This organ is only about half a millimetre thick on the eyelids but up to about 4 mm thick on the heels of the feet.",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "skype": {
+   "id": "skype",
+   "answer": "Skype",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This program was written by four Estonian programmers, and its calls ran on a peer-to-peer design borrowed from the file-sharing service Kazaa.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the software 'was created by Estonians Ahti Heinla, Priit Kasesalu, Jaan Tallinn, and Toivo Annus' (the lead says 'four Estonian developers'), 'using a P2P protocol like that of Kazaa'. https://en.wikipedia.org/wiki/Skype",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "eBay bought this service in 2005 for about $2.6 billion, then sold 65% of it to a group of investors in 2009.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: 'In September 2005, eBay acquired it for $2.6 billion' (body: about $2.5 billion up front plus performance payments, so 'about' covers it); in 2009 investors 'bought 65% of Skype for $1.9 billion from eBay'. https://en.wikipedia.org/wiki/Skype",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In 2013 Microsoft shut down its own Windows Live Messenger in favor of this service, which it had bought two years earlier.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: 'In May 2011, Microsoft bought Skype for $8.5 billion and used it to replace its own Windows Live Messenger'; Microsoft discontinued Windows Live Messenger in 2013. https://en.wikipedia.org/wiki/Skype",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This free internet voice and video calling app, launched in 2003, had over 660 million registered accounts by the end of 2010.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: first released on 29 August 2003; 'At the end of 2010, there were over 660 million worldwide users' (registered users). https://en.wikipedia.org/wiki/Skype",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -24679,6 +26063,46 @@
      "verdict": "ok",
      "evidence": "Snapstreaks count consecutive days two users have snapped each other and are lost if both do not send a Snap within 24 hours; the ghost mascot is kept in the logo. https://en.wikipedia.org/wiki/Snapchat",
      "checkedOn": "2026-10-12",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "sneeze": {
+   "id": "sneeze",
+   "answer": "Sneeze",
+   "checks": [
+    {
+     "position": 1,
+     "text": "An ancient Greek book of 'Problems' credited to Aristotle asks why the sun's heat brings on this reflex, and guesses that the heat makes moisture the body has to expel.",
+     "verdict": "loose",
+     "evidence": "Problems XXXIII (translation): 'Why is it that one sneezes more after one has looked at the sun? Is it because the sun engenders heat and so causes movement... by setting up movement they cause heat and create breath more quickly from the moisture; and it is the escape of this breath which causes sneezing.' Wikipedia (https://en.wikipedia.org/wiki/Photic_sneeze_reflex) instead paraphrases it as heat causing sweating in the nose. https://www.mun.ca/biology/scarr/Aristotle_on_Sneezing.html",
+     "problem": "The pseudo-Aristotelian Problems does ask about the sun and this reflex, but its answer is not that heat makes moisture to expel. In the translated text the question is why one does it more after looking at the sun, and the answer is that the sun's heat causes movement that creates breath from moisture, and the escape of that breath is the reflex. Wikipedia's 'sweating inside the nose' paraphrase is not what the text says.",
+     "fix": "An ancient Greek book of 'Problems' credited to Aristotle asks why looking at the sun brings on this reflex, and guesses that its heat turns moisture into breath that must escape.",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Donna Griffiths of the UK began a record-long fit of these on 13 January 1981 and had her first day free of them in September 1983.",
+     "verdict": "ok",
+     "evidence": "Guinness World Records: Donna Griffiths (UK) 'started sneezing on 13 January 1981' and 'achieved her first sneeze-free day on 16 September 1983' (976 days). https://www.guinnessworldrecords.com/world-records/67595-longest-sneezing-fit",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "One of the oldest surviving copyrighted American films, shot by Edison's company in 1894, is five seconds of an assistant taking a pinch of snuff and doing this.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: shot on 7 January 1894, produced by the Edison Manufacturing Company, running time about 5 seconds; Fred Ott, 'one of Thomas Edison's assistants', 'takes a pinch of snuff and sneezes'; it is 'the second oldest surviving U.S. motion picture to be copyrighted', so 'one of the oldest' holds. https://en.wikipedia.org/wiki/Fred_Ott%27s_Sneeze",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Dust or pollen irritating the inside of your nose sets off this explosive reflex, and people nearby often answer it with 'Bless you'.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the reflex is 'usually caused by foreign particles irritating the nasal mucosa', including allergens; in English-speaking countries a common reply is '[May God] bless you'. https://en.wikipedia.org/wiki/Sneeze",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -25871,6 +27295,44 @@
      "verdict": "ok",
      "evidence": "Wikipedia: the HBO series follows the Roy family, owners of the conglomerate Waystar RoyCo, and their fight for control of the company as the Roy children vie for prominence. https://en.wikipedia.org/wiki/Succession_(TV_series)",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "sudoku": {
+   "id": "sudoku",
+   "answer": "Sudoku",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This puzzle's modern form was most likely devised by Howard Garns, a 74-year-old retired architect from Indiana, and first printed by Dell Magazines in 1979.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: modern sudoku was 'most likely designed anonymously by Howard Garns, a 74-year-old retired architect and freelance puzzle constructor from Connersville, Indiana, and first published in 1979 by Dell Magazines as Number Place'. https://en.wikipedia.org/wiki/Sudoku",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "A retired Hong Kong judge from New Zealand wrote a computer program to generate this puzzle and got The Times of London to start running it in November 2004.",
+     "verdict": "ok",
+     "evidence": "Wayne Gould was born in Hawera, New Zealand, was a judge in Hong Kong's criminal courts until 1997, spent six years on a puzzle-generating program, and got the London Times to publish it starting November 2004 (Sudoku article: November 12, 2004). https://en.wikipedia.org/wiki/Wayne_Gould https://en.wikipedia.org/wiki/Sudoku",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In 2012 mathematicians at University College Dublin used a supercomputer search to prove that this puzzle needs at least 17 starting numbers to have only one solution.",
+     "verdict": "ok",
+     "evidence": "Scientific American: Gary McGuire of University College Dublin posted the proof on January 1, 2012, after an exhaustive search run at the Irish Centre for High-End Computing; arXiv abstract confirms no 16-clue puzzle exists, so 17 is the minimum. https://www.scientificamerican.com/article/mathematician-claims-breakthrough/ https://arxiv.org/abs/1201.0749",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This Japanese-named number puzzle asks you to fill a 9×9 grid so that every row, column and 3×3 box holds the digits 1 to 9 exactly once.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the name is Japanese (shortened from Suji wa dokushin ni kagiru, 'the digits must be single'); the puzzle fills a 9x9 grid so each row, column and 3x3 box contains 1-9. https://en.wikipedia.org/wiki/Sudoku",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -28924,6 +30386,22 @@
      "evidence": "Largest moon of Saturn; only moon with a dense atmosphere (surface pressure ~1.45 atm); methane/ethane lakes. https://en.wikipedia.org/wiki/Titan_(moon)",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 2,
+     "text": "Found in 1655, this moon was called simply 'Saturni Luna' by its discoverer and got its present name only in 1847, from astronomer John Herschel.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Huygens discovered it on 25 March 1655 and named it 'Saturni Luna' (or 'Luna Saturni'); the name Titan comes from John Herschel's 1847 'Results of Astronomical Observations... at the Cape of Good Hope'. Astronomy.com: 'named by John Herschel in 1847.' https://en.wikipedia.org/wiki/Titan_(moon) https://www.astronomy.com/today-in-the-history-of-astronomy/march-25-1655-christiaan-huygens-discovers-titan/",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Saturn's largest moon is bigger than the planet Mercury, and lakes of liquid methane dot its surface.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: about 6% larger in diameter than Mercury (though only about 40% as massive); its lakes and seas are 'dominated by methane', with smaller amounts of ethane and nitrogen, and lie mostly in the polar regions. https://en.wikipedia.org/wiki/Titan_(moon)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -29351,6 +30829,46 @@
      "verdict": "ok",
      "evidence": "Jalopnik: in Syracuse's Irish Tipperary Hill neighborhood, a red-over-green light installed in the 1920s was seen as British superiority; local boys threw rocks at it until the city put green on top. https://jalopnik.com/2060232/tipperary-hill-traffic-light-upside-down/",
      "checkedOn": "2026-10-23",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "treasure-island": {
+   "id": "treasure-island",
+   "answer": "Treasure Island",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This novel's treacherous coxswain Israel Hands takes his name from a real member of Blackbeard's crew, whom Blackbeard reportedly shot in the knee.",
+     "verdict": "ok",
+     "evidence": "Wikipedia (Israel Hands): Johnson wrote that 'Hands was shot in the knee when Teach fired at another of his crew' (the article calls the story likely fictional, which 'reportedly' covers); his name is the basis for the novel's Hands, the Hispaniola's coxswain. https://en.wikipedia.org/wiki/Israel_Hands",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This novel's author wanted to call it 'The Sea Cook', and it first ran in a boys' magazine under the pen name 'Captain George North'.",
+     "verdict": "loose",
+     "evidence": "Wikipedia (Treasure Island): 'Stevenson wanted to title the book The Sea Cook' but the editor chose another title for the Young Folks serial. Wikipedia (Young Folks): a 'weekly children's literary magazine' that serialised the novel from 1 October 1881 to 28 January 1882 under the pseudonym Captain George North. https://en.wikipedia.org/wiki/Young_Folks_(magazine)",
+     "problem": "Young Folks was a children's magazine for boys and girls, not a boys' magazine. The Sea Cook title and the 'Captain George North' pen name are correct.",
+     "fix": "This novel's author wanted to call it 'The Sea Cook', and it first ran in a children's magazine under the pen name 'Captain George North'.",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This adventure story grew out of a rainy 1881 holiday in Braemar, Scotland, when its author set out to amuse his young stepson with a map.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: inspiration came 'in summer of 1881 in Braemar, Scotland, when bad weather kept the family inside'; to amuse his stepson, 'he used the idea of a secret map as the basis of a story about hidden treasure'. https://en.wikipedia.org/wiki/Treasure_Island",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This Robert Louis Stevenson novel follows young Jim Hawkins and the one-legged ship's cook Long John Silver, whose parrot is named Captain Flint.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Long John Silver is 'The one-legged cook aboard the Hispaniola', and his parrot is named Captain Flint, after the pirate. https://en.wikipedia.org/wiki/Treasure_Island",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -29911,6 +31429,44 @@
     }
    ]
   },
+  "uno": {
+   "id": "uno",
+   "answer": "Uno",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This card game's rights were sold in 1972 for $50,000 plus 10 cents a copy to a group led by Robert Tezak, whose funeral parlor housed the company's offices.",
+     "verdict": "ok",
+     "evidence": "Wikipedia (Merle Robbins): 'In 1972, he sold the rights to UNO to International Games for $50,000 plus royalties of 10 cents per game.' Wikipedia (Uno): the buyers were a group of friends led by Robert Tezak, a funeral parlor owner, who 'formed International Games, Inc., to market Uno, with offices behind his funeral parlor'. https://en.wikipedia.org/wiki/Uno_(card_game)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "An Ohio barber invented this card game in 1971 to settle an argument with his son over the rules of Crazy Eights, and first sold it from his barbershop.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Robbins was 'an American barber from Reading, Ohio'; 'In 1971, he invented UNO to resolve an argument with his son Ray, a teacher, about the rules of Crazy Eights'; 'At first, he sold them from his barber shop.' https://en.wikipedia.org/wiki/Merle_Robbins",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In 2019 this game's official Twitter account upset many fans by saying that piling a draw card onto another one, called 'stacking', is not allowed.",
+     "verdict": "ok",
+     "evidence": "Today: on 4 May 2019 @realUNOgame tweeted that if someone plays a +4 you must draw 4 and lose your turn; many fans pushed back, and asked whether a +2 could go on a +2, the account replied 'No.' Wikipedia also notes 'widespread Twitter surprise in 2019 when Mattel stated that stacking was not part of the standard rules'. https://www.today.com/today/amp/tdna153640",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "In this Mattel card game of colored number cards, Skips and Wild Draw Fours, you must call out its name, Spanish for 'one', when down to your last card.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Uno is a Mattel game with Skip and Wild Draw Four cards; a player must call its name when down to one card; the name means 'one' in Spanish and Italian. https://en.wikipedia.org/wiki/Uno_(card_game)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "uranus": {
    "id": "uranus",
    "answer": "Uranus",
@@ -30059,6 +31615,44 @@
      "verdict": "ok",
      "evidence": "WHO measles fact sheet: a safe, effective measles vaccine exists and is routinely given; polio vaccine (Salk's injected version) is standard. https://www.who.int/news-room/fact-sheets/detail/measles",
      "checkedOn": "2026-10-12",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "valentina-tereshkova": {
+   "id": "valentina-tereshkova",
+   "answer": "Valentina Tereshkova",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This Russian lawmaker successfully proposed the 2020 constitutional change that reset Vladimir Putin's presidential term count to zero, letting him run again.",
+     "verdict": "ok",
+     "evidence": "Meduza: in March 2020 United Russia deputy Tereshkova proposed an amendment that would zero out the incumbent president's term count (or alternatively lift term limits); Wikipedia says she successfully proposed lifting Putin's term limit. The adopted change was the reset. https://meduza.io/en/feature/2020/03/10/the-forever-president https://en.wikipedia.org/wiki/Valentina_Tereshkova",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Before her selection, this former textile factory worker was an amateur skydiver, and she later married fellow cosmonaut Andriyan Nikolayev.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: before her selection she was a textile factory worker and an amateur skydiver; she married cosmonaut Andriyan Nikolayev on 3 November 1963. https://en.wikipedia.org/wiki/Valentina_Tereshkova",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "On her only flight she orbited Earth 48 times, logging more time aloft than all the American astronauts before her combined.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: she orbited the Earth 48 times, and on that flight logged more flight time than the combined times of all American astronauts before then; she never flew again. https://en.wikipedia.org/wiki/Valentina_Tereshkova",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This Soviet cosmonaut, call sign 'Chaika', became the first woman in space when she flew Vostok 6 alone in June 1963.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: call sign 'Chaika'; Vostok 6, a solo flight, launched 16 June 1963, making her the first woman in space. https://en.wikipedia.org/wiki/Valentina_Tereshkova",
+     "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
    ]
@@ -30581,6 +32175,44 @@
     }
    ]
   },
+  "vine": {
+   "id": "vine",
+   "answer": "Vine",
+   "checks": [
+    {
+     "position": 1,
+     "text": "In 2013 Dunkin' Donuts aired what was billed as the first TV ad made from a single clip on this app: a latte flipping a coin before a football game.",
+     "verdict": "ok",
+     "evidence": "Adweek says Dunkin' ran 'most certainly the first TV ad made entirely from a single Vine' during ESPN's Monday Night Football pregame show: an animated latte flips a coin to signal the start of a football game. Wikipedia dates it September 9, 2013. https://www.adweek.com/brand-marketing/dunkin-donuts-launching-first-tv-ad-made-entirely-vine-152267/ https://en.wikipedia.org/wiki/Vine_(service)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Days after buying Twitter in 2022, Elon Musk polled users on reviving this app, and about 70 percent of millions of votes said yes.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Musk posted a 'Bring back Vine?' poll on October 30, 2022 (days after the late-October Twitter takeover); over 4.9 million votes, 69.6% in favor. https://en.wikipedia.org/wiki/Vine_(service)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Shawn Mendes first drew a following on this app in 2013 with a very short cover of Justin Bieber's 'As Long as You Love Me'.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Mendes 'started attracting viewers after he posted a cover from Justin Bieber's \"As Long as You Love Me\" on the social video app Vine in 2013', known for six-second snippets. https://en.wikipedia.org/wiki/Shawn_Mendes",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This Twitter-owned app, shut down in 2017, let users share looping videos no more than six seconds long.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Vine let users record clips up to six seconds long, was bought by Twitter, and Twitter officially shut it down on January 17, 2017. https://en.wikipedia.org/wiki/Vine_(service)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "violin": {
    "id": "violin",
    "answer": "Violin",
@@ -30927,6 +32559,44 @@
     }
    ]
   },
+  "washington-crossing-the-delaware": {
+   "id": "washington-crossing-the-delaware",
+   "answer": "Washington Crossing the Delaware",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The first version of this painting survived a fire in the artist's studio, only to be destroyed in a British bombing raid on Bremen in 1942.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the first version was damaged by fire in Leutze's studio, restored, acquired by the Kunsthalle Bremen, and destroyed on 5 September 1942 in a bombing raid by the British Royal Air Force. https://en.wikipedia.org/wiki/Washington_Crossing_the_Delaware_(1851_painting)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "American landscape painter Worthington Whittredge posed for both the commanding general and a steersman in this canvas, painted in Düsseldorf with the Rhine as the model for its river.",
+     "verdict": "ok",
+     "evidence": "Whittredge article: 'At Düsseldorf, Whittredge befriended Bierstadt and posed for Leutze as both George Washington and a steersman.' Painting article: 'As the painting was done in Düsseldorf, the model of the river in the background is not the Delaware, but the Rhine.' https://en.wikipedia.org/wiki/Worthington_Whittredge https://en.wikipedia.org/wiki/Washington_Crossing_the_Delaware_(1851_painting)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "A smaller copy of this painting hung in the White House for decades until 2014, then sold at Christie's in 2022 for about $45 million.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the smaller third version 'hung in the White House receiving room from 1979 to 2014', and 'In May 2022, the third version of the painting was auctioned by Christie's and sold for $45 million.' https://en.wikipedia.org/wiki/Washington_Crossing_the_Delaware_(1851_painting)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Emanuel Leutze painted this 1851 scene of the future first president standing in a rowboat among river ice on Christmas night, 1776, before the Battle of Trenton.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Leutze's 1851 painting shows Washington standing in a rowboat during the crossing on the night of December 25-26, 1776, before the Battle of Trenton the next morning. https://en.wikipedia.org/wiki/Washington_Crossing_the_Delaware_(1851_painting)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "water": {
    "id": "water",
    "answer": "Water",
@@ -31005,6 +32675,44 @@
     }
    ]
   },
+  "wayne-gretzky": {
+   "id": "wayne-gretzky",
+   "answer": "Wayne Gretzky",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This athlete tucked the right side of his jersey into his pants because his boyhood team's sweaters, sized for ten-year-olds, were too big, and he kept the habit all career.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: at about six he played on a team of ten-year-olds whose sweaters were far too large, so he tucked the right side into his pants, and he continued doing this throughout his NHL career. https://en.wikipedia.org/wiki/Wayne_Gretzky",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Before this athlete's last game, at Madison Square Garden in 1999, both the Canadian and American anthems were altered to mention him.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: before his last game at Madison Square Garden on 18 April 1999, both anthems were played with lyrics changed for him: Bryan Adams ad-libbed a line in O Canada and the Star-Spangled Banner was altered to mention him. (The cited NHL.com article describes the ceremony but not the anthems.) https://en.wikipedia.org/wiki/Wayne_Gretzky",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In 1988 this player was traded to Los Angeles in a deal that sent back two players, three first-round picks and $15 million in cash.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: in 1988 Edmonton received Jimmy Carson, Martin Gélinas, $15 million in cash and three first-round picks (1989, 1991, 1993) from Los Angeles. https://en.wikipedia.org/wiki/Wayne_Gretzky",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Nicknamed 'The Great One', this Canadian hockey star wore No. 99, a number the NHL later retired for every team.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the NHL retired No. 99 league-wide at the 2000 All-Star Game. https://en.wikipedia.org/wiki/Wayne_Gretzky",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "whatsapp": {
    "id": "whatsapp",
    "answer": "WhatsApp",
@@ -31046,6 +32754,46 @@
      "text": "This Meta-owned messaging app, used by billions, takes its name from a pun on a casual greeting that asks how someone is doing.",
      "verdict": "ok",
      "evidence": "Wikipedia: 'The name of the app is meant to sound like \"what's up\"'; it is owned by Meta Platforms and had 3 billion monthly active users as of May 2025. https://en.wikipedia.org/wiki/WhatsApp",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "wheel-of-fortune": {
+   "id": "wheel-of-fortune",
+   "answer": "Wheel of Fortune",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This game show's 1973 pilot was called 'Shopper's Bazaar', and for years its winners spent their money on prizes in onstage shopping rounds.",
+     "verdict": "ok",
+     "evidence": "The 1973 pilot was titled Shopper's Bazaar; shopping rounds lasted until October 1987 in syndication and until 1989 on NBC https://en.wikipedia.org/wiki/Wheel_of_Fortune_(American_game_show)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "NBC's president rejected this show's 1981 pick for host, a Los Angeles TV weatherman, as 'too local', until the show's creator halted tapings.",
+     "verdict": "loose",
+     "evidence": "Silverman called KNBC weatherman Sajak 'too local'; Griffin imposed a 'moratorium on new tapings', and the issue became moot when Silverman was dismissed and replaced https://en.wikipedia.org/wiki/Pat_Sajak ; Griffin said he 'would stop production if Sajak was not allowed to become host' https://en.wikipedia.org/wiki/Wheel_of_Fortune_(American_game_show) ; 'Silverman lost his job shortly after rejecting Sajak, and Griffin was then able to hire him' https://www.cheatsheet.com/news/why-pat-sajak-almost-didnt-become-the-wheel-of-fortune-host.html",
+     "problem": "Sources disagree on how the veto ended. The show's Wikipedia page says Griffin threatened to stop production and Silverman agreed; Sajak's page says Griffin froze tapings but the issue became moot when Silverman was dismissed; Cheat Sheet says Silverman lost his job and then Griffin hired Sajak. 'Until the show's creator halted tapings' states a disputed cause as fact.",
+     "fix": "NBC's president vetoed this show's 1981 pick for host, a Los Angeles TV weatherman, as 'too local', but he soon lost his job and the weatherman was hired.",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In 1983 creator Merv Griffin replaced this show's theme with 'Changing Keys', a tune he wrote himself so he could collect royalties on both its network and syndicated versions.",
+     "verdict": "ok",
+     "evidence": "In 1983 Griffin's own composition 'Changing Keys' replaced 'Big Wheels', letting him 'derive royalties from that composition's use on both the network and syndicated versions' https://en.wikipedia.org/wiki/Wheel_of_Fortune_(American_game_show)",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Vanna White has revealed the letters on this show's puzzle board since 1982, and Ryan Seacrest took over from Pat Sajak as its host in 2024.",
+     "verdict": "ok",
+     "evidence": "Vanna White has 'been the show's co-host since 1982'; 'Since September 9, 2024, the show has been hosted by Ryan Seacrest and Vanna White', after Sajak retired in June 2024 https://en.wikipedia.org/wiki/Wheel_of_Fortune_(American_game_show)",
      "checkedOn": "2026-11-29",
      "checker": "claude-code-subagent"
     }
@@ -32282,6 +34030,32 @@
      "fix": "This fastener got its name from rubber galoshes that B.F. Goodrich launched in 1923 and named after the sound the device makes.",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    },
+    {
+     "position": 2,
+     "text": "Swedish-born engineer Gideon Sundbäck patented the modern form of this device in 1917 and also built the machine that made it in bulk.",
+     "verdict": "ok",
+     "evidence": "Wikipedia lists Sundback's U.S. patent 1,219,881 'Separable fastener', issued 20 March 1917 (filed 1914), and says 'Gideon Sundback also created the manufacturing machine for the new device'; America Comes Alive says he 'was born in Sweden in 1880', that 'In 1917, he patented changes he made to the 1913 design', and that he 'invented a machine that could make the separate strips with teeth.' https://en.wikipedia.org/wiki/Zipper https://americacomesalive.com/?p=10876",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Close to half of these devices worldwide come from a single Japanese firm, founded in Tokyo in 1934, whose three initials appear on many of them.",
+     "verdict": "loose",
+     "evidence": "Wikipedia YKK: founded by Tadao Yoshida in Higashi Nihonbashi, Tokyo in January 1934; 'approximately 45%' of the global market, with no year or basis and an 'as of?' tag. Wikipedia Zipper: 'YKK held 45 percent of world market share' per a 2003 Forbes report. Mental Floss: 'By one estimate, YKK makes half the zippers on Earth', without saying units or value. FashionNetwork (https://us.fashionnetwork.com/news/Ykk-invests-to-compete-in-entry-level-segment,802205.html, via search): 40% of worldwide sales in value but only 20% in volume. https://en.wikipedia.org/wiki/Zipper https://www.mentalfloss.com/article/68451/why-do-all-zippers-have-letters-ykk-them https://en.wikipedia.org/wiki/YKK",
+     "problem": "The 'close to half' figure is a market-share number, not a count of devices. Wikipedia's 45% comes from a 2003 Forbes report and is flagged as undated. A 2016-era FashionNetwork report citing Nikkei puts YKK at about 40% of world sales by value but only about 20% by volume (seen in search results; the page blocked a direct fetch). So saying close to half of the devices themselves come from this firm overstates it. Founding in Tokyo in January 1934 is confirmed.",
+     "fix": "By value, roughly 40 percent of the world's sales of these devices go to a single Japanese firm, founded in Tokyo in 1934, whose three initials appear on many of them.",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "A 2003 estimate gave a single Japanese firm, founded in Tokyo in 1934, about 45 percent of the world market for these devices, and its three initials appear on many of them.",
+     "verdict": "ok",
+     "evidence": "Wikipedia's Zipper article says Forbes reported the market in 2003 (Benjamin Fulford, 'Zipping Up the World', Forbes, 24 November 2003) and that 'YKK held 45 percent of world market share, followed by Optilon (8 percent) and Talon Zipper (7 percent).' I could not open the Forbes article itself (404). https://en.wikipedia.org/wiki/Zipper ; Wikipedia's YKK Group article says the firm was founded by Tadao Yoshida 'in Higashi Nihonbashi, Tokyo in January 1934' (first named San-es Shokai). https://en.wikipedia.org/wiki/YKK_Group ; Marketplace says a zipper will often 'say YKK' and that the letters stand for Yoshida Kogyo Kabushikikaisha. https://www.marketplace.org/story/2014/01/13/why-does-my-zipper-say-ykk",
+     "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
     }
    ]
   }
