@@ -1,7 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useCallback, useState } from "react";
 import { DailyGame } from "./DailyGame";
+import { HistorySheet } from "./HistorySheet";
 import { PracticeGame } from "./PracticeGame";
 import { PartyGame } from "./PartyGame";
 
@@ -9,13 +10,32 @@ type Mode = "daily" | "practice" | "party";
 
 export function HomeClient() {
   const [mode, setMode] = useState<Mode>("daily");
+  const [historyOpen, setHistoryOpen] = useState(false);
+  const openHistory = useCallback(() => setHistoryOpen(true), []);
+  const closeHistory = useCallback(() => setHistoryOpen(false), []);
 
-  if (mode === "practice") return <PracticeGame onExit={() => setMode("daily")} />;
-  if (mode === "party") return <PartyGame onExit={() => setMode("daily")} />;
+  let screen: React.ReactNode;
+  if (mode === "practice") {
+    screen = <PracticeGame onExit={() => setMode("daily")} onOpenHistory={openHistory} />;
+  } else if (mode === "party") {
+    screen = <PartyGame onExit={() => setMode("daily")} />;
+  } else {
+    screen = (
+      <DailyGame
+        onEnterPractice={() => setMode("practice")}
+        onEnterParty={() => setMode("party")}
+        onOpenHistory={openHistory}
+      />
+    );
+  }
+
   return (
-    <DailyGame
-      onEnterPractice={() => setMode("practice")}
-      onEnterParty={() => setMode("party")}
-    />
+    <>
+      {/* inert while the history is open, so Tab and clicks stay in the sheet. */}
+      <div className="flex min-h-0 flex-1 flex-col" inert={historyOpen}>
+        {screen}
+      </div>
+      {historyOpen && <HistorySheet onClose={closeHistory} />}
+    </>
   );
 }
