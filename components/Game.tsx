@@ -32,7 +32,8 @@ export interface GameConfig {
   /** Restored in-progress or finished round (daily resume). */
   restoredRound?: RoundState | null;
   onRoundChange?: (round: RoundState) => void;
-  onResolved?: (round: RoundState) => void;
+  /** Called once when a round finishes (not for a restored finished round). */
+  onResolved?: (round: RoundState, answer: string) => void;
   /**
    * The finished-round panel. On desktop it renders into a two-column grid:
    * give the answer block `lg:col-start-1 lg:row-start-1` and the follow-up
@@ -84,7 +85,7 @@ export function Game({ puzzle, config }: { puzzle: PuzzleDto; config: GameConfig
     setAnswer(res.answer);
     if (!resolvedRef.current) {
       resolvedRef.current = true;
-      config.onResolved?.(next);
+      config.onResolved?.(next, res.answer);
     }
     setAnnounce(
       next.status === "won"

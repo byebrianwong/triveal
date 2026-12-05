@@ -54,13 +54,30 @@ export function StreakChip({ streak }: { streak: number }) {
   );
 }
 
-/** Practice badge: points banked this session. */
-export function ScoreChip({ score }: { score: number }) {
-  return (
-    <div className="pill-gold flex items-center gap-1 rounded-full px-3 py-1 text-[13px] font-semibold lg:px-3.5 lg:py-1.5 lg:text-[15px]">
+/**
+ * Practice badge: points banked this session. With `onClick` it is a button
+ * that opens the review of this session's answers.
+ */
+export function ScoreChip({ score, onClick }: { score: number; onClick?: () => void }) {
+  const className =
+    "pill-gold flex items-center gap-1 rounded-full px-3 py-1 text-[13px] font-semibold lg:px-3.5 lg:py-1.5 lg:text-[15px]";
+  const content = (
+    <>
       <span aria-hidden>★</span>
       <span aria-label={`${score} points this session`}>{score}</span>
-    </div>
+    </>
+  );
+  if (!onClick) return <div className={className}>{content}</div>;
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      title="Review your answers"
+      className={`${className} hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold`}
+    >
+      {content}
+      <span className="sr-only-live">, review your answers</span>
+    </button>
   );
 }
 
