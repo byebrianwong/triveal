@@ -17014,7 +17014,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "Jane Goodall said in a 2002 radio interview that she was sure these creatures exist." },
       { position: 2, text: "The FBI agreed in 1976 to test a hair sample said to come from this creature, and the answer came back as deer." },
-      { position: 3, text: "In 1969 a county in Washington state made it a crime to kill one of these, with a fine of up to $10,000." },
+      { position: 3, text: "In 1969 one American county made it a crime to kill one of these creatures, with a fine of up to $10,000." },
       { position: 4, text: "This tall, hairy ape-man is said to leave giant tracks in the forests of the Pacific Northwest." },
     ],
     decoys: [
@@ -17375,7 +17375,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "In 1996 a college student named Jennifer Ringley set up one of these devices in her dorm room, and she kept the project going for seven years." },
       { position: 2, text: "Stores sold out of these devices in the spring of 2020, and some resellers charged double the normal price or more." },
-      { position: 3, text: "The first of these devices grew out of a camera set up at Cambridge University in 1991 so that researchers could check whether the coffee pot was empty." },
+      { position: 3, text: "The first of these devices was pointed at a coffee pot at Cambridge University in the early 1990s, so that researchers could check from their desks whether it was empty." },
       { position: 4, text: "This small device above a computer screen shows your face on Zoom calls, which is why some people keep a piece of tape over it." },
     ],
     decoys: [

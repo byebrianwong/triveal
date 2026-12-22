@@ -4081,6 +4081,14 @@
      "evidence": "On Science Friday with Ira Flatow in 2002, Goodall said \"I'm sure that they exist.\" https://blankonblank.org/?p=8772",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In 1969 one American county made it a crime to kill one of these creatures, with a fine of up to $10,000.",
+     "verdict": "ok",
+     "evidence": "Ordinance No. 69-01, passed April 1, 1969 (Skamania County), made any premeditated, wilful and wanton slaying of such a creature a felony, punishable by a fine not to exceed $10,000 and up to five years in county jail; it was amended in 1984. https://www.mentalfloss.com/culture/folklore-mythology/county-where-it-is-illegal-to-kill-bigfoot",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -34607,6 +34615,14 @@
      "evidence": "CBS News, Feb. 13, 2014: Anderson said Tinder got too distracting and 'I deleted my account to focus on the Olympics'; she won slopestyle gold on Feb. 9 and the article says her focus paid off. https://www.cbsnews.com/news/tinder-all-the-rage-in-sochi-olympic-village-say-snowboarders",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "An American scientist in Antarctica used this app to meet another researcher, who was camping a 45-minute helicopter ride away.",
+     "verdict": "ok",
+     "evidence": "An American scientist stationed in Antarctica widened the app's radius and matched with another researcher a 45-minute helicopter ride away, who was in her tent in the Dry Valleys; they met up before she left the continent. https://www.complex.com/pop-culture/a/j-duaine-hahn/tinder-antartica",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -37246,6 +37262,14 @@
      "evidence": "Cambridge timeline: camera set up in late 1991 and connected to the web in November 1993, making it the first webcam. https://www.cl.cam.ac.uk/coffee/qsf/timeline.html",
      "problem": "The 1991 camera fed only the lab's own network. It went on the web in November 1993, which is what made it the first webcam.",
      "fix": "The first of these devices grew out of a camera set up at Cambridge University in 1991 so that researchers could check whether the coffee pot was empty.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The first of these devices was pointed at a coffee pot at Cambridge University in the early 1990s, so that researchers could check from their desks whether it was empty.",
+     "verdict": "ok",
+     "evidence": "The Cambridge Computer Lab's own account says the camera was set up in 1991 on the Trojan Room coffee pot so researchers elsewhere in the building could check it from their desks and avoid fruitless trips. https://www.cl.cam.ac.uk/coffee/qsf/coffee.html Guinness World Records lists this Trojan Room camera under 'First webcam' (on the web from November 1993). https://www.guinnessworldrecords.com/world-records/114885-first-webcam",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }

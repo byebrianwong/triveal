@@ -519,25 +519,6 @@ Strong, varied clues, but the energy multiple in clue 1 needs a source or safer 
 - Now: Gram for gram, this tissue is among the most energy-hungry in the human body, using two to three times as much energy as typical brain tissue.
 - Suggested: Gram for gram, this tissue uses oxygen faster than almost any other in the human body, outpacing even the brain.
 
-## Space Shuttle (`space-shuttle`): needs_work
-
-The facts are great, but clues 1 and 2 give the answer away at once; open with the computer memory clue and trim the telltale details from the other two.
-
-**Clue 1.** The year, the foam-covered fuel tank and the launch pad give it away at once, and it is easier than clue 3.
-
-- Now: In 1995 woodpeckers drilled dozens of holes in the foam on the fuel tank of one of these craft, forcing it off the launch pad for repairs.
-- Suggested: Even after an upgrade, each main computer on these craft had only about one megabyte of memory, less than a typical phone photo takes up today.
-
-**Clue 2.** Astronauts on a craft in 1985 can only mean one thing to most players.
-
-- Now: In 1985 astronauts on one of these craft tried out rival soda cans designed by Coca-Cola and Pepsi.
-- Suggested: Coca-Cola and Pepsi each designed a special can so that the crew of one of these craft could try drinking soda in space.
-
-**Clue 3.** This is the hardest clue of the four, so it belongs in position 1; swap it with the woodpecker clue.
-
-- Now: Even after an upgrade, each main computer on these craft had only about one megabyte of memory, less than a typical phone photo takes up today.
-- Suggested: In 1995 woodpeckers pecked so many holes in the foam on one of these craft that NASA had to haul it back indoors for repairs.
-
 ## Squid Game (`squid-game`): needs_work
 
 Strong, varied clues; only clue 3 needs its Vans statistic corrected to the reported sales rise rather than searches.
@@ -624,15 +605,6 @@ Strong facts throughout, but clue 3 opens with a bare 'It' and should name the s
 - Now: It aired one of American television's first scripted interracial kisses, and Martin Luther King Jr talked Nichelle Nichols out of quitting the bridge crew.
 - Suggested: This show aired one of American television's first scripted interracial kisses, and Martin Luther King Jr talked Nichelle Nichols out of quitting its bridge crew.
 
-## Tinder (`tinder`): needs_work
-
-The facts are lively and well ordered; only the year in clue 2 looks doubtful and should be checked or dropped.
-
-**Clue 2.** The story was reported in February 2014, but the match itself may have happened in December 2013.
-
-- Now: In 2014 an American scientist in Antarctica used this app to meet another researcher, who was camping a 45-minute helicopter ride away.
-- Suggested: An American scientist in Antarctica used this app one night and found another researcher, who was camping a 45-minute helicopter ride away.
-
 ## Trumpet (`trumpet`): needs_work
 
 Excellent facts, but the obscure Haydn-Weidinger clue is harder than the Tutankhamun clue and should swap places with it.
@@ -667,12 +639,12 @@ A strong question; only the Holst claim in clue 2 needs checking or dropping.
 
 ## Bigfoot (`bigfoot`): needs_work
 
-All the facts are fun, but clue 1 gives the creature away at once and is easier than the Jane Goodall clue after it.
+The facts are excellent and all different, but the hair sample in clue 2 gives the answer away at once and is easier than clue 3, so drop the hair detail or swap the two clues.
 
-**Clue 1.** The FBI testing a creature's hair points most players straight to the answer, so it is too easy for clue 1.
+**Clue 2.** A hair sample sent to the FBI points straight at this one creature, so the clue is easier than clue 3.
 
 - Now: The FBI agreed in 1976 to test a hair sample said to come from this creature, and the answer came back as deer.
-- Suggested: Researchers have found that US states with more black bears tend to have more reported sightings of this creature.
+- Suggested: In 2019 the FBI released a 22-page file on this creature, which showed that its lab had agreed to run a test for believers in the 1970s.
 
 ## The Wright Brothers (`wright-brothers`): needs_work
 
@@ -781,6 +753,15 @@ Distinct, interesting facts in good order; clue 1 could be tightened.
 
 - Now: When a Tel Aviv ear, nose and throat doctor compared the soft palates of humans and other mammals in 1992, only humans had a proper one of these; two baboons had small, underdeveloped ones.
 - Suggested: A 1992 study by a Tel Aviv throat doctor found that, of all the mammals he examined, only humans had a fully formed one of these; two baboons had small, underdeveloped ones.
+
+## Webcam (`webcam`): good
+
+Four separate, true facts run from a puzzling dorm-room project to an obvious giveaway, and the coffee pot story is one players will repeat; only the "which is why" in clue 4 could be tidied.
+
+**Clue 4.** The "which is why" link is slightly off, because people use tape for fear of being spied on, not because of Zoom calls.
+
+- Now: This small device above a computer screen shows your face on Zoom calls, which is why some people keep a piece of tape over it.
+- Suggested: This small device above a computer screen shows your face on Zoom calls, and some people keep a piece of tape over it in case a hacker is watching.
 
 ## Air Conditioning (`air-conditioning`): good
 
@@ -925,6 +906,15 @@ Surprising, distinct facts in a sensible order; only a small wording polish on c
 
 - Now: Its Latin anatomical name means 'little key', for the way it rotates like a key when the shoulder moves.
 - Suggested: This bone's Latin anatomical name means 'little key', for the way it rotates like a key when the shoulder moves.
+
+## Tinder (`tinder`): good
+
+The Olympic and Antarctic stories are surprising and specific, the old name gives a fair hint, and clue 4 settles it cleanly.
+
+**Clue 3.** Calling the other company a rival is slightly loose, because the same parent company backed both.
+
+- Now: This app was first called Matchbox, but its founders dropped the name because it was too close to a rival's.
+- Suggested: This app was first called Matchbox, but its founders dropped the name because it was too close to that of an older website.
 
 ## Paddington Bear (`paddington-bear`): good
 
