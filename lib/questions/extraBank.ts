@@ -15563,7 +15563,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "History",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "The last person convicted in these court cases was not cleared until 2022, after a campaign by an eighth-grade civics class." },
+      { position: 1, text: "One woman convicted in these court cases was not cleared until 2022, after a campaign by an eighth-grade civics class." },
       { position: 2, text: "During these court cases, a farmer of about 80 refused to enter a plea and was pressed to death under heavy stones." },
       { position: 3, text: "Judges in these cases accepted 'spectral evidence,' meaning testimony that a suspect's spirit had attacked someone in a vision." },
       { position: 4, text: "These 1692 Massachusetts cases sent 19 people to the gallows and inspired Arthur Miller's play The Crucible." },
@@ -15584,7 +15584,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "Stock-car racing has roots in this American era, when drivers tuned up ordinary-looking cars to outrun the police." },
       { position: 2, text: "During this era the US government had industrial chemicals made more poisonous, and thousands of deaths are blamed on the policy." },
-      { position: 3, text: "Shops in this era sold blocks of dried grapes with a warning not to leave them in a jug of water for 20 days." },
+      { position: 3, text: "Shops in this era sold blocks of dried grapes with a warning not to dissolve one in water and leave the jug in a cupboard for 21 days." },
       { position: 4, text: "This era of speakeasies and bootleggers began with the 18th Amendment and ended when the 21st repealed it in 1933." },
     ],
     decoys: [
@@ -15658,7 +15658,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Space",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "Inuit in Greenland made blades from one of these for centuries, until the explorer Robert Peary shipped it to New York in 1897." },
+      { position: 1, text: "Inuit in Greenland made blades from several of these for centuries, until the explorer Robert Peary hauled them off to New York in the 1890s." },
       { position: 2, text: "More than half of all the known examples of these were found in Antarctica, where they stand out against the ice." },
       { position: 3, text: "In 1954 one of these crashed through a roof in Alabama, bounced off a radio and bruised Ann Hodges as she napped on her couch." },
       { position: 4, text: "This is the name for a space rock that survives its fall through the atmosphere and reaches the ground." },
@@ -15677,7 +15677,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Space",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "In 1995 woodpeckers drilled about 200 holes in the foam covering one of these craft, delaying its mission by about a month." },
+      { position: 1, text: "In 1995 woodpeckers drilled dozens of holes in the foam on the fuel tank of one of these craft, forcing it off the launch pad for repairs." },
       { position: 2, text: "The first of these craft was going to be called Constitution, until a letter-writing campaign by Star Trek fans got it renamed Enterprise." },
       { position: 3, text: "When one of these craft landed in California, NASA flew it home to Florida on the back of a Boeing 747." },
       { position: 4, text: "Columbia, Challenger, Discovery, Atlantis and Endeavour were the five of these reusable craft that carried NASA crews into orbit." },
@@ -15716,7 +15716,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "hard",
     clues: [
       { position: 1, text: "An inner-ear disorder grounded this astronaut for years, until surgery that he checked in for under a false name got him flying again." },
-      { position: 2, text: "After hours stuck on the launchpad, this astronaut got permission to wet his suit, and the liquid knocked out his medical sensors." },
+      { position: 2, text: "After hours stuck on the launchpad, this astronaut talked controllers into letting him wet his suit, once they cut power to protect his medical sensors." },
       { position: 3, text: "This astronaut fixed the head of a 6-iron to a sampling tool and hit two golf balls on the Moon in 1971." },
       { position: 4, text: "This Mercury astronaut became the first American in space in May 1961, three weeks after Yuri Gagarin's flight." },
     ],
@@ -15773,7 +15773,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "This song was written by an uncle of the banker J. P. Morgan." },
-      { position: 2, text: "Savannah, Georgia, and Medford, Massachusetts, both have plaques claiming that this song was written there." },
+      { position: 2, text: "Savannah, Georgia, and Medford, Massachusetts, both have markers honoring this song's composer, and the two cities have feuded over where he wrote it." },
       { position: 3, text: "In December 1965 two Gemini 6 astronauts played this song on a smuggled harmonica, the first musical instrument performance in space." },
       { position: 4, text: "This winter favorite is all about dashing through the snow, and its lyrics never mention Christmas." },
     ],
@@ -15848,7 +15848,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Music",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "This song's tune was written by two Kentucky sisters as a classroom greeting for kindergartners." },
+      { position: 1, text: "This song's tune comes from a classroom greeting that two Kentucky sisters wrote for kindergartners." },
       { position: 2, text: "A music publisher collected about $2 million a year in fees for this song, until a federal judge threw out its claim in 2015." },
       { position: 3, text: "US health officials suggest humming this song from beginning to end twice to time how long you should wash your hands." },
       { position: 4, text: "Marilyn Monroe sang a breathy version of this song to President Kennedy in 1962, and most people hear it once a year over a cake." },
@@ -15887,7 +15887,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "A 1947 FBI memo flagged this film as possible Communist propaganda, partly for making a banker its villain." },
-      { position: 2, text: "This film's crew won a technical Academy Award for its quiet new fake snow, made with fire-extinguisher foam instead of crunchy painted cornflakes." },
+      { position: 2, text: "This film replaced the usual crunchy painted cornflakes with a quiet fake snow made from fire-extinguisher foam, and its effects team later won a technical Academy Award for the idea." },
       { position: 3, text: "This film lost money in 1946 and became a holiday TV staple only after a paperwork mistake let its copyright lapse in 1974." },
       { position: 4, text: "James Stewart plays George Bailey in this Frank Capra film, about a man saved from despair by an angel who wants his wings." },
     ],
@@ -16019,7 +16019,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Art",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "In 2019 a man gashed the head of this New York sculpture by hitting it with a metal banjo." },
+      { position: 1, text: "In 2019 a man damaged this New York sculpture by hitting it with a metal banjo." },
       { position: 2, text: "One night in December 1989, the artist who made this 3.5-ton bronze left it under a Christmas tree in Manhattan without permission." },
       { position: 3, text: "Tourists have rubbed this animal sculpture's nose and testicles to a bright shine for good luck." },
       { position: 4, text: "This symbol of stock market optimism stands near Wall Street, where the statue Fearless Girl once stared it down." },
@@ -16058,7 +16058,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "When this artwork was first shown in Los Angeles in 1962, a gallery nearby mocked it by selling the real product at a lower price." },
-      { position: 2, text: "The dealer who first showed this work bought the whole set for $1,000, paid it off at $100 a month, and later passed it to a museum for about $15 million." },
+      { position: 2, text: "The dealer who first showed this work bought the whole set for $1,000, paid it off at $100 a month, and later let a museum have it in a part-gift deal reported at $15 million." },
       { position: 3, text: "This artwork is made of 32 nearly identical canvases, one for each flavor that the company sold at the time." },
       { position: 4, text: "Andy Warhol said that he painted this subject because he had eaten it for lunch every day for 20 years." },
     ],
@@ -16116,7 +16116,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "This plant is named after the first US minister to Mexico, who sent cuttings of it home to South Carolina in the 1820s." },
       { position: 2, text: "The Aztecs made a reddish-purple dye from this plant and used its milky sap to treat fevers." },
-      { position: 3, text: "This plant's deadly reputation is a myth: by one estimate, a small child would have to eat about 500 of its leaves to reach a toxic dose." },
+      { position: 3, text: "This plant's deadly reputation is a myth: by one estimate, a small child could eat 500 of its leaves and still not reach a toxic dose." },
       { position: 4, text: "This Christmas plant's bright red 'petals' are really leaves, and its true flowers are the tiny yellow buds in the middle." },
     ],
     decoys: [
@@ -16133,7 +16133,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Nature",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "Cartier got its Fifth Avenue mansion in 1917 by trading a double strand of these, plus $100, for the building." },
+      { position: 1, text: "Cartier got its Fifth Avenue mansion in 1917 by trading a double strand of these for the building." },
       { position: 2, text: "A fisherman in the Philippines kept a 75-pound one of these under his bed for 10 years as a good-luck charm." },
       { position: 3, text: "Roman writers claimed that Cleopatra won a bet by dissolving one of these in vinegar and drinking it." },
       { position: 4, text: "This gem isn't mined from rock: it grows in layers inside a living oyster or mussel." },
@@ -16230,7 +16230,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "In 1974 a doctor hooked a lime-green blob of this food up to a brain-wave machine and got readings that looked like signs of life." },
       { position: 2, text: "The cough-syrup maker who came up with this dessert in the 1890s sold the business to a neighbor for just $450." },
-      { position: 3, text: "Utah made this its official state snack in 2001, because people there eat so much of it." },
+      { position: 3, text: "Utah's Senate declared this a favorite snack food of the state in 2001, because people there eat so much of it." },
       { position: 4, text: "This wobbly, brightly colored dessert sets in the fridge, and college students mix it with vodka to make shots." },
     ],
     decoys: [
@@ -16287,7 +16287,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "The traditional version of this food has been banned in the US since 1971, because the government won't allow one of its ingredients: lung." },
       { position: 2, text: "In a 2003 survey, a third of American visitors to its home country thought that this dish was made from a wild animal of the same name." },
-      { position: 3, text: "A 1787 poem calls this dish the 'great chieftain o' the puddin-race,' and people recite it to their dinner every January." },
+      { position: 3, text: "A 1786 poem calls this dish the 'great chieftain o' the puddin-race,' and people recite it to their dinner every January." },
       { position: 4, text: "This Scottish dish is a peppery mix of sheep's organs and oatmeal, traditionally cooked inside an animal's stomach." },
     ],
     decoys: [
@@ -16495,7 +16495,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "The inventor of this machine built early versions from war-surplus parts, including pieces of a Jeep and a Douglas bomber." },
-      { position: 2, text: "Charles Schulz loved this machine so much that Snoopy and Woodstock drive one in dozens of Peanuts strips." },
+      { position: 2, text: "Charles Schulz loved this machine so much that he worked it into Peanuts dozens of times, sometimes with Woodstock at the wheel." },
       { position: 3, text: "A 42-year-old who used to drive this machine was called in as an emergency NHL goalie in 2020, and he won the game." },
       { position: 4, text: "This machine circles the ice between hockey periods, shaving the surface and laying down a fresh layer of water." },
     ],
@@ -16513,7 +16513,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Sports",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "The waiting list for this team's season tickets has more than 140,000 names, so some parents sign up their newborn babies." },
+      { position: 1, text: "More people are on the waiting list for this team's season tickets than live in its home city." },
       { position: 2, text: "This team was named after the meat company that gave its founder $500 for uniforms in 1919." },
       { position: 3, text: "This team has no single owner: more than 500,000 fans hold stock that pays no dividends and can't be sold for a profit." },
       { position: 4, text: "This Wisconsin football team won the first two Super Bowls, and its fans wear foam cheese wedges on their heads." },
@@ -16552,7 +16552,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "The boat in this show was named as a jab at Newton Minow, the FCC chairman who had called television 'a vast wasteland.'" },
-      { position: 2, text: "A flag flies at half-staff in this show's first opening credits, because the pilot was filmed in Hawaii days after President Kennedy was shot." },
+      { position: 2, text: "A flag flies at half-staff in this show's first opening credits, because the pilot was still being filmed in Hawaii when President Kennedy was shot." },
       { position: 3, text: "The US Coast Guard got telegrams from viewers of this sitcom who begged it to go and rescue the characters." },
       { position: 4, text: "In this 1960s sitcom, a 'three-hour tour' leaves a skipper, his first mate, a professor and a movie star stranded with three others." },
     ],
@@ -16817,7 +16817,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Science",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "This scientist ran a marathon in 2 hours and 46 minutes, only 11 minutes slower than the winner at the 1948 Olympics." },
+      { position: 1, text: "This scientist ran a marathon in 2 hours and 46 minutes, about 11 minutes slower than the winner at the 1948 Olympics." },
       { position: 2, text: "This mathematician chained his tea mug to a radiator so that nobody could take it, and wore a gas mask while cycling to avoid hay fever." },
       { position: 3, text: "This man has been on Britain's £50 note since 2021, eight years after a royal pardon for his 1952 conviction for being gay." },
       { position: 4, text: "This codebreaker helped crack Nazi Germany's Enigma machine and proposed a famous test for artificial intelligence." },
@@ -16931,7 +16931,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Literature",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "A feud between two actors who were both starring in this play set off an 1849 riot in New York that killed more than 20 people." },
+      { position: 1, text: "A feud between two actors starring in rival New York productions of this play set off an 1849 riot that killed more than 20 people." },
       { position: 2, text: "The real king behind this play ruled for 17 years and once traveled to Rome, where he gave money away to the poor." },
       { position: 3, text: "By tradition, an actor who says this play's title inside a theater must go outside, spin around three times and spit." },
       { position: 4, text: "In this Shakespeare tragedy, three witches tell a nobleman that he will be king, and his wife can't wash imagined blood off her hands." },
@@ -16988,7 +16988,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Literature",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "The author of this book left its royalties to a neighbor's young son, who grew up to spend almost all of the millions it earned." },
+      { position: 1, text: "The author of this book left its royalties to a neighbor's young son, who grew up to squander much of a multimillion-dollar windfall." },
       { position: 2, text: "The New York Public Library kept this children's book off its shelves until 1972, because an influential librarian there disliked it." },
       { position: 3, text: "In 2005 this book's publisher digitally removed a cigarette from the hand of its illustrator in his photo." },
       { position: 4, text: "In this bedtime book, a young rabbit in a great green room looks at a red balloon, two kittens and a bowl full of mush." },
@@ -17007,7 +17007,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Mythology",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "The FBI tested hairs said to come from this creature in 1976 and concluded that they belonged to a deer." },
+      { position: 1, text: "The FBI agreed in 1976 to test hairs said to come from this creature and concluded that they belonged to a deer." },
       { position: 2, text: "In 1969 a county in Washington state made it a crime to kill one of these, with a fine of up to $10,000." },
       { position: 3, text: "This creature got its popular name in 1958 from newspaper stories about huge tracks, which one family later said were their father's prank." },
       { position: 4, text: "This tall, hairy ape-man is said to roam the forests of the Pacific Northwest." },
@@ -17104,7 +17104,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "In 1892 people in a Rhode Island town dug up 19-year-old Mercy Brown, because they suspected that she had become one of these." },
       { position: 2, text: "In some folklore, you can delay one of these by scattering seeds, because it has to stop and count every one." },
-      { position: 3, text: "Sunlight didn't kill these creatures until the 1922 silent film Nosferatu; in earlier stories they could walk around by day." },
+      { position: 3, text: "The idea that sunlight kills these creatures comes from a 1922 silent film, not from folklore." },
       { position: 4, text: "This undead creature drinks blood, fears garlic and casts no reflection in a mirror." },
     ],
     decoys: [
@@ -17122,8 +17122,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "In 2011 the world's largest sperm bank stopped taking donors with this trait, because too few customers asked for it." },
-      { position: 2, text: "A 2004 study found that women with this trait needed about 19 percent more anesthetic than other women." },
-      { position: 3, text: "This trait comes from variants of a gene called MC1R, and ancient DNA suggests that some Neanderthals had it too." },
+      { position: 2, text: "In a small 2004 study, women with this trait needed about 19 percent more anesthetic than women without it." },
+      { position: 3, text: "Thousands of people with this trait meet at a yearly festival in the Netherlands, which a painter started by accident in 2005 when he advertised for models." },
       { position: 4, text: "Only 1 to 2 percent of people have this trait, which is most common in Scotland and Ireland and often comes with freckles." },
     ],
     decoys: [
@@ -17141,7 +17141,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "In the 1820s a US Army doctor studied this organ by dangling food on a string through a gunshot hole in a fur trader's side." },
-      { position: 2, text: "This organ was unusually thick-walled in Michel Lotito, a Frenchman who ate an entire small airplane, piece by piece." },
+      { position: 2, text: "This organ was unusually thick-walled in Michel Lotito, a Frenchman famous for reportedly eating an entire small airplane, piece by piece." },
       { position: 3, text: "This organ replaces the cells of its lining every few days, which stops it from digesting itself." },
       { position: 4, text: "This organ churns your meals with acid strong enough to dissolve metal, and it growls when you're hungry." },
     ],
@@ -17161,7 +17161,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "A Canadian man was found not guilty of killing his mother-in-law in 1987, after arguing that he had been doing this the whole time." },
       { position: 2, text: "The hotel chain Travelodge trained its staff to deal with guests who were doing this, most of whom were naked men." },
-      { position: 3, text: "This runs in families: a child is several times more likely to do it if both parents have done it." },
+      { position: 3, text: "This runs in families: in one study, about 60 percent of children did it if both of their parents had." },
       { position: 4, text: "People who do this get out of bed and wander around with their eyes open, and usually remember nothing in the morning." },
     ],
     decoys: [
@@ -17178,7 +17178,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Human Body",
     difficulty: "easy",
     clues: [
-      { position: 1, text: "The medical name for this feeling is sphenopalatine ganglioneuralgia." },
+      { position: 1, text: "A Canadian middle-school student co-wrote a 2002 medical journal study of this feeling, after running an experiment on her classmates." },
       { position: 2, text: "Researchers bring on this harmless pain in volunteers because it may help explain migraines." },
       { position: 3, text: "The convenience store chain 7-Eleven trademarked the popular name for this feeling in the 1990s." },
       { position: 4, text: "This sudden stab of pain in the forehead comes from gulping a slushy drink or a frozen dessert too fast; pressing your tongue to the roof of your mouth can help." },
@@ -17197,7 +17197,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Human Body",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "When this happens on the outside of your body, the lining of your stomach does it too." },
+      { position: 1, text: "In severe cases, surgeons can stop this reaction by cutting or clamping a nerve inside the chest." },
       { position: 2, text: "Charles Darwin called this reaction 'the most peculiar and the most human of all expressions.'" },
       { position: 3, text: "Studies suggest that people will trust you more after a mistake if you do this." },
       { position: 4, text: "This reaction turns your cheeks red when you're embarrassed." },
@@ -17273,7 +17273,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Technology",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "This machine stretched by up to 10 inches when it got hot, opening a gap where some flight engineers wedged their caps for good." },
+      { position: 1, text: "This machine stretched by several inches when it got hot, opening a gap where some flight engineers wedged their caps for good." },
       { position: 2, text: "In 1973 scientists on board this machine chased the Moon's shadow across Africa and watched a total solar eclipse for 74 minutes." },
       { position: 3, text: "This machine let Phil Collins play Live Aid in both London and Philadelphia on the same day in 1985." },
       { position: 4, text: "This needle-nosed jet flew passengers from London to New York in about three and a half hours, at twice the speed of sound." },
