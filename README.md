@@ -126,26 +126,46 @@ response), neither is shown.
 
 Every finished round — daily and practice — ends with one line under the
 answer: **How was this question?** and three faces, ☹ / 😐 / ☺. One tap
-records it. A small "Add a note" link appears afterwards for the rare player
-who wants to say *why*; nobody has to open it.
+records it.
 
-Tapping a different face revises the rating already sent rather than adding a
-second one, and your verdict is remembered locally, so re-opening a finished
-daily shows what you chose instead of asking again.
+After that, quick options ask why. The player can pick any number of them:
+
+- **☹ and 😐:** Too easy, Too hard, Boring clue, Clues too similar, Confusing
+  wording, Wrong fact, Never heard of it, My answer should count.
+- **☺:** Great clue, Learned something, Just hard enough, Fun topic.
+
+An option about a clue then asks which clue, listing only the clues the player
+saw. If they saw just one, that clue is filled in and nothing is asked. "Clues
+too similar" is offered only after two clues, and "My answer should count" only
+after a wrong guess. "Add a note" is there for anything the options don't cover.
+
+Every tap saves by itself; there is no submit button. Changing the face or the
+options revises the rating already sent rather than adding a second one. Your
+choices are remembered locally, so re-opening a finished daily shows them
+instead of asking again.
+
+Each rating also stores which clue the player solved on and what they guessed
+wrong, with no extra taps.
+
+The options live in `lib/ratings/tags.ts`. Each one has a `fix`, the edit it
+should lead to. Adding an option there is enough: no migration is needed.
 
 ### Reviewing them
 
 `/ratings` lists every rated question, **worst first**, with the answer, its
 category, the three counts, a score from −1 (unanimously bad) to +1
 (unanimously good), how many raters actually solved it, and any notes. Sort
-by best, most-rated or most-recent from the links at the top.
+by best, most-rated or most-recent from the links at the top. A second row of
+links counts each quick option; follow one to see only those questions, such as
+everything marked "Too easy".
 
 Each card also carries the question itself, because a score doesn't say what
 went wrong:
 
+- **The quick options** players picked, how many picked each, and what to do
+  about it. "My answer should count" also lists what those players guessed.
 - **The clue ladder** in play order, hardest first, labelled with what each
-  clue is worth — so a note like "clue 2 gives it away" can be checked against
-  clue 2 without leaving the page.
+  clue is worth, how many raters solved on it, and any options that name it.
 - **The decoys**, ordered by the clue that eliminates them. Any decoy that no
   clue rules out is flagged in pink as *never ruled out* and sorted last: it
   means the question stays ambiguous to the end, which is often what a bad
@@ -173,8 +193,10 @@ the solve count next to the score.
 The file store exists so the whole loop works in `pnpm dev` with zero config.
 It is **not** durable on Vercel — serverless filesystems are per-request — so
 a deploy that should keep its ratings needs the Supabase pair above, plus
-`supabase/migrations/0004_question_ratings.sql` applied. The review page says
-which store it read from, and warns when it's the file.
+migrations `0004_question_ratings.sql` and `0005_rating_details.sql` applied.
+Apply 0005 **before** deploying the code that uses it: without its columns,
+ratings can't be saved. The review page says which store it read from, and
+warns when it's the file.
 
 The ratings table carries RLS with no policies at all: only the service role
 touches it, so the anon key can neither read other people's notes nor rewrite
@@ -342,7 +364,7 @@ wrong guesses; the answer box never leaves the screen.
 - ✅ Answer pictures and summaries: freely-licensed Wikimedia Commons art and
   the article's opening lines on every reveal (daily, practice and party),
   credited and degrading to nothing
-- ✅ Question ratings: three faces + an optional note after each round,
+- ✅ Question ratings: three faces, quick options and an optional note,
   reviewed worst-first at `/ratings` (see "Rating questions")
 - ✅ Supabase schema + env-gated data layer (seed fallback with zero config)
 - ✅ Pipeline scaffolded end to end (needs ANTHROPIC_API_KEY + kaggle CSV)

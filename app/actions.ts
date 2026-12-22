@@ -12,8 +12,11 @@ import type { AnswerInfo } from "@/lib/questions/answerInfo";
 import { getAnswerInfo } from "@/lib/questions/answerInfoSource";
 import { getDailyQuestion, getQuestionById, getRandomQuestion } from "@/lib/questions/source";
 import { saveRating, updateRating } from "@/lib/ratings/store";
+import { isClueNumber, parseTags, tagsForRating, type RatingTags } from "@/lib/ratings/tags";
 import {
   MAX_COMMENT_LENGTH,
+  MAX_GUESS_LENGTH,
+  MAX_WRONG_GUESSES,
   isRatingMode,
   isRatingValue,
   type RatingMode,
@@ -107,8 +110,24 @@ export interface RateQuestionInput {
   mode: RatingMode;
   /** Whether the rater solved the round they are rating. */
   solved: boolean;
+  /** Every quick option picked so far. Replaces whatever was sent before. */
+  tags: RatingTags;
+  /** 1-based clue the rater solved on, or null if they didn't solve it. */
+  solvedClue: number | null;
+  /** What they guessed wrong, in order. */
+  wrongGuesses: string[];
   /** Set when revising a rating already sent for this round. */
   ratingId?: string;
+}
+
+/** Wrong guesses as sent by the browser, limited to a sensible size. */
+function cleanGuesses(raw: unknown): string[] {
+  if (!Array.isArray(raw)) return [];
+  return raw
+    .filter((g): g is string => typeof g === "string")
+    .slice(0, MAX_WRONG_GUESSES)
+    .map((g) => g.trim().slice(0, MAX_GUESS_LENGTH))
+    .filter(Boolean);
 }
 
 /**
@@ -121,12 +140,14 @@ export interface RateQuestionInput {
  * so the caller gets a null id and the UI says so in small print.
  */
 export async function rateQuestion(input: RateQuestionInput): Promise<{ ratingId: string | null }> {
-  const { questionId, rating, mode, solved, ratingId } = input ?? {};
+  const { questionId, rating, mode, solved, solvedClue, wrongGuesses, ratingId } = input ?? {};
   if (!isRatingValue(rating) || !isRatingMode(mode)) return { ratingId: null };
   if (typeof questionId !== "string" || !questionId) return { ratingId: null };
 
+  const tags = tagsForRating(parseTags(input.tags), rating);
+
   if (typeof ratingId === "string" && ratingId) {
-    const ok = await updateRating(ratingId, { rating });
+    const ok = await updateRating(ratingId, { rating, tags });
     if (ok) return { ratingId };
     // The id went stale (file store wiped, row deleted) — fall through and
     // record it afresh rather than losing the rating.
@@ -135,7 +156,15 @@ export async function rateQuestion(input: RateQuestionInput): Promise<{ ratingId
   const question = await getQuestionById(questionId);
   if (!question) return { ratingId: null };
 
-  const saved = await saveRating({ questionId, rating, mode, solved: Boolean(solved) });
+  const saved = await saveRating({
+    questionId,
+    rating,
+    mode,
+    solved: Boolean(solved),
+    tags,
+    solvedClue: solved && isClueNumber(solvedClue) ? solvedClue : null,
+    wrongGuesses: cleanGuesses(wrongGuesses),
+  });
   return { ratingId: saved?.id ?? null };
 }
 

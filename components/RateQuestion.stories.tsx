@@ -1,13 +1,23 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
-import { expect, mocked } from "storybook/test";
+import { expect, mocked, within } from "storybook/test";
 import { rateQuestion } from "@/app/actions";
+import type { RoundState } from "@/lib/game/roundState";
 import { RateQuestion, STORE_KEY } from "./RateQuestion";
 
-/** The bad / okay / good faces under a finished round, and the optional note. */
+/** Solved on clue 3 after one wrong guess, so every option applies. */
+const ROUND: RoundState = {
+  status: "won",
+  clueIndex: 2,
+  solvedClueIndex: 2,
+  wrongGuesses: [{ clueIndex: 1, guess: "Comet" }],
+  score: 5,
+};
+
+/** The faces under a finished round, the quick options that say why, and the optional note. */
 const meta = {
   title: "Components/Rate question",
   component: RateQuestion,
-  args: { questionId: "asteroid", mode: "daily", solved: true },
+  args: { questionId: "asteroid", mode: "daily", round: ROUND },
   decorators: [
     (Story) => (
       <div className="mx-auto w-full max-w-md">
@@ -31,12 +41,45 @@ function dropFocus() {
 
 export const NotRatedYet: Story = {};
 
-/** One tap sends the rating; the note link appears. */
+/** One tap sends the rating; the quick options appear. */
 export const Rated: Story = {
   play: async ({ canvas, userEvent }) => {
     await userEvent.click(canvas.getByRole("button", { name: "Good question" }));
     await canvas.findByText("Thanks!");
     await canvas.findByRole("button", { name: "Add a note" });
+    dropFocus();
+  },
+};
+
+/** Several options picked. Each one about a clue asks which clue. */
+export const OptionsPicked: Story = {
+  play: async ({ canvas, userEvent }) => {
+    await userEvent.click(canvas.getByRole("button", { name: "Bad question" }));
+    await canvas.findByRole("button", { name: "Add a note" });
+    await userEvent.click(canvas.getByRole("button", { name: "Too easy" }));
+    await userEvent.click(canvas.getByRole("button", { name: "Clue 1" }));
+    await userEvent.click(canvas.getByRole("button", { name: "Clues too similar" }));
+    const similar = within(canvas.getByRole("group", { name: "Which clues were too similar?" }));
+    await userEvent.click(similar.getByRole("button", { name: "Clue 2" }));
+    await userEvent.click(similar.getByRole("button", { name: "Clue 3" }));
+    await expect(similar.getByRole("button", { name: "Clue 3" })).toHaveAttribute(
+      "aria-pressed",
+      "true",
+    );
+    dropFocus();
+  },
+};
+
+/** Solved on clue 1: no question about which clue, since only one was seen. */
+export const SawOneClue: Story = {
+  args: {
+    round: { status: "won", clueIndex: 0, solvedClueIndex: 0, wrongGuesses: [], score: 10 },
+  },
+  play: async ({ canvas, userEvent }) => {
+    await userEvent.click(canvas.getByRole("button", { name: "Okay question" }));
+    await canvas.findByRole("button", { name: "Add a note" });
+    await userEvent.click(canvas.getByRole("button", { name: "Too easy" }));
+    await expect(canvas.queryByText("Which clue gave it away?")).toBeNull();
     dropFocus();
   },
 };
@@ -55,7 +98,14 @@ export const AlreadyRatedWithNote: Story = {
   beforeEach() {
     localStorage.setItem(
       STORE_KEY,
-      JSON.stringify({ asteroid: { ratingId: "rating-1", rating: "okay", noted: true } }),
+      JSON.stringify({
+        asteroid: {
+          ratingId: "rating-1",
+          rating: "okay",
+          tags: { "dull-clue": [2] },
+          noted: true,
+        },
+      }),
     );
   },
   play: async ({ canvas }) => {
