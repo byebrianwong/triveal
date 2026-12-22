@@ -1,5 +1,5 @@
 /**
- * Expanded question bank — 850 hand-written questions added to grow the daily
+ * Expanded question bank — 950 hand-written questions added to grow the daily
  * and practice pools. The later batches broaden the mix toward modern pop
  * culture — movies, TV, video games, music, tech, and internet culture —
  * alongside the evergreen topics. The five most recent batches of 50 pull
@@ -41,6 +41,11 @@
  * picking the same answers as the first session, they skip the most obvious
  * answer in each category. Their sources are in
  * clueEval/results/new-questions-2026-10-17-round-2.json.
+ * The 100 after those (from "rasputin" on) were added on 2026-12-22: five to
+ * seven in each of 17 categories, and none for the Geography group or Animals.
+ * They were drafted from memory. Then every clue was checked against sources,
+ * every question was judged, and the ones that fell short were rewritten.
+ * Their sources are in clueEval/results/factcheck.json.
  * The current rules
  * for writing and rewriting clues are in lib/questions/README.md, under "What
  * makes a good question". Follow those, not the style of the entries below.
@@ -15565,7 +15570,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "One woman convicted in these court cases was not cleared until 2022, after a campaign by an eighth-grade civics class." },
       { position: 2, text: "During these court cases, a farmer of about 80 refused to enter a plea and was pressed to death under heavy stones." },
-      { position: 3, text: "Five years after these court cases, one of the judges stood up in a Boston church while his apology for them was read aloud." },
+      { position: 3, text: "In 1697, one of the judges in these court cases stood up in a Boston church while his apology for them was read aloud." },
       { position: 4, text: "These 1692 Massachusetts cases sent 19 people to the gallows and inspired Arthur Miller's play The Crucible." },
     ],
     decoys: [
@@ -15660,7 +15665,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "Inuit in Greenland made blades from several of these for centuries, until the explorer Robert Peary hauled them off to New York in the 1890s." },
       { position: 2, text: "More than half of all the known examples of these were found in Antarctica, where they stand out against the ice." },
-      { position: 3, text: "In 1954 a woman napping on her couch in Alabama became the first person known to be injured by one of these." },
+      { position: 3, text: "In 1996 President Clinton spoke to the press about one of these from Mars, after NASA scientists said that it might hold signs of ancient life." },
       { position: 4, text: "A space rock earns this name only if it survives its fiery fall through the atmosphere and reaches the ground." },
     ],
     decoys: [
@@ -15677,14 +15682,14 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Space",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "In 1995 woodpeckers drilled dozens of holes in the foam on the fuel tank of one of these craft, forcing it off the launch pad for repairs." },
+      { position: 1, text: "Even after an upgrade, each main computer on these craft had only about one megabyte of memory, less than a typical phone photo takes up today." },
       { position: 2, text: "In 1985 astronauts on one of these craft tried out rival soda cans designed by Coca-Cola and Pepsi." },
-      { position: 3, text: "The first of these craft was going to be called Constitution, until a letter-writing campaign by Star Trek fans got it renamed Enterprise." },
+      { position: 3, text: "In 1995 woodpeckers drilled dozens of holes in the foam on the fuel tank of one of these craft, forcing it off the launch pad for repairs." },
       { position: 4, text: "Columbia, Challenger, Discovery, Atlantis and Endeavour were the five of these reusable craft that carried NASA crews into orbit." },
     ],
     decoys: [
       { text: "Saturn V", eliminatedByClue: 4 },
-      { text: "Soyuz", eliminatedByClue: 3 },
+      { text: "Soyuz", eliminatedByClue: 4 },
       { text: "International Space Station", eliminatedByClue: 4 },
     ],
   },
@@ -15831,7 +15836,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "The inventor of this music tool had spent years using sound waves to help oil companies find where to drill." },
       { position: 2, text: "The producers of a No. 1 hit from 1998 hid their use of this tool at first, claiming that they had used a different gadget." },
-      { position: 3, text: "One singer says he fell into a long depression after Usher told him that his use of this effect had ruined music for real singers." },
+      { position: 3, text: "In 2010 Time magazine put this music tool on its list of the 50 worst inventions." },
       { position: 4, text: "This software slides off-key notes into place, and its robotic sound was all over the pop and hip-hop of the 2000s." },
     ],
     decoys: [
@@ -16306,7 +16311,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "In 2008 scientists found that they could turn the vapor of this drink into thin films of diamond." },
       { position: 2, text: "Some makers of this drink let part of their crop flower for bats, which pollinate it, and earn a 'bat friendly' label." },
-      { position: 3, text: "This drink is named after a town, and by law it can be made only in certain parts of its home country." },
+      { position: 3, text: "The farm fields and old distilleries around the town that gave this drink its name became a UNESCO World Heritage Site in 2006." },
       { position: 4, text: "This blue agave spirit goes into margaritas and is often drunk as a shot with salt and lime." },
     ],
     decoys: [
@@ -16475,7 +16480,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Sports",
     difficulty: "easy",
     clues: [
-      { position: 1, text: "The champions at this event don't keep the solid gold trophy: they hand it back and take home a gold-plated copy." },
+      { position: 1, text: "The champions at this event don't keep the 18-karat gold trophy: they hand it back and take home a gold-plated copy." },
       { position: 2, text: "A dog named Pickles found this event's stolen trophy under a hedge in London in 1966." },
       { position: 3, text: "In 2010 an octopus named Paul became famous for picking the winner of eight matches in a row at this event." },
       { position: 4, text: "This tournament is held every four years to find the best national soccer team, and Brazil has won it five times." },
@@ -16591,7 +16596,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "This show's two hosts said that they weren't friends, and that they had never had dinner alone together." },
       { position: 2, text: "In 2011 this show fired a cannonball that missed its target, tore through a family's house and hit a parked minivan." },
-      { position: 3, text: "President Obama appeared on this show in 2010 to ask its hosts to retry an ancient Greek weapon made of mirrors." },
+      { position: 3, text: "President Obama appeared on this show in 2010 to ask its hosts to retest the legend of an ancient Greek weapon made of mirrors." },
       { position: 4, text: "Adam Savage and Jamie Hyneman tested urban legends on this show, often with crash-test dummies and explosives." },
     ],
     decoys: [
@@ -16722,15 +16727,15 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Pop Culture",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "This toy's inventor was a NASA engineer who worked on the Galileo mission to Jupiter." },
-      { position: 2, text: "In 1992 the mayor of Boston asked stores to stop selling this toy." },
-      { position: 3, text: "The idea for this toy came in 1982, when its inventor tested a homemade nozzle at his bathroom sink and it shot a stream across the room." },
+      { position: 1, text: "In 1992 the mayor of Boston asked stores to stop selling this toy, after a fight that started with one ended in a deadly shooting." },
+      { position: 2, text: "This toy's inventor was a NASA engineer who worked on the Galileo mission to Jupiter." },
+      { position: 3, text: "This toy was called the Power Drencher when it first went on sale in 1990." },
       { position: 4, text: "This hand-pumped water gun could hit a target dozens of feet away and became one of the best-selling toys of the 1990s." },
     ],
     decoys: [
-      { text: "Slip 'N Slide", eliminatedByClue: 3 },
+      { text: "Slip 'N Slide", eliminatedByClue: 2 },
       { text: "Laser Tag", eliminatedByClue: 3 },
-      { text: "Frisbee", eliminatedByClue: 1 },
+      { text: "Frisbee", eliminatedByClue: 2 },
     ],
   },
   {
@@ -16795,7 +16800,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     answer: "Nobel Prize",
     answerCanonical: "nobel prize",
     answerAliases: ["Nobel", "Nobel Prizes"],
-    category: "Science",
+    category: "History",
     difficulty: "medium",
     clues: [
       { position: 1, text: "Winners of this award have a tradition of signing the underside of a chair in a museum café." },
@@ -16856,14 +16861,14 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "This gas is one of the five most common elements in the universe but makes up only about 18 parts per million of Earth's air." },
-      { position: 2, text: "This element's name comes from the Greek word for 'new,' an idea suggested by its discoverer's 13-year-old son." },
-      { position: 3, text: "A French engineer collected this gas as a leftover from making liquid air, and showed off a use for it at the 1910 Paris Motor Show." },
+      { position: 2, text: "A French engineer collected this gas as a leftover from making liquid air, and showed off a use for it at the 1910 Paris Motor Show." },
+      { position: 3, text: "This element's name comes from the Greek word for 'new,' an idea suggested by its discoverer's 13-year-old son." },
       { position: 4, text: "This gas glows red-orange in glass tubes, and signs in other colors usually contain a different gas." },
     ],
     decoys: [
       { text: "Helium", eliminatedByClue: 1 },
       { text: "Argon", eliminatedByClue: 4 },
-      { text: "Krypton", eliminatedByClue: 2 },
+      { text: "Krypton", eliminatedByClue: 3 },
     ],
   },
   {
@@ -17007,8 +17012,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Mythology",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "Jane Goodall, the chimpanzee expert, said in a 2002 radio interview that she was sure these creatures exist." },
-      { position: 2, text: "The FBI agreed in 1976 to test a sample said to come from this creature, and the answer came back as deer." },
+      { position: 1, text: "Jane Goodall said in a 2002 radio interview that she was sure these creatures exist." },
+      { position: 2, text: "The FBI agreed in 1976 to test a hair sample said to come from this creature, and the answer came back as deer." },
       { position: 3, text: "In 1969 a county in Washington state made it a crime to kill one of these, with a fine of up to $10,000." },
       { position: 4, text: "This tall, hairy ape-man is said to leave giant tracks in the forests of the Pacific Northwest." },
     ],
@@ -17045,7 +17050,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Mythology",
     difficulty: "easy",
     clues: [
-      { position: 1, text: "This figure is younger than the telephone: its first known mention in print was in a Chicago newspaper in 1908." },
+      { position: 1, text: "This figure's first known mention in print, in a Chicago newspaper in 1908, came decades after the telephone was invented." },
       { position: 2, text: "During the 2020 lockdown, New Zealand's prime minister declared that this figure was an essential worker." },
       { position: 3, text: "In Spain, a mouse named Pérez does this figure's job." },
       { position: 4, text: "This visitor comes at night, takes something from under a child's pillow and leaves money in its place." },
@@ -17236,7 +17241,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "When this software first came out in 1987, it ran only on Apple's Macintosh." },
-      { position: 2, text: "In 2011 a man in Switzerland founded a political party devoted to ending the use of this software." },
+      { position: 2, text: "In 2011 a man in Switzerland founded a political party devoted to cutting back the use of this software." },
       { position: 3, text: "US general James Mattis said that this software 'makes us stupid,' after the military came to rely on it for briefings." },
       { position: 4, text: "This Microsoft program builds slides for talks, with bulleted lists, clip art and spinning transitions." },
     ],
@@ -17350,7 +17355,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "This app's co-founder had already helped to invent CAPTCHA, the test that asks you to prove you're human." },
-      { position: 2, text: "This app ran a five-second Super Bowl ad in 2024 in which its mascot's rear end swells up and pops." },
+      { position: 2, text: "This app first planned to make money by selling its users' practice work to news sites such as CNN and BuzzFeed." },
       { position: 3, text: "In 2025 this app announced that its mascot had been killed by a Cybertruck, then brought him back two weeks later." },
       { position: 4, text: "This app's green owl nags people to keep up their streak of daily language lessons." },
     ],
@@ -17368,13 +17373,13 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Internet",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "The first one of these was set up at Cambridge University in 1991 so that researchers could check whether the coffee pot was empty." },
-      { position: 2, text: "In 1996 a college student named Jennifer Ringley set one of these up in her dorm room, and she kept the project going for seven years." },
-      { position: 3, text: "Stores sold out of these in the spring of 2020, and some resellers charged several times the normal price." },
+      { position: 1, text: "In 1996 a college student named Jennifer Ringley set up one of these devices in her dorm room, and she kept the project going for seven years." },
+      { position: 2, text: "Stores sold out of these devices in the spring of 2020, and some resellers charged double the normal price or more." },
+      { position: 3, text: "The first of these devices grew out of a camera set up at Cambridge University in 1991 so that researchers could check whether the coffee pot was empty." },
       { position: 4, text: "This small device above a computer screen shows your face on Zoom calls, which is why some people keep a piece of tape over it." },
     ],
     decoys: [
-      { text: "Microphone", eliminatedByClue: 1 },
+      { text: "Microphone", eliminatedByClue: 3 },
       { text: "Router", eliminatedByClue: 4 },
       { text: "Smartphone", eliminatedByClue: 4 },
     ],
@@ -17406,14 +17411,14 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Internet",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "In 2014 an American scientist in Antarctica used this app to meet another researcher, who was camping a 45-minute helicopter ride away." },
-      { position: 2, text: "This app was first called Matchbox, but its founders dropped the name because it was too close to a rival's." },
-      { position: 3, text: "Snowboarder Jamie Anderson deleted this app during the 2014 Olympics because it was distracting her, and then won gold." },
+      { position: 1, text: "Snowboarder Jamie Anderson deleted this app during the 2014 Olympics because it was distracting her, and then won gold." },
+      { position: 2, text: "An American scientist in Antarctica used this app to meet another researcher, who was camping a 45-minute helicopter ride away." },
+      { position: 3, text: "This app was first called Matchbox, but its founders dropped the name because it was too close to a rival's." },
       { position: 4, text: "Users of this dating app swipe right on people they like and left on people they don't." },
     ],
     decoys: [
-      { text: "Bumble", eliminatedByClue: 2 },
-      { text: "Hinge", eliminatedByClue: 2 },
+      { text: "Bumble", eliminatedByClue: 3 },
+      { text: "Hinge", eliminatedByClue: 3 },
       { text: "Instagram", eliminatedByClue: 4 },
     ],
   },

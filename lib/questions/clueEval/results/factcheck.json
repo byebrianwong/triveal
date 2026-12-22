@@ -733,6 +733,14 @@
      "evidence": "1979 film with Ripley; poster tagline 'In space no one can hear you scream.' https://en.wikipedia.org/wiki/Alien_(film)",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The creature in this film was played by a design student nearly seven feet tall, whom a casting agent had spotted in a London pub.",
+     "verdict": "ok",
+     "evidence": "Bolaji Badejo, 6 ft 10 in, studying graphic design, was spotted in a Soho pub by a member of the casting team. https://en.wikipedia.org/wiki/Bolaji_Badejo",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -2111,6 +2119,30 @@
      "evidence": "Cher's 'Believe' popularized the robotic Auto-Tune effect. https://en.wikipedia.org/wiki/AutoTune",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "One singer says he fell into a long depression after Usher told him that his use of this effect had ruined music for real singers.",
+     "verdict": "ok",
+     "evidence": "T-Pain says Usher told him his use of Auto-Tune f***ed up music for real singers, which started a four-year depression. https://www.yahoo.com/news/t-pain-says-battled-4-223400631.html",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This software slides off-key notes into place, and its robotic sound was all over the pop and hip-hop of the 2000s.",
+     "verdict": "ok",
+     "evidence": "Auto-Tune shifts off-key notes to the nearest pitch; extreme settings sound robotic; widely used in 2000s pop, hip-hop and R&B. https://en.wikipedia.org/wiki/Auto-Tune",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In 2010 Time magazine put this music tool on its list of the 50 worst inventions.",
+     "verdict": "ok",
+     "evidence": "TIME's own page, dated May 27, 2010, lists Auto-Tune in \"The 50 Worst Inventions\" (Wikipedia's \"2013\" is wrong). https://content.time.com/time/specials/packages/article/0,28804,1991915_1991909_1991903,00.html",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -2369,6 +2401,14 @@
      "text": "After the Red Sox sold this slugger to the Yankees, fans blamed Boston's 86-year title drought on the 'Curse of the Bambino.'",
      "verdict": "ok",
      "evidence": "86-year drought blamed on the Curse of the Bambino after the sale to the Yankees. https://en.wikipedia.org/wiki/Babe_Ruth",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In World War II, Japanese soldiers reportedly shouted insults about this athlete as they charged at American troops.",
+     "verdict": "ok",
+     "evidence": "Search results only: a period magazine article describes Japanese troops yelling 'To Hell with Babe Ruth!' while attacking Marines; the clue's 'reportedly' is appropriate. https://oldmagazinearticles.com/magazine-articles/world-war-two/the_japanese_soldier/japanese-army-small-unit-tactics/",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -4001,6 +4041,46 @@
      "evidence": "Large hairy ape-like creature of Pacific Northwest lore. https://en.wikipedia.org/wiki/Bigfoot",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "Jane Goodall, the chimpanzee expert, said in a 2002 radio interview that she was sure these creatures exist.",
+     "verdict": "ok",
+     "evidence": "Goodall on Science Friday, 2002: 'I'm sure that they exist.' https://blankonblank.org/?p=8772",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The FBI agreed in 1976 to test a sample said to come from this creature, and the answer came back as deer.",
+     "verdict": "ok",
+     "evidence": "Peter Byrne wrote in August 1976; the FBI agreed in December 1976 to analyze the hair sample and reported in early 1977 that it was from the deer family. https://abc7.com/society/fbi-releases-documents-from-1977-bigfoot-investigation/5332943/",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This tall, hairy ape-man is said to leave giant tracks in the forests of the Pacific Northwest.",
+     "verdict": "ok",
+     "evidence": "Search results only, page not opened: large hairy bipedal creature of Pacific Northwest forest legend, named for large footprints. https://www.oregonencyclopedia.org/articles/bigfoot_sasquatch_legend/",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "The FBI agreed in 1976 to test a hair sample said to come from this creature, and the answer came back as deer.",
+     "verdict": "ok",
+     "evidence": "The FBI agreed on December 15, 1976 to examine the hairs and reported in 1977 that they were of deer family origin. https://www.cnbc.com/amp/2019/06/05/fbi-tested-bigfoot-hair-in-1970s-government-documents-show.html",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Jane Goodall said in a 2002 radio interview that she was sure these creatures exist.",
+     "verdict": "ok",
+     "evidence": "On Science Friday with Ira Flatow in 2002, Goodall said \"I'm sure that they exist.\" https://blankonblank.org/?p=8772",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -5586,6 +5666,14 @@
      "evidence": "Warhol said he had the same lunch every day for twenty years. https://en.wikipedia.org/wiki/Campbell's_Soup_Cans",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "At the first show of this artwork, its 32 canvases sat on a narrow shelf along the walls, like goods in a grocery store.",
+     "verdict": "ok",
+     "evidence": "Irving Blum displayed the paintings on narrow shelves running the length of the gallery, like a grocery aisle; 32 canvases per MoMA search results. https://www.history.com/articles/andy-warhol-1962-soup-can-paintings-meaning-reaction",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -5892,6 +5980,14 @@
      "evidence": "Cosmos (1980), the novel Contact and Pale Blue Dot are all his. https://en.wikipedia.org/wiki/Carl_Sagan",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "This scientist was arrested in the 1980s for climbing over a fence at a Nevada nuclear test site during a protest.",
+     "verdict": "ok",
+     "evidence": "Says Sagan was arrested on two separate occasions as he climbed over a chain-link fence at the Nevada Test Site, during protests of 1986-87. https://en.wikipedia.org/wiki/Carl_Sagan",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -6144,6 +6240,22 @@
      "text": "In 2019 a man damaged this New York sculpture by hitting it with a metal banjo.",
      "verdict": "ok",
      "evidence": "ABC7: on September 7, 2019, a man struck the Charging Bull with a banjo, leaving dents and a hole in a horn; a police spokesman's description of it as a metal banjo appeared in search coverage https://abc7ny.com/police-man-vandalizes-iconic-wall-street-charging-bull-landmark-with-metal-object/5522765/",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The artist who made this sculpture spent about $360,000 of his own money on it, to lift people's spirits after the 1987 stock market crash.",
+     "verdict": "ok",
+     "evidence": "Di Modica spent $360,000 to create, cast and install it after the 1987 crash, to encourage people. https://en.wikipedia.org/wiki/Charging_Bull",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Tourists near Wall Street have rubbed this bronze animal's nose and horns shiny, and the statue Fearless Girl once stared it down.",
+     "verdict": "ok",
+     "evidence": "Visitors rub the nose and horns shiny; Fearless Girl faced the bull from March 2017 until moved in 2018. https://en.wikipedia.org/wiki/Charging_Bull",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -7088,6 +7200,22 @@
      "evidence": "The fruit is botanically a drupe. https://en.wikipedia.org/wiki/Coconut",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "Medieval Europeans had cups made from the shells of these mounted in silver, partly because they were thought to protect against poison.",
+     "verdict": "ok",
+     "evidence": "Early 15th-century silver-gilt-mounted coconut cups; buyers believed they could neutralise poison. https://feast-and-fast.fitzmuseum.cam.ac.uk/labels/coconut-cups",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This fruit's name goes back to Portuguese sailors, who thought that the three dark marks on it looked like a face.",
+     "verdict": "ok",
+     "evidence": "Name comes from a Portuguese word for head or skull, after the three indentations that look like a face; linked to Portuguese and Spanish explorers. https://en.wikipedia.org/wiki/Coconut",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -7839,6 +7967,14 @@
      "evidence": "Son of Venus. The Valentine card and reindeer details are common knowledge, not on this page. https://en.wikipedia.org/wiki/Cupid",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "In an ancient poem, this god is stung while stealing honey, and his mother laughs that he is small too but causes far worse pain.",
+     "verdict": "ok",
+     "evidence": "Idyll 19: Eros is stung stealing honeycomb; Aphrodite laughs that he is small like the bee yet deals great wounds. https://theoi.com/Text/TheocritusIdylls4.html",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -7991,6 +8127,14 @@
      "text": "This helmet-wearing French act made 'One More Time' and 'Get Lucky' before splitting up in 2021.",
      "verdict": "ok",
      "evidence": "'One More Time', 'Get Lucky', split announced 2021. https://en.wikipedia.org/wiki/Daft_Punk",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The father of one member of this duo co-wrote the 1979 disco hits 'D.I.S.C.O.' and 'Cuba.'",
+     "verdict": "ok",
+     "evidence": "Cuba was written by Jean Kluger and Daniel Vangarde https://en.wikipedia.org/wiki/Cuba_(song) ; it was recorded in 1978 and charted in 1979 https://en.wikipedia.org/wiki/Gibson_Brothers ; Vangarde wrote D.I.S.C.O. in 1979 and is Thomas Bangalter's father. https://en.wikipedia.org/wiki/Daniel_Vangarde",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -9297,6 +9441,22 @@
      "text": "This app's green owl nags people to keep up their streak of daily language lessons.",
      "verdict": "ok",
      "evidence": "Green owl mascot, daily streaks. https://en.wikipedia.org/wiki/Duolingo",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This app ran a five-second Super Bowl ad in 2024 in which its mascot's rear end swells up and pops.",
+     "verdict": "ok",
+     "evidence": "Figma's account of the 2024 five-second Super Bowl spot: Duo turns around and his backside inflates like a balloon until a second Duo pops out. https://www.figma.com/blog/the-anatomy-of-duolingos-super-bowl-ad/",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This app first planned to make money by selling its users' practice work to news sites such as CNN and BuzzFeed.",
+     "verdict": "ok",
+     "evidence": "The original model sold users' practice translations to publishers, with BuzzFeed and CNN as examples. https://d3.harvard.edu/platform-digit/submission/learning-new-lessons-at-duolingo/index.html",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -10667,6 +10827,16 @@
      "text": "This tournament is held every four years to find the best national soccer team, and Brazil has won it five times.",
      "verdict": "ok",
      "evidence": "Brazil is still the five-time champion after 2026; it went out in the round of 16 and Spain won. https://prod.beinsports.com/en-us/soccer/fifa-world-cup-2026/articles/ancelotti-stays-in-brazil-after-losing-in-the-round-of-16-and-being-eliminated-from-the-fifa-world-cup-2026-2026-07-06",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "The champions at this event don't keep the solid gold trophy: they hand it back and take home a gold-plated copy.",
+     "verdict": "loose",
+     "evidence": "Opened page: made of 18-karat gold but hollow, original kept permanently in Zurich. Search results: winners get a gold-plated bronze replica. https://en.wikipedia.org/wiki/FIFA_World_Cup_Trophy",
+     "problem": "The trophy is 18-karat gold but hollow, so calling it solid gold is disputed (FIFA's wording says solid). The hand-back and gold-plated copy are correct.",
+     "fix": "The champions at this event don't keep the 18-karat gold trophy: they hand it back and take home a gold-plated copy.",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -12540,6 +12710,14 @@
      "evidence": "Wikipedia: 1964-67 series, 'three-hour tour', seven castaways https://en.wikipedia.org/wiki/Gilligan%27s_Island ; they include the Skipper, first mate Gilligan, the Professor, movie star Ginger and three others https://en.wikipedia.org/wiki/List_of_Gilligan%27s_Island_characters",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Some viewers of this sitcom sent telegrams to the US Coast Guard because they thought that the story was real.",
+     "verdict": "ok",
+     "evidence": "Viewers sent telegrams demanding a rescue, which the Coast Guard passed to Sherwood Schwartz. https://www.wearethemighty.com/mighty-movies/that-time-americans-demanded-the-coast-guard-rescue-the-cast-of-gilligans-island/",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -13694,6 +13872,30 @@
      "problem": "Wins in Super Bowls I and II are confirmed; the foam cheese wedges were not checked against a source (widely known).",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "At training camp, this team's players ride to practice on bicycles that belong to local children.",
+     "verdict": "ok",
+     "evidence": "Players ride young fans' bikes to training camp practice, a tradition dating to at least 1958. https://www.packers.com/news/packers-training-camp-memory-the-start-of-the-bike-tradition",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "More people are on the waiting list for this team's season tickets than live in its home city.",
+     "verdict": "ok",
+     "evidence": "City population 107,395 (2020 census); search results put the waiting list at about 140,000-150,000. https://en.wikipedia.org/wiki/Green_Bay,_Wisconsin",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This Wisconsin football team is owned by its fans, who are known for wearing foam cheese wedges on their heads.",
+     "verdict": "ok",
+     "evidence": "Opened page: community-owned non-profit team. The foam cheese wedge hats were not covered by the part read; that detail is from general knowledge. https://en.wikipedia.org/wiki/Green_Bay_Packers",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -14437,6 +14639,14 @@
      "text": "Marilyn Monroe sang a breathy version of this song to President Kennedy in 1962, and most people hear it once a year over a cake.",
      "verdict": "ok",
      "evidence": "Wikipedia: Monroe sang it to President Kennedy on May 19, 1962, in a sultry, intimate voice https://en.wikipedia.org/wiki/Happy_Birthday,_Mr._President",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "Igor Stravinsky turned this song into an orchestra piece less than a minute long in 1955, as a gift for a fellow musician.",
+     "verdict": "ok",
+     "evidence": "Greeting Prelude (1955), about 45 seconds, for orchestra, based on Happy Birthday, written for Pierre Monteux's 80th birthday. https://en.wikipedia.org/wiki/Greeting_Prelude",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -15289,6 +15499,14 @@
      "text": "In 2021 Joey Chestnut set a Fourth of July contest record by eating 76 of these, buns included, in 10 minutes.",
      "verdict": "ok",
      "evidence": "July 4, 2021: Chestnut set a contest record of 76 hot dogs and buns in 10 minutes. https://www.guinnessworldrecords.com/world-records/546576-most-hot-dogs-eaten-at-a-nathans-hot-dog-eating-contest-male",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "At a famous stand in Iceland, ordering this food with only mustard is known as having it Clinton-style, after Bill Clinton's visit in 2004.",
+     "verdict": "ok",
+     "evidence": "Opened page: Clinton ordered a mustard-only hot dog at Baejarins Beztu in August 2004 and it is still referenced. Search results (Atlas Obscura, page refused fetch) say the order is called a Clinton. https://en.wikipedia.org/wiki/B%C3%A6jarins_Beztu_Pylsur",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -16722,6 +16940,14 @@
      "evidence": "A gelatin dessert set by chilling; vodka Jell-O shots are common knowledge and were not separately sourced. https://en.wikipedia.org/wiki/Jell-O",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "In 1974 a doctor hooked some of this food up to a brain-wave machine and got readings that looked like signs of life.",
+     "verdict": "ok",
+     "evidence": "In 1974 Dr. Adrian Upton ran an EEG on lime Jell-O and got waves resembling a living person's. https://www.mentalfloss.com/food/14-things-you-probably-didnt-know-about-jell-o",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -16930,6 +17156,14 @@
      "text": "This winter favorite is all about dashing through the snow, and its lyrics never mention Christmas.",
      "verdict": "ok",
      "evidence": "Wikipedia: neither the 1857 nor current lyrics mention Christmas; the song opens with dashing through the snow https://en.wikipedia.org/wiki/Jingle_Bells",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In December 1965 a Gemini 6 astronaut played this song on a harmonica that he had smuggled aboard, the first musical instrument performance in space.",
+     "verdict": "ok",
+     "evidence": "On 16 December 1965 on Gemini 6A, Schirra and Stafford played Jingle Bells on a smuggled harmonica and small bells, the first musical instruments in space. https://www.guinnessworldrecords.com/world-records/674112-first-musical-instrument-in-space",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -19348,6 +19582,22 @@
      "evidence": "Slogan: 'melts in your mouth, not in your hand'. https://en.wikipedia.org/wiki/M%26M%27s",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "One of the two businessmen behind this candy was the son of the president of Hershey, which supplied its chocolate.",
+     "verdict": "ok",
+     "evidence": "William Murrie was president of Hershey Chocolate 1908-1947; son Bruce partnered with Forrest Mars and secured the chocolate supply. https://hersheyarchives.org/encyclopedia/murrie-william-f-r-1873-1950/",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Van Halen's concert contract banned the brown ones of this candy, which promises to melt 'in your mouth, not in your hand.'",
+     "verdict": "ok",
+     "evidence": "Search results only (Snopes refused the fetch): the 1982 tour rider says 'ABSOLUTELY NO BROWN ONES'. The melts-in-your-mouth slogan was not checked against a source; it is from general knowledge. https://www.snopes.com/fact-check/brown-out/",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -19386,6 +19636,22 @@
      "text": "In this Shakespeare tragedy, three witches tell a nobleman that he will be king, and his wife can't wash imagined blood off her hands.",
      "verdict": "ok",
      "evidence": "Well-known plot; the opened page confirms the Shakespeare play and Lady Macbeth. https://en.wikipedia.org/wiki/The_Scottish_Play",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "Abraham Lincoln wrote that nothing equaled this play, and he read parts of it aloud to friends days before he was shot.",
+     "verdict": "ok",
+     "evidence": "Letter to James Hackett, 17 Aug 1863: 'I think nothing equals Macbeth.' Search results also show Lincoln reading passages aloud to guests on the River Queen on 9 April 1865, five days before his death. https://www.folger.edu/blogs/teaching-shakespeare/lincoln-macbeth-surprising-tale-told-primary-sources/",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "In this Shakespeare tragedy, which superstitious actors won't name inside a theater, three witches tell a nobleman that he will be king.",
+     "verdict": "ok",
+     "evidence": "Search results only, page not opened: the witches hail Macbeth, a thane, as future king; the RSC describes the superstition against saying the name in a theatre. https://www.rsc.org.uk/macbeth/about-the-play/the-scottish-play",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -20414,6 +20680,32 @@
      "evidence": "A meteorite is a rock from space that has fallen to the surface. https://en.wikipedia.org/wiki/Meteorite",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In 1954 a woman napping on her couch in Alabama became the first person known to be injured by one of these.",
+     "verdict": "loose",
+     "evidence": "1888 debris killed one man and paralyzed another. https://discovermagazine.com/the-sciences/a-meteorite-killed-a-man-in-iraq-in-1888-historic-records-suggest ; Hodges was napping when a fragment came through her roof and left a large bruise. https://en.wikipedia.org/wiki/Ann_Elizabeth_Hodges",
+     "problem": "Hodges was not clearly the first known person injured: Ottoman records from 1888 in Iraq report a falling space rock that killed one man and paralyzed another.",
+     "fix": "In 1954 a woman napping on her couch in Alabama was badly bruised when one of these crashed through her roof.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "A space rock earns this name only if it survives its fiery fall through the atmosphere and reaches the ground.",
+     "verdict": "ok",
+     "evidence": "A meteorite is a rock from outer space that has fallen to the surface of a planet or moon. https://en.wikipedia.org/wiki/Meteorite",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In 1996 President Clinton spoke to the press about one of these from Mars, after NASA scientists said that it might hold signs of ancient life.",
+     "verdict": "ok",
+     "evidence": "The White House transcript of August 7, 1996 has Clinton's remarks and exchange with reporters on rock 84001 from Mars, which he said \"speaks of the possibility of life\" pending NASA-led confirmation. https://clintonwhitehouse6.archives.gov/1996/08/1996-08-07-remarks-by-president-upon-departure.html",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -21175,6 +21467,22 @@
      "evidence": "Wikipedia: 1975 comedy with King Arthur, the Killer Rabbit, the Black Knight and the Knights Who Say Ni https://en.wikipedia.org/wiki/Monty_Python_and_the_Holy_Grail ; Arthur cuts off all four of the Black Knight's limbs https://en.wikipedia.org/wiki/Black_Knight_(Monty_Python)",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This film's opening credits are hijacked by fake Swedish subtitles that ramble on about a moose.",
+     "verdict": "ok",
+     "evidence": "The opening credits carry increasingly absurd fake Swedish subtitles about a moose. https://www.mentalfloss.com/entertainment/movies/15-facts-about-monty-python-and-holy-grail",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This 1975 comedy couldn't afford horses, so King Arthur's servant bangs coconut halves together on the way to the Knights Who Say Ni.",
+     "verdict": "ok",
+     "evidence": "The budget precluded real horses, so porters trot behind the knights banging coconut shells; released 1975. https://en.wikipedia.org/wiki/Monty_Python_and_the_Holy_Grail",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -21741,6 +22049,16 @@
      "evidence": "Wikipedia: Savage and Hyneman's show tests urban legends and myths; crash-test dummies featured in early episodes and tests with explosives, firearms and crashes are 'relatively common', not the usual case https://en.wikipedia.org/wiki/MythBusters",
      "problem": "'Usually with crash-test dummies and explosives' overstates it: the source says explosives tests are relatively common, and dummies were heavily used mainly in early episodes.",
      "fix": "Adam Savage and Jamie Hyneman tested urban legends on this show, often with crash-test dummies and explosives.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "President Obama appeared on this show in 2010 to ask its hosts to retry an ancient Greek weapon made of mirrors.",
+     "verdict": "loose",
+     "evidence": "AFP, 18 Oct 2010: Obama taped an appearance charging the team to test the legend of Archimedes' solar ray, using mirrors; broadcast 8 December. https://phys.org/news/2010-10-obama-archimedes-solar-ray-legend.pdf",
+     "problem": "The clue states the Greek mirror weapon as a real thing. It is a legend; the president asked the hosts to test whether it was possible.",
+     "fix": "President Obama appeared on this show in 2010 to ask its hosts to retest the legend of an ancient Greek weapon made of mirrors.",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -22551,6 +22869,14 @@
      "text": "The inventor of dynamite left his fortune to pay for this award, which is handed out each December in Stockholm and Oslo.",
      "verdict": "ok",
      "evidence": "Alfred Nobel, inventor of dynamite, left most of his fortune for the prizes; presented December 10 in Stockholm, with Peace in Oslo. https://en.wikipedia.org/wiki/Nobel_Prize",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "Winners of this award have a tradition of signing the underside of a chair in a museum café.",
+     "verdict": "ok",
+     "evidence": "Search results only, page not opened: the Nobel Prize Museum has laureates sign the undersides of chairs in its bistro-cafe, a practice dating to 2001. https://atlasobscura.com/places/nobel-museum-restaurant-chairs",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -23933,6 +24259,14 @@
      "text": "This gem isn't mined from rock: it grows in layers inside a living oyster or mussel.",
      "verdict": "ok",
      "evidence": "Pearls form in layers inside living molluscs such as oysters and mussels (general knowledge; the page opened covers the pearl-in-vinegar chemistry). https://penelope.uchicago.edu/encyclopaedia_romana/miscellanea/cleopatra/cabanel.html",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "Cartier got its Fifth Avenue mansion in 1917 by swapping a necklace made of these for the building.",
+     "verdict": "ok",
+     "evidence": "In 1917 Morton Plant traded the mansion at 653 Fifth Avenue to Pierre Cartier for a double-strand natural pearl necklace (plus $100 cash). https://the-cartiers.com/glossary/maisie-plant/",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -25675,6 +26009,16 @@
      "text": "This Microsoft program builds slides for talks, with bulleted lists, clip art and spinning transitions.",
      "verdict": "ok",
      "evidence": "Microsoft slide presentation program. https://en.wikipedia.org/wiki/Microsoft_PowerPoint",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "In 2011 a man in Switzerland founded a political party devoted to ending the use of this software.",
+     "verdict": "loose",
+     "evidence": "Founded 2011 by Matthias Poehm; 'dedicated to decreasing professional use' of PowerPoint and other presentation software. https://en.wikipedia.org/wiki/Anti-PowerPoint_Party",
+     "problem": "The party aims to decrease professional use of PowerPoint and other presentation software, not to end its use, and says it does not support prohibiting it.",
+     "fix": "In 2011 a man in Switzerland founded a political party devoted to cutting back the use of this software.",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -27773,6 +28117,16 @@
      "evidence": "19 people were hanged (Salem witch trials article); The Crucible dramatizes the trials. https://en.wikipedia.org/wiki/The_Crucible",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Five years after these court cases, one of the judges stood up in a Boston church while his apology for them was read aloud.",
+     "verdict": "loose",
+     "evidence": "Read 14 January 1697 at Old South Church in Boston by Rev. Samuel Willard while Sewall stood. https://whenandwhereinboston.org/entry/apology-of-samuel-sewall-is-read-in-old-south-church",
+     "problem": "Sewall's apology was read on 14 January 1697, under five years after the 1692 cases (under four after the trials ended in 1693).",
+     "fix": "In 1697, one of the judges in these court cases stood up in a Boston church while his apology for them was read aloud.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -28749,6 +29103,14 @@
      "evidence": "Sinkholes form where ground collapses into voids dissolved from the rock; common in Florida (general knowledge; the page opened covers the cave collapse in Kentucky). https://www.corvettemuseum.org/sinkhole/",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "One night in 2014, one of these wrecked or damaged eight prized cars inside a Kentucky museum.",
+     "verdict": "ok",
+     "evidence": "12 February 2014 collapse inside the National Corvette Museum damaged eight Corvettes; search results put it around 5:40 a.m., before dawn. https://www.pbs.org/newshour/nation/sinkhole-swallows-8-cars-national-corvette-museum",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -29093,6 +29455,14 @@
      "evidence": "61.5% of children sleepwalked when both parents had, in a study of 1,940 Quebec children https://www.sciencedaily.com/releases/2015/05/150504120809.htm",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "A Welsh artist makes detailed drawings while doing this, but says that he has no talent for art the rest of the time.",
+     "verdict": "ok",
+     "evidence": "Hadwin is from North Wales, sketches and paints in his sleep, and is described as 'lousy at drawing when awake'. https://theweek.com/articles/482161/man-who-draws-sleep",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -29283,6 +29653,14 @@
      "text": "Dressed in a ranger's hat and blue jeans, this mascot reminds campers that only they can prevent wildfires.",
      "verdict": "ok",
      "evidence": "First poster showed jeans and a campaign hat; slogan 'Only You Can Prevent Wildfires' since 2001. https://en.wikipedia.org/wiki/Smokey_Bear",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This mascot's living namesake was rescued in New Mexico in 1950 and spent the rest of his life at the National Zoo.",
+     "verdict": "ok",
+     "evidence": "Cub rescued from a fire in New Mexico's Capitan Mountains in 1950 and lived at the National Zoo for the rest of his life. https://www.nps.gov/articles/smokeybear.htm",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -29801,6 +30179,22 @@
      "text": "Columbia, Challenger, Discovery, Atlantis and Endeavour were the five of these reusable craft that carried NASA crews into orbit.",
      "verdict": "ok",
      "evidence": "Columbia, Challenger, Discovery, Atlantis and Endeavour are the orbiters that flew in space. https://en.wikipedia.org/wiki/Space_Shuttle_orbiter",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "In 1985 astronauts on one of these craft tried out rival soda cans designed by Coca-Cola and Pepsi.",
+     "verdict": "ok",
+     "evidence": "On STS-51-F (1985) Coca-Cola and Pepsi each flew their own dispenser cans for the crew to try. https://en.wikipedia.org/wiki/STS-51-F",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Even after an upgrade, each main computer on these craft had only about one megabyte of memory, less than a typical phone photo takes up today.",
+     "verdict": "ok",
+     "evidence": "COMPUTE! (1991): each upgraded AP-101S computer has 256,000 32-bit words, roughly 1 MB, about 2.5 times the old memory. https://atarimagazines.com/compute/issue132/92_Space_shuttle_techno.php",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -30651,6 +31045,30 @@
      "evidence": "Gastric juice contains hydrochloric acid; dissolving metal and growling are common knowledge. https://en.wikipedia.org/wiki/Alexis_St._Martin",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "In the 1820s a US Army doctor studied this organ through a gunshot hole in a fur trader's side that never fully closed.",
+     "verdict": "ok",
+     "evidence": "St. Martin, a voyageur in the fur trade, was shot in 1822; the hole in his side never fully closed; army surgeon Beaumont experimented on him 1825-1833. https://en.wikipedia.org/wiki/Alexis_St._Martin",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "An Australian doctor infected this organ in himself on purpose in 1984, an experiment that helped him win a Nobel Prize.",
+     "verdict": "ok",
+     "evidence": "In July 1984 Marshall drank broth containing H. pylori, developed gastritis, and shared the 2005 Nobel Prize. https://laskerfoundation.org/gut-feeling/",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This organ replaces the cells of its inner lining every few days, which helps to stop it from destroying itself.",
+     "verdict": "ok",
+     "evidence": "Search results only, page not opened: surface cells of the stomach lining are replaced about every 3 to 6 days, a defence against its acid. http://vivo.colostate.edu/hbooks/pathphys/digestion/stomach/gibarrier.html",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -31075,6 +31493,30 @@
      "text": "This hand-pumped water gun could hit a target dozens of feet away and became one of the best-selling toys of the 1990s.",
      "verdict": "ok",
      "evidence": "It became a top-selling toy of the 1990s; a reissue of the Super Soaker 50 is advertised to shoot 35 feet. https://en.wikipedia.org/wiki/Super_Soaker",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "In 1992 the mayor of Boston asked stores to stop selling this toy.",
+     "verdict": "ok",
+     "evidence": "In June 1992 Mayor Raymond Flynn called on stores to voluntarily remove the toys from their shelves. https://www.thecrimson.com/article/1992/6/27/super-soaker-squirt-weapon-spurs-boston",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "In 1992 the mayor of Boston asked stores to stop selling this toy, after a fight that started with one ended in a deadly shooting.",
+     "verdict": "ok",
+     "evidence": "Harvard Crimson (June 1992): Mayor Flynn asked stores to remove Super Soakers, after a child was shot dead when the target of his Super Soaker attack retaliated with a gun. https://www.thecrimson.com/article/1992/6/27/super-soaker-squirt-weapon-spurs-boston",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This toy was called the Power Drencher when it first went on sale in 1990.",
+     "verdict": "ok",
+     "evidence": "The toy went on sale in 1990 and was originally called the Power Drencher. https://en.wikipedia.org/wiki/Super_Soaker",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -31925,6 +32367,22 @@
      "evidence": "Made from blue agave; used in margaritas; shots served with salt and lime. https://en.wikipedia.org/wiki/Tequila",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This drink is named after a town, and by law it can be made only in certain parts of its home country.",
+     "verdict": "ok",
+     "evidence": "Takes its name from the town in Jalisco; appellation of origin limits production to selected municipalities in five Mexican states. https://www.wipo.int/en/web/ip-advantage/w/stories/liquid-gold-from-the-agave",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The farm fields and old distilleries around the town that gave this drink its name became a UNESCO World Heritage Site in 2006.",
+     "verdict": "ok",
+     "evidence": "The agave landscape around Tequila, with its distilleries, became a World Heritage Site in 2006. https://en.wikipedia.org/wiki/Agave_Landscape_and_Ancient_Industrial_Facilities_of_Tequila The town article says the drink was named after the town. https://en.wikipedia.org/wiki/Tequila,_Jalisco",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -32245,6 +32703,14 @@
      "text": "In this found-footage horror hit from 1999, three film students vanish in the Maryland woods while making a documentary.",
      "verdict": "ok",
      "evidence": "1999 found-footage film about three student filmmakers lost in the Maryland woods. https://en.wikipedia.org/wiki/The_Blair_Witch_Project",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This film cost about $60,000 to shoot and made nearly $250 million, and its actors did most of the camerawork themselves.",
+     "verdict": "ok",
+     "evidence": "Shot on an original budget of $35,000-60,000, grossed $248.6 million, and the three lead actors shot all the footage except one interview. https://en.wikipedia.org/wiki/The_Blair_Witch_Project",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -33587,6 +34053,14 @@
      "evidence": "1984 film; Schwarzenegger's cyborg says 'I'll be back'. https://en.wikipedia.org/wiki/The_Terminator",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "The director of this film sold the rights to his script for one dollar, on the condition that he would get to direct it.",
+     "verdict": "ok",
+     "evidence": "Cameron let Gale Anne Hurd acquire the project for one dollar on condition that he direct it. https://en.wikipedia.org/wiki/The_Terminator",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -34125,6 +34599,14 @@
      "evidence": "Swipe right to like, left to dislike. https://en.wikipedia.org/wiki/Tinder_(app)",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Snowboarder Jamie Anderson deleted this app during the 2014 Olympics because it was distracting her, and then won gold.",
+     "verdict": "ok",
+     "evidence": "CBS News, Feb. 13, 2014: Anderson said Tinder got too distracting and 'I deleted my account to focus on the Olympics'; she won slopestyle gold on Feb. 9 and the article says her focus paid off. https://www.cbsnews.com/news/tinder-all-the-rage-in-sochi-olympic-village-say-snowboarders",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -34451,6 +34933,16 @@
      "text": "This visitor comes at night, takes something from under a child's pillow and leaves money in its place.",
      "verdict": "ok",
      "evidence": "Standard description of the figure; common knowledge. https://en.wikipedia.org/wiki/Tooth_fairy",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "This figure is younger than the telephone: its first known mention in print was in a Chicago newspaper in 1908.",
+     "verdict": "loose",
+     "evidence": "Earliest instance the author found is the Chicago Sunday Tribune, 27 September 1908. https://wordhistories.net/2017/08/10/earliest-tooth-fairy/",
+     "problem": "The 1908 Chicago Tribune item is only the earliest print mention found so far. It does not show the figure is younger than the telephone, and it speaks of the tooth fairy as something already known.",
+     "fix": "This figure's first known mention in print, in a Chicago newspaper in 1908, came decades after the telephone was invented.",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -35317,6 +35809,14 @@
      "evidence": "Atomic number 92; main civilian use is fuel for nuclear power plants. https://en.wikipedia.org/wiki/Uranium",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "About two billion years ago, a natural deposit of this element in Gabon switched itself on and gave off heat for hundreds of thousands of years.",
+     "verdict": "ok",
+     "evidence": "Oklo reactors in Gabon ran intermittently for a few hundred thousand years, about 1.7 billion years ago; an earlier figure of about 2 billion is also cited. https://en.wikipedia.org/wiki/Natural_nuclear_fission_reactor",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -35600,6 +36100,14 @@
      "text": "The idea that sunlight kills these creatures comes from a 1922 silent film, not from folklore.",
      "verdict": "ok",
      "evidence": "The sunlight-death idea began with Murnau's 1922 silent film Nosferatu; earlier vampires were only weakened by daylight https://www.nationalgeographic.com/history/article/vampires-daywalkers-versus-nightwalkers",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Two physicists calculated that if just one of these creatures had existed in 1600, humans would have been wiped out in about two and a half years.",
+     "verdict": "ok",
+     "evidence": "Paper by physicist Efthimiou and Gandhi: a first vampire on 1 January 1600 would have wiped out humanity by June 1602, two and a half years later. https://arxiv.org/pdf/physics/0608059",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -36694,6 +37202,50 @@
      "text": "This small device above your computer screen lets other people see you on a Zoom call.",
      "verdict": "ok",
      "evidence": "Camera used for video calls; common knowledge. https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Stores sold out of these in the spring of 2020, and some resellers charged several times the normal price.",
+     "verdict": "ok",
+     "evidence": "TechTarget, March 25, 2020: webcams had largely sold out worldwide, and an Amazon merchant listed a Logitech C920 at $339.95 against a $79.99 suggested price, over four times. https://www.techtarget.com/searchunifiedcommunications/news/252480647/Logitech-webcams-in-short-supply-amid-coronavirus-pandemic",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This small device above a computer screen shows your face on Zoom calls, which is why some people keep a piece of tape over it.",
+     "verdict": "ok",
+     "evidence": "Wikipedia describes webcams used for video calling and shows tape over a built-in laptop webcam to block spying; Zoom calls and placement above the screen are common knowledge. https://en.wikipedia.org/wiki/Webcam",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "In 1996 a college student named Jennifer Ringley set up one of these devices in her dorm room, and she kept the project going for seven years.",
+     "verdict": "ok",
+     "evidence": "Ringley started JenniCam in April 1996 from a dorm room at Dickinson College and ran it until December 31, 2003. https://en.wikipedia.org/wiki/Jennifer_Ringley",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Stores sold out of these devices in the spring of 2020, and some resellers charged several times the normal price.",
+     "verdict": "loose",
+     "evidence": "https://techxplore.com/news/2020-04-coronavirus-shortage-logitech-webcams-hard.amp and, for double prices and sold-out stock, https://www.techradar.com/news/heres-why-you-still-cant-find-a-webcam-anywhere-you-look",
+     "problem": "The sold-out part holds, but 'several times the normal price' was not supported by the pages opened. TechRadar says some sites charged double. The USA Today story cites up to $420 for used models against a $199 list price for the top new model.",
+     "fix": "Stores sold out of these devices in the spring of 2020, and some resellers charged double the normal price or more.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The first of these devices was set up at Cambridge University in 1991 so that researchers could check whether the coffee pot was empty.",
+     "verdict": "loose",
+     "evidence": "Cambridge timeline: camera set up in late 1991 and connected to the web in November 1993, making it the first webcam. https://www.cl.cam.ac.uk/coffee/qsf/timeline.html",
+     "problem": "The 1991 camera fed only the lab's own network. It went on the web in November 1993, which is what made it the first webcam.",
+     "fix": "The first of these devices grew out of a camera set up at Cambridge University in 1991 so that researchers could check whether the coffee pot was empty.",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -38008,6 +38560,14 @@
      "text": "This machine circles the ice between hockey periods, shaving the surface and laying down a fresh layer of water.",
      "verdict": "ok",
      "evidence": "The machine shaves the ice and floods it with a fresh layer of water. https://time.com/4508517/zamboni-history/",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "A 42-year-old who used to drive this machine was called out of the stands in 2020 to play in a professional game, and his team won.",
+     "verdict": "ok",
+     "evidence": "Search results only: on 22 February 2020 David Ayres, 42, who had driven the Zamboni, came from the stands as emergency goalie and the Hurricanes won 6-3. https://www.nhl.com/news/zamboni-driver-ayres-helps-hurricanes-win-as-ebug-315422528",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
