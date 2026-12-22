@@ -15565,13 +15565,13 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "One woman convicted in these court cases was not cleared until 2022, after a campaign by an eighth-grade civics class." },
       { position: 2, text: "During these court cases, a farmer of about 80 refused to enter a plea and was pressed to death under heavy stones." },
-      { position: 3, text: "Judges in these cases accepted 'spectral evidence,' meaning testimony that a suspect's spirit had attacked someone in a vision." },
+      { position: 3, text: "Five years after these court cases, one of the judges stood up in a Boston church while his apology for them was read aloud." },
       { position: 4, text: "These 1692 Massachusetts cases sent 19 people to the gallows and inspired Arthur Miller's play The Crucible." },
     ],
     decoys: [
       { text: "Spanish Inquisition", eliminatedByClue: 1 },
       { text: "Nuremberg Trials", eliminatedByClue: 2 },
-      { text: "Scopes Monkey Trial", eliminatedByClue: 3 },
+      { text: "Scopes Monkey Trial", eliminatedByClue: 4 },
     ],
   },
   {
@@ -15582,15 +15582,15 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "History",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "Stock-car racing has roots in this American era, when drivers tuned up ordinary-looking cars to outrun the police." },
-      { position: 2, text: "During this era the US government had industrial chemicals made more poisonous, and thousands of deaths are blamed on the policy." },
-      { position: 3, text: "Shops in this era sold blocks of dried grapes with a warning not to dissolve one in water and leave the jug in a cupboard for 21 days." },
+      { position: 1, text: "During this era the US government had industrial chemicals made more poisonous, and thousands of deaths are blamed on the policy." },
+      { position: 2, text: "Stock-car racing has roots in this American era, when drivers tuned up ordinary-looking cars to outrun the police." },
+      { position: 3, text: "Shops in this era sold bricks of grape concentrate with a warning not to dissolve one in water and leave the jug in a cupboard for 21 days." },
       { position: 4, text: "This era of speakeasies and bootleggers began with the 18th Amendment and ended when the 21st repealed it in 1933." },
     ],
     decoys: [
       { text: "The Great Depression", eliminatedByClue: 4 },
-      { text: "The Wild West", eliminatedByClue: 1 },
-      { text: "The Gold Rush", eliminatedByClue: 1 },
+      { text: "The Wild West", eliminatedByClue: 2 },
+      { text: "The Gold Rush", eliminatedByClue: 2 },
     ],
   },
   {
@@ -15639,15 +15639,15 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Space",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "Apple engineers code-named a computer after this scientist, and when he objected they renamed it 'BHA,' for 'Butt-Head Astronomer.'" },
-      { position: 2, text: "This scientist led the team that chose the greetings and music on the golden records carried by the two Voyager probes." },
-      { position: 3, text: "This astronomer said he never used the phrase 'billions and billions' on his show; Johnny Carson's impression of him made it famous." },
+      { position: 1, text: "This scientist was arrested in the 1980s for climbing over a fence at a Nevada nuclear test site during a protest." },
+      { position: 2, text: "Apple engineers code-named a computer after this scientist, and when he objected they renamed it 'BHA,' for 'Butt-Head Astronomer.'" },
+      { position: 3, text: "This scientist led the team that chose the greetings and music on the golden records carried by the two Voyager probes." },
       { position: 4, text: "This host of the 1980 TV series Cosmos also wrote the novel Contact and called Earth a 'pale blue dot.'" },
     ],
     decoys: [
-      { text: "Neil deGrasse Tyson", eliminatedByClue: 2 },
-      { text: "Stephen Hawking", eliminatedByClue: 2 },
-      { text: "Edwin Hubble", eliminatedByClue: 1 },
+      { text: "Neil deGrasse Tyson", eliminatedByClue: 3 },
+      { text: "Stephen Hawking", eliminatedByClue: 3 },
+      { text: "Edwin Hubble", eliminatedByClue: 2 },
     ],
   },
   {
@@ -15660,11 +15660,11 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "Inuit in Greenland made blades from several of these for centuries, until the explorer Robert Peary hauled them off to New York in the 1890s." },
       { position: 2, text: "More than half of all the known examples of these were found in Antarctica, where they stand out against the ice." },
-      { position: 3, text: "In 1954 one of these crashed through a roof in Alabama, bounced off a radio and bruised Ann Hodges as she napped on her couch." },
-      { position: 4, text: "This is the name for a space rock that survives its fall through the atmosphere and reaches the ground." },
+      { position: 3, text: "In 1954 a woman napping on her couch in Alabama became the first person known to be injured by one of these." },
+      { position: 4, text: "A space rock earns this name only if it survives its fiery fall through the atmosphere and reaches the ground." },
     ],
     decoys: [
-      { text: "Asteroid", eliminatedByClue: 3 },
+      { text: "Asteroid", eliminatedByClue: 4 },
       { text: "Comet", eliminatedByClue: 1 },
       { text: "Satellite", eliminatedByClue: 1 },
     ],
@@ -15678,14 +15678,14 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "In 1995 woodpeckers drilled dozens of holes in the foam on the fuel tank of one of these craft, forcing it off the launch pad for repairs." },
-      { position: 2, text: "The first of these craft was going to be called Constitution, until a letter-writing campaign by Star Trek fans got it renamed Enterprise." },
-      { position: 3, text: "When one of these craft landed in California, NASA flew it home to Florida on the back of a Boeing 747." },
+      { position: 2, text: "In 1985 astronauts on one of these craft tried out rival soda cans designed by Coca-Cola and Pepsi." },
+      { position: 3, text: "The first of these craft was going to be called Constitution, until a letter-writing campaign by Star Trek fans got it renamed Enterprise." },
       { position: 4, text: "Columbia, Challenger, Discovery, Atlantis and Endeavour were the five of these reusable craft that carried NASA crews into orbit." },
     ],
     decoys: [
-      { text: "Saturn V", eliminatedByClue: 3 },
-      { text: "Soyuz", eliminatedByClue: 2 },
-      { text: "International Space Station", eliminatedByClue: 3 },
+      { text: "Saturn V", eliminatedByClue: 4 },
+      { text: "Soyuz", eliminatedByClue: 3 },
+      { text: "International Space Station", eliminatedByClue: 4 },
     ],
   },
   {
@@ -15753,15 +15753,15 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Music",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "In 1967 this musician was briefly the opening act for the Monkees, whose young fans shouted for Davy Jones while he played." },
-      { position: 2, text: "This musician's old London flat shares a wall with the house where the composer Handel lived, and the two are now one museum." },
+      { position: 1, text: "This musician's old London flat shares a wall with the house where the composer Handel lived, and the two are now one museum." },
+      { position: 2, text: "In 1967 this musician was briefly the opening act for the Monkees, whose young fans shouted for Davy Jones while he played." },
       { position: 3, text: "This star trained as a US Army paratrooper with the 101st Airborne before a discharge in 1962 let him play music full time." },
       { position: 4, text: "This left-handed guitarist set his instrument on fire at Monterey and played 'The Star-Spangled Banner' at Woodstock." },
     ],
     decoys: [
       { text: "Eric Clapton", eliminatedByClue: 3 },
-      { text: "Chuck Berry", eliminatedByClue: 2 },
-      { text: "Kurt Cobain", eliminatedByClue: 1 },
+      { text: "Chuck Berry", eliminatedByClue: 1 },
+      { text: "Kurt Cobain", eliminatedByClue: 2 },
     ],
   },
   {
@@ -15774,12 +15774,12 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "This song was written by an uncle of the banker J. P. Morgan." },
       { position: 2, text: "Savannah, Georgia, and Medford, Massachusetts, both have markers honoring this song's composer, and the two cities have feuded over where he wrote it." },
-      { position: 3, text: "In December 1965 two Gemini 6 astronauts played this song on a smuggled harmonica, the first musical instrument performance in space." },
+      { position: 3, text: "In December 1965 a Gemini 6 astronaut played this song on a harmonica that he had smuggled aboard, the first musical instrument performance in space." },
       { position: 4, text: "This winter favorite is all about dashing through the snow, and its lyrics never mention Christmas." },
     ],
     decoys: [
       { text: "Silent Night", eliminatedByClue: 1 },
-      { text: "Yankee Doodle", eliminatedByClue: 3 },
+      { text: "Yankee Doodle", eliminatedByClue: 4 },
       { text: "White Christmas", eliminatedByClue: 2 },
     ],
   },
@@ -15792,14 +15792,14 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "This duo took its name from a dismissive review of the members' earlier band in the British magazine Melody Maker." },
-      { position: 2, text: "This duo wrote the score for Disney's Tron: Legacy and appears in the film as nightclub DJs." },
-      { position: 3, text: "This duo claimed that a studio accident at 9:09 a.m. on September 9, 1999, turned its members into robots." },
+      { position: 2, text: "The father of one member of this duo co-wrote the 1979 disco hits 'D.I.S.C.O.' and 'Cuba.'" },
+      { position: 3, text: "This duo wrote the score for Disney's Tron: Legacy and appears in the film as nightclub DJs." },
       { position: 4, text: "This helmet-wearing French act made 'One More Time' and 'Get Lucky' before splitting up in 2021." },
     ],
     decoys: [
-      { text: "The Chemical Brothers", eliminatedByClue: 2 },
-      { text: "Kraftwerk", eliminatedByClue: 2 },
-      { text: "Gorillaz", eliminatedByClue: 2 },
+      { text: "The Chemical Brothers", eliminatedByClue: 3 },
+      { text: "Kraftwerk", eliminatedByClue: 3 },
+      { text: "Gorillaz", eliminatedByClue: 3 },
     ],
   },
   {
@@ -15831,8 +15831,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "The inventor of this music tool had spent years using sound waves to help oil companies find where to drill." },
       { position: 2, text: "The producers of a No. 1 hit from 1998 hid their use of this tool at first, claiming that they had used a different gadget." },
-      { position: 3, text: "T-Pain says he fell into a long depression after Usher told him that his use of this effect had ruined music for real singers." },
-      { position: 4, text: "This software fixes off-key singing, and Cher's 'Believe' made its robotic sound famous." },
+      { position: 3, text: "One singer says he fell into a long depression after Usher told him that his use of this effect had ruined music for real singers." },
+      { position: 4, text: "This software slides off-key notes into place, and its robotic sound was all over the pop and hip-hop of the 2000s." },
     ],
     decoys: [
       { text: "Synthesizer", eliminatedByClue: 4 },
@@ -15848,15 +15848,15 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Music",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "This song's tune comes from a classroom greeting that two Kentucky sisters wrote for kindergartners." },
-      { position: 2, text: "A music publisher collected about $2 million a year in fees for this song, until a federal judge threw out its claim in 2015." },
-      { position: 3, text: "US health officials suggest humming this song from beginning to end twice to time how long you should wash your hands." },
+      { position: 1, text: "Igor Stravinsky turned this song into an orchestra piece less than a minute long in 1955, as a gift for a fellow musician." },
+      { position: 2, text: "This song's tune comes from a classroom greeting that two Kentucky sisters wrote for kindergartners." },
+      { position: 3, text: "A music publisher collected about $2 million a year in fees for this song, until a federal judge threw out its claim in 2015." },
       { position: 4, text: "Marilyn Monroe sang a breathy version of this song to President Kennedy in 1962, and most people hear it once a year over a cake." },
     ],
     decoys: [
-      { text: "For He's a Jolly Good Fellow", eliminatedByClue: 1 },
-      { text: "Auld Lang Syne", eliminatedByClue: 1 },
-      { text: "Twinkle, Twinkle, Little Star", eliminatedByClue: 2 },
+      { text: "For He's a Jolly Good Fellow", eliminatedByClue: 2 },
+      { text: "Auld Lang Syne", eliminatedByClue: 2 },
+      { text: "Twinkle, Twinkle, Little Star", eliminatedByClue: 3 },
     ],
   },
   {
@@ -15869,13 +15869,13 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "Pink Floyd and Led Zeppelin were among the investors who helped pay for this film." },
       { position: 2, text: "Several castles in this film are really the same one, Doune in Scotland, because permission to use others was withdrawn just before shooting." },
-      { position: 3, text: "This film couldn't afford horses, so its actors skip along on foot while servants bang coconut halves together." },
-      { position: 4, text: "This 1975 comedy pits King Arthur against a killer rabbit, a limbless Black Knight and the Knights Who Say Ni." },
+      { position: 3, text: "This film's opening credits are hijacked by fake Swedish subtitles that ramble on about a moose." },
+      { position: 4, text: "This 1975 comedy couldn't afford horses, so King Arthur's servant bangs coconut halves together on the way to the Knights Who Say Ni." },
     ],
     decoys: [
       { text: "The Princess Bride", eliminatedByClue: 1 },
       { text: "Life of Brian", eliminatedByClue: 4 },
-      { text: "Braveheart", eliminatedByClue: 3 },
+      { text: "Braveheart", eliminatedByClue: 4 },
     ],
   },
   {
@@ -15905,15 +15905,15 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Movies",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "The moth on this film's poster carries a skull made of seven nude women, taken from a photograph designed by Salvador Dalí." },
-      { position: 2, text: "This film came out on Valentine's Day, more than a year before it swept the five biggest Academy Awards." },
-      { position: 3, text: "This film's Best Actor winner is on screen for less than 25 minutes." },
+      { position: 1, text: "This film came out on Valentine's Day, more than a year before it swept the five biggest Academy Awards." },
+      { position: 2, text: "This film's Best Actor winner is on screen for less than 25 minutes." },
+      { position: 3, text: "The moth on this film's poster carries a skull made of seven nude women, taken from a photograph designed by Salvador Dalí." },
       { position: 4, text: "In this thriller, an FBI trainee played by Jodie Foster seeks help from Hannibal Lecter, an imprisoned cannibal." },
     ],
     decoys: [
-      { text: "Psycho", eliminatedByClue: 2 },
-      { text: "Seven", eliminatedByClue: 2 },
-      { text: "The Shining", eliminatedByClue: 2 },
+      { text: "Psycho", eliminatedByClue: 1 },
+      { text: "Seven", eliminatedByClue: 1 },
+      { text: "The Shining", eliminatedByClue: 1 },
     ],
   },
   {
@@ -15925,14 +15925,14 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "The directors of this film gave the actors less food each day so that they would be tired and irritable on camera." },
-      { position: 2, text: "The lead actress's mother got sympathy cards when this film came out, from people who thought that her daughter was really dead." },
-      { position: 3, text: "This film cost about $60,000 to shoot and made nearly $250 million, helped by a website that presented its story as a real missing-persons case." },
+      { position: 2, text: "This film cost about $60,000 to shoot and made nearly $250 million, and its actors did most of the camerawork themselves." },
+      { position: 3, text: "The lead actress's mother got sympathy cards when this film came out, from people who thought that her daughter was really dead." },
       { position: 4, text: "In this found-footage horror hit from 1999, three film students vanish in the Maryland woods while making a documentary." },
     ],
     decoys: [
-      { text: "Paranormal Activity", eliminatedByClue: 3 },
-      { text: "The Sixth Sense", eliminatedByClue: 3 },
-      { text: "Cloverfield", eliminatedByClue: 3 },
+      { text: "Paranormal Activity", eliminatedByClue: 4 },
+      { text: "The Sixth Sense", eliminatedByClue: 4 },
+      { text: "Cloverfield", eliminatedByClue: 4 },
     ],
   },
   {
@@ -15943,15 +15943,15 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Movies",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "James Cameron sold the rights to this film for one dollar, on the condition that he would direct it." },
-      { position: 2, text: "The idea for this film came from a nightmare that its director had while sick in Rome, about a metal torso crawling out of an explosion." },
-      { position: 3, text: "This film's star has only about 17 lines of dialogue, even though he plays the title character." },
+      { position: 1, text: "The director of this film sold the rights to his script for one dollar, on the condition that he would get to direct it." },
+      { position: 2, text: "This film's star has only about 17 lines of dialogue, even though he plays the title character." },
+      { position: 3, text: "The idea for this film came from a nightmare that its director had while sick in Rome, about a metal torso crawling out of an explosion." },
       { position: 4, text: "Arnold Schwarzenegger plays a cyborg sent back in time in this 1984 film, where he first says 'I'll be back.'" },
     ],
     decoys: [
-      { text: "RoboCop", eliminatedByClue: 1 },
-      { text: "Predator", eliminatedByClue: 1 },
-      { text: "Titanic", eliminatedByClue: 2 },
+      { text: "RoboCop", eliminatedByClue: 4 },
+      { text: "Predator", eliminatedByClue: 4 },
+      { text: "Titanic", eliminatedByClue: 3 },
     ],
   },
   {
@@ -15964,13 +15964,13 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "This film's director put children, including his own sons, in small spacesuits to make one of the sets look bigger." },
       { position: 2, text: "To make this film's cat hiss on cue, the crew hid a German shepherd behind a screen and then revealed it." },
-      { position: 3, text: "The cast of this film knew that a creature would burst out of one actor's chest, but not how much blood would spray over them." },
+      { position: 3, text: "The creature in this film was played by a design student nearly seven feet tall, whom a casting agent had spotted in a London pub." },
       { position: 4, text: "This 1979 film introduced Ellen Ripley and the tagline 'In space no one can hear you scream.'" },
     ],
     decoys: [
       { text: "The Thing", eliminatedByClue: 4 },
       { text: "Predator", eliminatedByClue: 4 },
-      { text: "2001: A Space Odyssey", eliminatedByClue: 3 },
+      { text: "2001: A Space Odyssey", eliminatedByClue: 4 },
     ],
   },
   {
@@ -16021,8 +16021,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "In 2019 a man damaged this New York sculpture by hitting it with a metal banjo." },
       { position: 2, text: "One night in December 1989, the artist who made this 3.5-ton bronze left it under a Christmas tree in Manhattan without permission." },
-      { position: 3, text: "Tourists have rubbed this animal sculpture's nose and testicles to a bright shine for good luck." },
-      { position: 4, text: "This symbol of stock market optimism stands near Wall Street, where the statue Fearless Girl once stared it down." },
+      { position: 3, text: "The artist who made this sculpture spent about $360,000 of his own money on it, to lift people's spirits after the 1987 stock market crash." },
+      { position: 4, text: "Tourists near Wall Street have rubbed this bronze animal's nose and horns shiny, and the statue Fearless Girl once stared it down." },
     ],
     decoys: [
       { text: "Balloon Dog", eliminatedByClue: 2 },
@@ -16057,15 +16057,15 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Art",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "When this artwork was first shown in Los Angeles in 1962, a gallery nearby mocked it by selling the real product at a lower price." },
-      { position: 2, text: "The dealer who first showed this work bought the whole set for $1,000, paid it off at $100 a month, and later let a museum have it in a part-gift deal reported at $15 million." },
-      { position: 3, text: "This artwork is made of 32 nearly identical canvases, one for each flavor that the company sold at the time." },
+      { position: 1, text: "The dealer who first showed this work bought the whole set for $1,000, paid it off at $100 a month, and later let a museum have it in a part-gift deal reported at $15 million." },
+      { position: 2, text: "When this artwork was first shown in Los Angeles in 1962, a gallery nearby mocked it by selling the real product at a lower price." },
+      { position: 3, text: "At the first show of this artwork, its 32 canvases sat on a narrow shelf along the walls, like goods in a grocery store." },
       { position: 4, text: "Andy Warhol said that he painted this subject because he had eaten it for lunch every day for 20 years." },
     ],
     decoys: [
-      { text: "Marilyn Diptych", eliminatedByClue: 1 },
-      { text: "Nighthawks", eliminatedByClue: 1 },
-      { text: "Whaam!", eliminatedByClue: 3 },
+      { text: "Marilyn Diptych", eliminatedByClue: 2 },
+      { text: "Nighthawks", eliminatedByClue: 2 },
+      { text: "Whaam!", eliminatedByClue: 4 },
     ],
   },
   {
@@ -16076,15 +16076,15 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Art",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "The artist who made this series employed a gardener to go out in a boat and clean his subject before he painted it." },
-      { position: 2, text: "Cataracts changed how this series' artist saw color, so some of the later canvases turned muddy red and brown." },
-      { position: 3, text: "Neighbors objected when the artist planned the setting for this series, fearing that his foreign plants would poison the river." },
+      { position: 1, text: "Cataracts changed how this series' artist saw color, so some of the later canvases turned muddy red and brown." },
+      { position: 2, text: "Neighbors objected when the artist planned the setting for this series, fearing that his foreign plants would poison the river." },
+      { position: 3, text: "The artist who made this series employed a gardener to go out in a boat and clean his subject before he painted it." },
       { position: 4, text: "Claude Monet painted about 250 of these scenes of floating flowers in his garden at Giverny." },
     ],
     decoys: [
-      { text: "Sunflowers", eliminatedByClue: 1 },
-      { text: "Haystacks", eliminatedByClue: 3 },
-      { text: "Impression, Sunrise", eliminatedByClue: 1 },
+      { text: "Sunflowers", eliminatedByClue: 3 },
+      { text: "Haystacks", eliminatedByClue: 2 },
+      { text: "Impression, Sunrise", eliminatedByClue: 3 },
     ],
   },
   {
@@ -16133,7 +16133,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Nature",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "Cartier got its Fifth Avenue mansion in 1917 by trading a double strand of these for the building." },
+      { position: 1, text: "Cartier got its Fifth Avenue mansion in 1917 by swapping a necklace made of these for the building." },
       { position: 2, text: "A fisherman in the Philippines kept a 75-pound one of these under his bed for 10 years as a good-luck charm." },
       { position: 3, text: "Roman writers claimed that Cleopatra won a bet by dissolving one of these in vinegar and drinking it." },
       { position: 4, text: "This gem isn't mined from rock: it grows in layers inside a living oyster or mussel." },
@@ -16152,15 +16152,15 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Nature",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "John F. Kennedy kept the shell of one of these on his desk, because he had carved a rescue message into it after his boat was sunk in 1943." },
-      { position: 2, text: "In emergencies, doctors have dripped the liquid from inside this fruit straight into patients' veins." },
-      { position: 3, text: "This fruit can float in the ocean for months, wash up on a distant beach and still sprout." },
+      { position: 1, text: "Medieval Europeans had cups made from the shells of these mounted in silver, partly because they were thought to protect against poison." },
+      { position: 2, text: "John F. Kennedy kept the shell of one of these on his desk, because he had carved a rescue message into it after his boat was sunk in 1943." },
+      { position: 3, text: "This fruit's name goes back to Portuguese sailors, who thought that the three dark marks on it looked like a face." },
       { position: 4, text: "Despite its name, this hairy brown palm fruit is a drupe, the same kind of fruit as a peach or an olive." },
     ],
     decoys: [
-      { text: "Pineapple", eliminatedByClue: 2 },
-      { text: "Mango", eliminatedByClue: 1 },
-      { text: "Pumpkin", eliminatedByClue: 3 },
+      { text: "Pineapple", eliminatedByClue: 4 },
+      { text: "Mango", eliminatedByClue: 2 },
+      { text: "Pumpkin", eliminatedByClue: 4 },
     ],
   },
   {
@@ -16192,7 +16192,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "At Chichén Itzá, the Maya threw gold, jade and human sacrifices into a water-filled one of these." },
       { position: 2, text: "China has giant ones of these, called tiankeng or 'heavenly pits,' that are deep enough to hold their own forests." },
-      { position: 3, text: "In 2014 one of these opened inside a Kentucky museum and swallowed eight Corvettes." },
+      { position: 3, text: "One night in 2014, one of these wrecked or damaged eight prized cars inside a Kentucky museum." },
       { position: 4, text: "This hazard, common in Florida, appears when the ground collapses into a space that water has dissolved out of the rock below." },
     ],
     decoys: [
@@ -16228,15 +16228,15 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Food & Drink",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "In 1974 a doctor hooked a lime-green blob of this food up to a brain-wave machine and got readings that looked like signs of life." },
-      { position: 2, text: "The cough-syrup maker who came up with this dessert in the 1890s sold the business to a neighbor for just $450." },
+      { position: 1, text: "The cough-syrup maker who came up with this dessert in the 1890s sold the business to a neighbor for just $450." },
+      { position: 2, text: "In 1974 a doctor hooked some of this food up to a brain-wave machine and got readings that looked like signs of life." },
       { position: 3, text: "Utah's Senate declared this a favorite snack food of the state in 2001, because people there eat so much of it." },
       { position: 4, text: "This wobbly, brightly colored dessert sets in the fridge, and college students mix it with vodka to make shots." },
     ],
     decoys: [
       { text: "Marshmallow", eliminatedByClue: 3 },
-      { text: "Pudding", eliminatedByClue: 1 },
-      { text: "Kool-Aid", eliminatedByClue: 1 },
+      { text: "Pudding", eliminatedByClue: 4 },
+      { text: "Kool-Aid", eliminatedByClue: 4 },
     ],
   },
   {
@@ -16249,12 +16249,12 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "Franklin Roosevelt served this food to King George VI at a picnic in 1939, and the king asked for seconds." },
       { position: 2, text: "As the story goes, an early seller of this food had men in white coats eat at his stand so that customers would think doctors approved of it." },
-      { position: 3, text: "Costco has charged $1.50 for one of these with a soda since the 1980s and has never raised the price." },
+      { position: 3, text: "At a famous stand in Iceland, ordering this food with only mustard is known as having it Clinton-style, after Bill Clinton's visit in 2004." },
       { position: 4, text: "In 2021 Joey Chestnut set a Fourth of July contest record by eating 76 of these, buns included, in 10 minutes." },
     ],
     decoys: [
-      { text: "Hamburger", eliminatedByClue: 3 },
-      { text: "Pretzel", eliminatedByClue: 3 },
+      { text: "Hamburger", eliminatedByClue: 4 },
+      { text: "Pretzel", eliminatedByClue: 4 },
       { text: "Taco", eliminatedByClue: 1 },
     ],
   },
@@ -16266,14 +16266,14 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Food & Drink",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "During World War II this candy was sold only to the US military, because it could survive hot climates." },
-      { position: 2, text: "This candy dropped its red pieces from 1976 to 1987 because of a scare over a food dye that it had never used." },
-      { position: 3, text: "Van Halen's concert contract banned the brown ones of this candy backstage, to test whether promoters had read the small print." },
-      { position: 4, text: "This candy's slogan promises that it 'melts in your mouth, not in your hand.'" },
+      { position: 1, text: "One of the two businessmen behind this candy was the son of the president of Hershey, which supplied its chocolate." },
+      { position: 2, text: "During World War II this candy was sold only to the US military, because it could survive hot climates." },
+      { position: 3, text: "This candy dropped its red pieces from 1976 to 1987 because of a scare over a food dye that it had never used." },
+      { position: 4, text: "Van Halen's concert contract banned the brown ones of this candy, which promises to melt 'in your mouth, not in your hand.'" },
     ],
     decoys: [
-      { text: "Skittles", eliminatedByClue: 1 },
-      { text: "Smarties", eliminatedByClue: 3 },
+      { text: "Skittles", eliminatedByClue: 2 },
+      { text: "Smarties", eliminatedByClue: 4 },
       { text: "Jelly Beans", eliminatedByClue: 4 },
     ],
   },
@@ -16306,13 +16306,13 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "In 2008 scientists found that they could turn the vapor of this drink into thin films of diamond." },
       { position: 2, text: "Some makers of this drink let part of their crop flower for bats, which pollinate it, and earn a 'bat friendly' label." },
-      { position: 3, text: "Despite the legend, this drink's bottles don't contain a worm; that gimmick belongs to its smoky cousin, mezcal." },
+      { position: 3, text: "This drink is named after a town, and by law it can be made only in certain parts of its home country." },
       { position: 4, text: "This blue agave spirit goes into margaritas and is often drunk as a shot with salt and lime." },
     ],
     decoys: [
       { text: "Vodka", eliminatedByClue: 2 },
-      { text: "Rum", eliminatedByClue: 3 },
-      { text: "Champagne", eliminatedByClue: 3 },
+      { text: "Rum", eliminatedByClue: 4 },
+      { text: "Champagne", eliminatedByClue: 4 },
     ],
   },
   {
@@ -16439,12 +16439,12 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "This athlete wore a cold cabbage leaf under his cap to stay cool, and swapped it for a fresh one every two innings." },
       { position: 2, text: "This player set a World Series pitching record, 29⅔ scoreless innings in a row, that stood for 43 years." },
-      { position: 3, text: "In 1920 this man hit 54 home runs, more than almost every other whole team in the major leagues." },
+      { position: 3, text: "In World War II, Japanese soldiers reportedly shouted insults about this athlete as they charged at American troops." },
       { position: 4, text: "After the Red Sox sold this slugger to the Yankees, fans blamed Boston's 86-year title drought on the 'Curse of the Bambino.'" },
     ],
     decoys: [
       { text: "Lou Gehrig", eliminatedByClue: 2 },
-      { text: "Ty Cobb", eliminatedByClue: 3 },
+      { text: "Ty Cobb", eliminatedByClue: 4 },
       { text: "Joe DiMaggio", eliminatedByClue: 2 },
     ],
   },
@@ -16475,14 +16475,14 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Sports",
     difficulty: "easy",
     clues: [
-      { position: 1, text: "The first goal at this event was scored in 1930 by a Frenchman who worked in a Peugeot car factory." },
+      { position: 1, text: "The champions at this event don't keep the solid gold trophy: they hand it back and take home a gold-plated copy." },
       { position: 2, text: "A dog named Pickles found this event's stolen trophy under a hedge in London in 1966." },
       { position: 3, text: "In 2010 an octopus named Paul became famous for picking the winner of eight matches in a row at this event." },
       { position: 4, text: "This tournament is held every four years to find the best national soccer team, and Brazil has won it five times." },
     ],
     decoys: [
       { text: "Olympic Games", eliminatedByClue: 2 },
-      { text: "Super Bowl", eliminatedByClue: 1 },
+      { text: "Super Bowl", eliminatedByClue: 4 },
       { text: "Tour de France", eliminatedByClue: 3 },
     ],
   },
@@ -16496,12 +16496,12 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "The inventor of this machine built early versions from war-surplus parts, including pieces of a Jeep and a Douglas bomber." },
       { position: 2, text: "Charles Schulz loved this machine so much that he worked it into Peanuts dozens of times, sometimes with Woodstock at the wheel." },
-      { position: 3, text: "A 42-year-old who used to drive this machine was called in as an emergency NHL goalie in 2020, and he won the game." },
+      { position: 3, text: "A 42-year-old who used to drive this machine was called out of the stands in 2020 to play in a professional game, and his team won." },
       { position: 4, text: "This machine circles the ice between hockey periods, shaving the surface and laying down a fresh layer of water." },
     ],
     decoys: [
-      { text: "Snowplow", eliminatedByClue: 3 },
-      { text: "Bulldozer", eliminatedByClue: 3 },
+      { text: "Snowplow", eliminatedByClue: 4 },
+      { text: "Bulldozer", eliminatedByClue: 4 },
       { text: "Golf Cart", eliminatedByClue: 1 },
     ],
   },
@@ -16513,15 +16513,15 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Sports",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "More people are on the waiting list for this team's season tickets than live in its home city." },
-      { position: 2, text: "This team was named after the meat company that gave its founder $500 for uniforms in 1919." },
-      { position: 3, text: "This team has no single owner: more than 500,000 fans hold stock that pays no dividends and can't be sold for a profit." },
-      { position: 4, text: "This Wisconsin football team won the first two Super Bowls, and its fans wear foam cheese wedges on their heads." },
+      { position: 1, text: "At training camp, this team's players ride to practice on bicycles that belong to local children." },
+      { position: 2, text: "More people are on the waiting list for this team's season tickets than live in its home city." },
+      { position: 3, text: "This team was named after the meat company that gave its founder $500 for uniforms in 1919." },
+      { position: 4, text: "This Wisconsin football team is owned by its fans, who are known for wearing foam cheese wedges on their heads." },
     ],
     decoys: [
-      { text: "Pittsburgh Steelers", eliminatedByClue: 2 },
-      { text: "Chicago Bears", eliminatedByClue: 3 },
-      { text: "Dallas Cowboys", eliminatedByClue: 3 },
+      { text: "Pittsburgh Steelers", eliminatedByClue: 3 },
+      { text: "Chicago Bears", eliminatedByClue: 4 },
+      { text: "Dallas Cowboys", eliminatedByClue: 4 },
     ],
   },
   {
@@ -16551,15 +16551,15 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Television",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "The boat in this show was named as a jab at Newton Minow, the FCC chairman who had called television 'a vast wasteland.'" },
-      { position: 2, text: "A flag flies at half-staff in this show's first opening credits, because the pilot was still being filmed in Hawaii when President Kennedy was shot." },
-      { position: 3, text: "The US Coast Guard got telegrams from viewers of this sitcom who begged it to go and rescue the characters." },
+      { position: 1, text: "A flag flies at half-staff in this show's first opening credits, because the pilot was still being filmed in Hawaii when President Kennedy was shot." },
+      { position: 2, text: "The boat in this show was named as a jab at Newton Minow, the FCC chairman who had called television 'a vast wasteland.'" },
+      { position: 3, text: "Some viewers of this sitcom sent telegrams to the US Coast Guard because they thought that the story was real." },
       { position: 4, text: "In this 1960s sitcom, a 'three-hour tour' leaves a skipper, his first mate, a professor and a movie star stranded with three others." },
     ],
     decoys: [
-      { text: "The Love Boat", eliminatedByClue: 2 },
-      { text: "Lost", eliminatedByClue: 1 },
-      { text: "Hawaii Five-O", eliminatedByClue: 3 },
+      { text: "The Love Boat", eliminatedByClue: 1 },
+      { text: "Lost", eliminatedByClue: 2 },
+      { text: "Hawaii Five-O", eliminatedByClue: 4 },
     ],
   },
   {
@@ -16589,14 +16589,14 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Television",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "In 2011 this show fired a cannonball that missed its target, tore through a family's house and hit a parked minivan." },
-      { position: 2, text: "President Obama appeared on this show in 2010 to ask for a new test of whether Archimedes could have burned ships with mirrors." },
-      { position: 3, text: "This show's two hosts said that they weren't friends, and that they had never had dinner alone together." },
-      { position: 4, text: "Adam Savage and Jamie Hyneman tested urban legends on this show, usually with crash-test dummies and explosives." },
+      { position: 1, text: "This show's two hosts said that they weren't friends, and that they had never had dinner alone together." },
+      { position: 2, text: "In 2011 this show fired a cannonball that missed its target, tore through a family's house and hit a parked minivan." },
+      { position: 3, text: "President Obama appeared on this show in 2010 to ask its hosts to retry an ancient Greek weapon made of mirrors." },
+      { position: 4, text: "Adam Savage and Jamie Hyneman tested urban legends on this show, often with crash-test dummies and explosives." },
     ],
     decoys: [
-      { text: "Top Gear", eliminatedByClue: 2 },
-      { text: "Jackass", eliminatedByClue: 2 },
+      { text: "Top Gear", eliminatedByClue: 4 },
+      { text: "Jackass", eliminatedByClue: 4 },
       { text: "Bill Nye the Science Guy", eliminatedByClue: 4 },
     ],
   },
@@ -16667,13 +16667,13 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "This character got so much mail that the US Postal Service gave him his own ZIP code, 20252." },
       { position: 2, text: "Before this mascot was created in 1944, the same campaign had borrowed Bambi from Disney, but only for a year." },
-      { position: 3, text: "This mascot's living namesake was found with burned paws in New Mexico in 1950 and spent his life at the National Zoo." },
+      { position: 3, text: "This mascot's living namesake was rescued in New Mexico in 1950 and spent the rest of his life at the National Zoo." },
       { position: 4, text: "Dressed in a ranger's hat and blue jeans, this mascot reminds campers that only they can prevent wildfires." },
     ],
     decoys: [
       { text: "McGruff the Crime Dog", eliminatedByClue: 2 },
       { text: "Santa Claus", eliminatedByClue: 2 },
-      { text: "Woodsy Owl", eliminatedByClue: 3 },
+      { text: "Woodsy Owl", eliminatedByClue: 4 },
     ],
   },
   {
@@ -16684,8 +16684,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Pop Culture",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "The businessman who made this product famous said that it told him to build a new factory, and he later died after falling from the roof." },
-      { position: 2, text: "This product outsold Monopoly in 1967." },
+      { position: 1, text: "This product outsold Monopoly in 1967." },
+      { position: 2, text: "The businessman who made this product famous said that it told him to build a new factory, and he later died after falling from the roof." },
       { position: 3, text: "This product's makers claimed that it chose its own name in 1890 and told them that the word meant 'good luck.'" },
       { position: 4, text: "Players rest their fingers on a heart-shaped pointer as it slides across this item's letters, supposedly moved by spirits." },
     ],
@@ -16723,7 +16723,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "This toy's inventor was a NASA engineer who worked on the Galileo mission to Jupiter." },
-      { position: 2, text: "In 2013 the inventor of this toy won almost $73 million in unpaid royalties from Hasbro." },
+      { position: 2, text: "In 1992 the mayor of Boston asked stores to stop selling this toy." },
       { position: 3, text: "The idea for this toy came in 1982, when its inventor tested a homemade nozzle at his bathroom sink and it shot a stream across the room." },
       { position: 4, text: "This hand-pumped water gun could hit a target dozens of feet away and became one of the best-selling toys of the 1990s." },
     ],
@@ -16798,15 +16798,15 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Science",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "At the University of California, Berkeley, winning this gets you a reserved parking space on campus." },
+      { position: 1, text: "Winners of this award have a tradition of signing the underside of a chair in a museum café." },
       { position: 2, text: "During World War II, a chemist hid two gold medals for this award from the Nazis by dissolving them in acid." },
-      { position: 3, text: "Jean-Paul Sartre turned this award down in 1964, and the Soviet Union pressured Boris Pasternak into refusing it." },
+      { position: 3, text: "At the University of California, Berkeley, winning this gets you a reserved parking space on campus." },
       { position: 4, text: "The inventor of dynamite left his fortune to pay for this award, which is handed out each December in Stockholm and Oslo." },
     ],
     decoys: [
       { text: "Pulitzer Prize", eliminatedByClue: 2 },
-      { text: "Fields Medal", eliminatedByClue: 3 },
-      { text: "Academy Award", eliminatedByClue: 1 },
+      { text: "Fields Medal", eliminatedByClue: 4 },
+      { text: "Academy Award", eliminatedByClue: 3 },
     ],
   },
   {
@@ -16855,15 +16855,15 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Science",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "This element's name comes from the Greek word for 'new,' an idea suggested by its discoverer's 13-year-old son." },
-      { position: 2, text: "This gas is one of the five most common elements in the universe but makes up only about 18 parts per million of Earth's air." },
+      { position: 1, text: "This gas is one of the five most common elements in the universe but makes up only about 18 parts per million of Earth's air." },
+      { position: 2, text: "This element's name comes from the Greek word for 'new,' an idea suggested by its discoverer's 13-year-old son." },
       { position: 3, text: "A French engineer collected this gas as a leftover from making liquid air, and showed off a use for it at the 1910 Paris Motor Show." },
       { position: 4, text: "This gas glows red-orange in glass tubes, and signs in other colors usually contain a different gas." },
     ],
     decoys: [
-      { text: "Helium", eliminatedByClue: 2 },
+      { text: "Helium", eliminatedByClue: 1 },
       { text: "Argon", eliminatedByClue: 4 },
-      { text: "Krypton", eliminatedByClue: 1 },
+      { text: "Krypton", eliminatedByClue: 2 },
     ],
   },
   {
@@ -16876,7 +16876,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "This element was once used to tint glassware, which collectors now find by its bright green glow under a black light." },
       { position: 2, text: "This element was named after a planet that had been discovered only eight years earlier." },
-      { position: 3, text: "About two billion years ago, a deposit of this element in Gabon acted as a natural nuclear reactor." },
+      { position: 3, text: "About two billion years ago, a natural deposit of this element in Gabon switched itself on and gave off heat for hundreds of thousands of years." },
       { position: 4, text: "This heavy radioactive metal, number 92 on the periodic table, fuels most nuclear power plants." },
     ],
     decoys: [
@@ -16894,14 +16894,14 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "This book was going to be about horses, until its author admitted that he couldn't draw them." },
-      { position: 2, text: "The creatures in this book were based on its author's immigrant relatives, who pinched his cheeks and joked that they could eat him up." },
-      { position: 3, text: "A boy who wrote to this book's author got a drawing back in the mail, and loved it so much that he ate it." },
+      { position: 2, text: "A boy who wrote to this book's author got a drawing back in the mail, and loved it so much that he ate it." },
+      { position: 3, text: "The creatures in this book were based on its author's immigrant relatives, who pinched his cheeks and joked that they could eat him up." },
       { position: 4, text: "In this picture book, a boy named Max in a wolf suit is sent to bed without supper and sails away to become king of the monsters." },
     ],
     decoys: [
-      { text: "The Very Hungry Caterpillar", eliminatedByClue: 2 },
-      { text: "The Gruffalo", eliminatedByClue: 2 },
-      { text: "Goodnight Moon", eliminatedByClue: 2 },
+      { text: "The Very Hungry Caterpillar", eliminatedByClue: 3 },
+      { text: "The Gruffalo", eliminatedByClue: 3 },
+      { text: "Goodnight Moon", eliminatedByClue: 3 },
     ],
   },
   {
@@ -16931,15 +16931,15 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Literature",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "A feud between two actors starring in rival New York productions of this play set off an 1849 riot that killed more than 20 people." },
-      { position: 2, text: "The real king behind this play ruled for 17 years and once traveled to Rome, where he gave money away to the poor." },
-      { position: 3, text: "By tradition, an actor who says this play's title inside a theater must go outside, spin around three times and spit." },
-      { position: 4, text: "In this Shakespeare tragedy, three witches tell a nobleman that he will be king, and his wife can't wash imagined blood off her hands." },
+      { position: 1, text: "Abraham Lincoln wrote that nothing equaled this play, and he read parts of it aloud to friends days before he was shot." },
+      { position: 2, text: "A feud between two actors starring in rival New York productions of this play set off an 1849 riot that killed more than 20 people." },
+      { position: 3, text: "The real king behind this play ruled for 17 years and once traveled to Rome, where he gave money away to the poor." },
+      { position: 4, text: "In this Shakespeare tragedy, which superstitious actors won't name inside a theater, three witches tell a nobleman that he will be king." },
     ],
     decoys: [
-      { text: "Hamlet", eliminatedByClue: 2 },
-      { text: "Othello", eliminatedByClue: 2 },
-      { text: "Julius Caesar", eliminatedByClue: 2 },
+      { text: "Hamlet", eliminatedByClue: 3 },
+      { text: "Othello", eliminatedByClue: 3 },
+      { text: "Julius Caesar", eliminatedByClue: 3 },
     ],
   },
   {
@@ -17007,15 +17007,15 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Mythology",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "The FBI agreed in 1976 to test hairs said to come from this creature and concluded that they belonged to a deer." },
-      { position: 2, text: "In 1969 a county in Washington state made it a crime to kill one of these, with a fine of up to $10,000." },
-      { position: 3, text: "This creature got its popular name in 1958 from newspaper stories about huge tracks, which one family later said were their father's prank." },
-      { position: 4, text: "This tall, hairy ape-man is said to roam the forests of the Pacific Northwest." },
+      { position: 1, text: "Jane Goodall, the chimpanzee expert, said in a 2002 radio interview that she was sure these creatures exist." },
+      { position: 2, text: "The FBI agreed in 1976 to test a sample said to come from this creature, and the answer came back as deer." },
+      { position: 3, text: "In 1969 a county in Washington state made it a crime to kill one of these, with a fine of up to $10,000." },
+      { position: 4, text: "This tall, hairy ape-man is said to leave giant tracks in the forests of the Pacific Northwest." },
     ],
     decoys: [
-      { text: "Yeti", eliminatedByClue: 2 },
-      { text: "Chupacabra", eliminatedByClue: 2 },
-      { text: "Loch Ness Monster", eliminatedByClue: 1 },
+      { text: "Yeti", eliminatedByClue: 3 },
+      { text: "Chupacabra", eliminatedByClue: 3 },
+      { text: "Loch Ness Monster", eliminatedByClue: 4 },
     ],
   },
   {
@@ -17045,15 +17045,15 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Mythology",
     difficulty: "easy",
     clues: [
-      { position: 1, text: "During the 2020 lockdown, New Zealand's prime minister declared that this figure was an essential worker." },
-      { position: 2, text: "In Spain, a mouse named Pérez does this figure's job." },
-      { position: 3, text: "An American insurance company has polled parents since 1998 to work out this visitor's average payment." },
+      { position: 1, text: "This figure is younger than the telephone: its first known mention in print was in a Chicago newspaper in 1908." },
+      { position: 2, text: "During the 2020 lockdown, New Zealand's prime minister declared that this figure was an essential worker." },
+      { position: 3, text: "In Spain, a mouse named Pérez does this figure's job." },
       { position: 4, text: "This visitor comes at night, takes something from under a child's pillow and leaves money in its place." },
     ],
     decoys: [
-      { text: "Easter Bunny", eliminatedByClue: 2 },
-      { text: "Santa Claus", eliminatedByClue: 3 },
-      { text: "Sandman", eliminatedByClue: 3 },
+      { text: "Easter Bunny", eliminatedByClue: 3 },
+      { text: "Santa Claus", eliminatedByClue: 4 },
+      { text: "Sandman", eliminatedByClue: 4 },
     ],
   },
   {
@@ -17084,14 +17084,14 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "The winged statue in London's Piccadilly Circus is widely thought to show this god, but its sculptor said that it was his brother." },
-      { position: 2, text: "This god forbade his wife, Psyche, to look at him, and flew away when she lit a lamp to see his face." },
-      { position: 3, text: "This god had two kinds of ammunition: gold tips caused desire, and lead tips caused disgust." },
+      { position: 2, text: "In an ancient poem, this god is stung while stealing honey, and his mother laughs that he is small too but causes far worse pain." },
+      { position: 3, text: "This god forbade his wife, Psyche, to look at him, and flew away when she lit a lamp to see his face." },
       { position: 4, text: "This son of Venus appears on Valentine's Day cards with his bow, and one of Santa's reindeer shares his name." },
     ],
     decoys: [
-      { text: "Apollo", eliminatedByClue: 2 },
-      { text: "Hermes", eliminatedByClue: 2 },
-      { text: "Adonis", eliminatedByClue: 3 },
+      { text: "Apollo", eliminatedByClue: 3 },
+      { text: "Hermes", eliminatedByClue: 3 },
+      { text: "Adonis", eliminatedByClue: 4 },
     ],
   },
   {
@@ -17104,11 +17104,11 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "In 1892 people in a Rhode Island town dug up 19-year-old Mercy Brown, because they suspected that she had become one of these." },
       { position: 2, text: "In some folklore, you can delay one of these by scattering seeds, because it has to stop and count every one." },
-      { position: 3, text: "The idea that sunlight kills these creatures comes from a 1922 silent film, not from folklore." },
+      { position: 3, text: "Two physicists calculated that if just one of these creatures had existed in 1600, humans would have been wiped out in about two and a half years." },
       { position: 4, text: "This undead creature drinks blood, fears garlic and casts no reflection in a mirror." },
     ],
     decoys: [
-      { text: "Werewolf", eliminatedByClue: 3 },
+      { text: "Werewolf", eliminatedByClue: 4 },
       { text: "Zombie", eliminatedByClue: 2 },
       { text: "Ghost", eliminatedByClue: 1 },
     ],
@@ -17140,14 +17140,14 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Human Body",
     difficulty: "medium",
     clues: [
-      { position: 1, text: "In the 1820s a US Army doctor studied this organ by dangling food on a string through a gunshot hole in a fur trader's side." },
-      { position: 2, text: "This organ was unusually thick-walled in Michel Lotito, a Frenchman famous for reportedly eating an entire small airplane, piece by piece." },
-      { position: 3, text: "This organ replaces the cells of its lining every few days, which stops it from digesting itself." },
+      { position: 1, text: "In the 1820s a US Army doctor studied this organ through a gunshot hole in a fur trader's side that never fully closed." },
+      { position: 2, text: "An Australian doctor infected this organ in himself on purpose in 1984, an experiment that helped him win a Nobel Prize." },
+      { position: 3, text: "This organ replaces the cells of its inner lining every few days, which helps to stop it from destroying itself." },
       { position: 4, text: "This organ churns your meals with acid strong enough to dissolve metal, and it growls when you're hungry." },
     ],
     decoys: [
-      { text: "Liver", eliminatedByClue: 3 },
-      { text: "Lungs", eliminatedByClue: 1 },
+      { text: "Liver", eliminatedByClue: 4 },
+      { text: "Lungs", eliminatedByClue: 4 },
       { text: "Esophagus", eliminatedByClue: 4 },
     ],
   },
@@ -17160,14 +17160,14 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "A Canadian man was found not guilty of killing his mother-in-law in 1987, after arguing that he had been doing this the whole time." },
-      { position: 2, text: "The hotel chain Travelodge trained its staff to deal with guests who were doing this, most of whom were naked men." },
-      { position: 3, text: "This runs in families: in one study, about 60 percent of children did it if both of their parents had." },
+      { position: 2, text: "A Welsh artist makes detailed drawings while doing this, but says that he has no talent for art the rest of the time." },
+      { position: 3, text: "The hotel chain Travelodge trained its staff to deal with guests who were doing this, most of whom were naked men." },
       { position: 4, text: "People who do this get out of bed and wander around with their eyes open, and usually remember nothing in the morning." },
     ],
     decoys: [
       { text: "Snoring", eliminatedByClue: 1 },
-      { text: "Insomnia", eliminatedByClue: 2 },
-      { text: "Hypnosis", eliminatedByClue: 3 },
+      { text: "Insomnia", eliminatedByClue: 3 },
+      { text: "Hypnosis", eliminatedByClue: 4 },
     ],
   },
   {
@@ -17178,14 +17178,14 @@ export const EXTRA_QUESTIONS: Question[] = [
     category: "Human Body",
     difficulty: "easy",
     clues: [
-      { position: 1, text: "A Canadian middle-school student co-wrote a 2002 medical journal study of this feeling, after running an experiment on her classmates." },
+      { position: 1, text: "A Canadian middle-school student co-wrote a 2002 medical journal study of this feeling, after running an experiment on students at her school." },
       { position: 2, text: "Researchers bring on this harmless pain in volunteers because it may help explain migraines." },
       { position: 3, text: "The convenience store chain 7-Eleven trademarked the popular name for this feeling in the 1990s." },
       { position: 4, text: "This sudden stab of pain in the forehead comes from gulping a slushy drink or a frozen dessert too fast; pressing your tongue to the roof of your mouth can help." },
     ],
     decoys: [
       { text: "Hangover", eliminatedByClue: 2 },
-      { text: "Toothache", eliminatedByClue: 1 },
+      { text: "Toothache", eliminatedByClue: 4 },
       { text: "Vertigo", eliminatedByClue: 2 },
     ],
   },
@@ -17236,7 +17236,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "When this software first came out in 1987, it ran only on Apple's Macintosh." },
-      { position: 2, text: "Jeff Bezos banned this software from Amazon's executive meetings and had everyone read a six-page memo in silence instead." },
+      { position: 2, text: "In 2011 a man in Switzerland founded a political party devoted to ending the use of this software." },
       { position: 3, text: "US general James Mattis said that this software 'makes us stupid,' after the military came to rely on it for briefings." },
       { position: 4, text: "This Microsoft program builds slides for talks, with bulleted lists, clip art and spinning transitions." },
     ],
@@ -17312,14 +17312,14 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "Argentina celebrates Inventors' Day on the birthday of the man who created this everyday object." },
-      { position: 2, text: "Britain's Royal Air Force ordered 30,000 of these in World War II, because they didn't leak at high altitude." },
-      { position: 3, text: "Thousands of people mobbed a New York department store to buy these for $12.50 each on the day they went on sale in 1945." },
+      { position: 2, text: "Thousands of people mobbed a New York department store to buy these for $12.50 each on the day they went on sale in 1945." },
+      { position: 3, text: "Britain's Royal Air Force ordered 30,000 of these in World War II, because they didn't leak at high altitude." },
       { position: 4, text: "This writing tool uses a tiny rolling metal sphere to put quick-drying ink on paper." },
     ],
     decoys: [
-      { text: "Fountain Pen", eliminatedByClue: 2 },
+      { text: "Fountain Pen", eliminatedByClue: 3 },
       { text: "Pencil", eliminatedByClue: 1 },
-      { text: "Typewriter", eliminatedByClue: 2 },
+      { text: "Typewriter", eliminatedByClue: 3 },
     ],
   },
   {
@@ -17350,7 +17350,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "This app's co-founder had already helped to invent CAPTCHA, the test that asks you to prove you're human." },
-      { position: 2, text: "More people have signed up to learn Irish on this app than speak the language every day in Ireland." },
+      { position: 2, text: "This app ran a five-second Super Bowl ad in 2024 in which its mascot's rear end swells up and pops." },
       { position: 3, text: "In 2025 this app announced that its mascot had been killed by a Cybertruck, then brought him back two weeks later." },
       { position: 4, text: "This app's green owl nags people to keep up their streak of daily language lessons." },
     ],
@@ -17370,13 +17370,13 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "The first one of these was set up at Cambridge University in 1991 so that researchers could check whether the coffee pot was empty." },
       { position: 2, text: "In 1996 a college student named Jennifer Ringley set one of these up in her dorm room, and she kept the project going for seven years." },
-      { position: 3, text: "A 2016 photo of Mark Zuckerberg at his desk showed that he keeps this part of his laptop covered with tape." },
-      { position: 4, text: "This small device above your computer screen lets other people see you on a Zoom call." },
+      { position: 3, text: "Stores sold out of these in the spring of 2020, and some resellers charged several times the normal price." },
+      { position: 4, text: "This small device above a computer screen shows your face on Zoom calls, which is why some people keep a piece of tape over it." },
     ],
     decoys: [
       { text: "Microphone", eliminatedByClue: 1 },
-      { text: "Router", eliminatedByClue: 3 },
-      { text: "Smartphone", eliminatedByClue: 3 },
+      { text: "Router", eliminatedByClue: 4 },
+      { text: "Smartphone", eliminatedByClue: 4 },
     ],
   },
   {
@@ -17408,7 +17408,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     clues: [
       { position: 1, text: "In 2014 an American scientist in Antarctica used this app to meet another researcher, who was camping a 45-minute helicopter ride away." },
       { position: 2, text: "This app was first called Matchbox, but its founders dropped the name because it was too close to a rival's." },
-      { position: 3, text: "A co-founder says that this app's best-known gesture came to him as he wiped steam off a bathroom mirror." },
+      { position: 3, text: "Snowboarder Jamie Anderson deleted this app during the 2014 Olympics because it was distracting her, and then won gold." },
       { position: 4, text: "Users of this dating app swipe right on people they like and left on people they don't." },
     ],
     decoys: [

@@ -535,6 +535,14 @@
      "evidence": "He helped break Enigma and proposed the Turing test. https://en.wikipedia.org/wiki/Alan_Turing",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "This scientist ran a marathon in 2 hours and 46 minutes, about 11 minutes slower than the winner at the 1948 Olympics.",
+     "verdict": "ok",
+     "evidence": "Turing ran 2 hours 46.03 minutes https://mathshistory.st-andrews.ac.uk/Extras/Turing_running ; 1948 Olympic winner Delfo Cabrera ran 2:34:51.6, about 11 minutes faster https://en.wikipedia.org/wiki/Athletics_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_marathon",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -4306,6 +4314,14 @@
      "evidence": "Made by Canada's Research In Motion, known for its QWERTY keyboard. https://en.wikipedia.org/wiki/BlackBerry",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Barack Obama fought to keep using this device after he became president, and was given a specially secured one.",
+     "verdict": "ok",
+     "evidence": "Obama wanted to keep using his BlackBerry, and the NSA modified one to secure it, delivered around May or June 2009 https://www.electrospaces.net/2013/04/how-obamas-blackberry-got-secured.html",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -4521,6 +4537,14 @@
      "text": "This reaction turns your cheeks red when you're embarrassed.",
      "verdict": "ok",
      "evidence": "Common knowledge: reddening of the face from embarrassment. https://en.wikipedia.org/wiki/Blushing",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "In severe cases, surgeons can stop this reaction by cutting or clamping a nerve inside the chest.",
+     "verdict": "ok",
+     "evidence": "Endoscopic thoracic sympathectomy is used for facial blushing; the sympathetic nerve in the chest is cut, or clamped in a variant https://en.wikipedia.org/wiki/Endoscopic_thoracic_sympathectomy",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -4924,6 +4948,16 @@
      "text": "This sudden stab of pain in the forehead comes from gulping a slushy drink or a frozen dessert too fast; pressing your tongue to the roof of your mouth can help.",
      "verdict": "ok",
      "evidence": "Forehead pain from cold on the palate; pressing the tongue to the roof of the mouth helps. https://en.wikipedia.org/wiki/Cold-stimulus_headache",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "A Canadian middle-school student co-wrote a 2002 medical journal study of this feeling, after running an experiment on her classmates.",
+     "verdict": "loose",
+     "evidence": "Maya Kaczorowski, 13, worked with her father; 145 students at Dalewood Middle School; published in the British Medical Journal in 2002 https://www.cbsnews.com/news/brain-freeze/",
+     "problem": "The subjects were not just her classmates: the study involved 145 students at her middle school.",
+     "fix": "A Canadian middle-school student co-wrote a 2002 medical journal study of this feeling, after running an experiment on students at her school.",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -6104,6 +6138,14 @@
      "evidence": "Stands near Wall Street; Fearless Girl faced it from 2017 to 2018. https://en.wikipedia.org/wiki/Charging_Bull",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "In 2019 a man damaged this New York sculpture by hitting it with a metal banjo.",
+     "verdict": "ok",
+     "evidence": "ABC7: on September 7, 2019, a man struck the Charging Bull with a banjo, leaving dents and a hole in a horn; a police spokesman's description of it as a metal banjo appeared in search coverage https://abc7ny.com/police-man-vandalizes-iconic-wall-street-charging-bull-landmark-with-metal-object/5522765/",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -7197,6 +7239,14 @@
      "verdict": "unverified",
      "evidence": "No page read on the catchphrase. https://www.wikipedia.org/wiki/Lieutenant_Columbo",
      "problem": "Not checked: the 30-call web budget ran out. It matches the well-known catchphrase.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Peter Falk's rumpled lieutenant always seems to be leaving in this show, then turns back to ask 'just one more thing.'",
+     "verdict": "ok",
+     "evidence": "Rumpled LAPD lieutenant played by Falk, who turns back at the door with 'just one more thing' https://en.wikipedia.org/wiki/Columbo_(character)",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -11797,6 +11847,22 @@
      "problem": "Not checked: the 30-call web budget ran out. It matches the well-known premise.",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Fox and Comedy Central each dropped this cartoon, and Hulu brought it back in 2023.",
+     "verdict": "ok",
+     "evidence": "Fox stopped buying episodes, Comedy Central ended the series in 2013, Hulu's new episodes premiered in July 2023 https://en.wikipedia.org/wiki/Futurama",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "In this cartoon, a pizza delivery boy who was frozen in 1999 wakes up a thousand years later and befriends a robot named Bender.",
+     "verdict": "ok",
+     "evidence": "Fry falls into the cryonic tube at midnight ending December 31, 1999, is defrosted December 31, 2999, and becomes friends with Bender https://en.wikipedia.org/wiki/Space_Pilot_3000",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -12464,6 +12530,14 @@
      "verdict": "unverified",
      "evidence": "No page read for the premise; see the show's page. https://www.wikipedia.org/wiki/Gilligans_Island",
      "problem": "Not checked: the 30-call web budget ran out. It matches the well-known premise.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "In this 1960s sitcom, a 'three-hour tour' leaves a skipper, his first mate, a professor and a movie star stranded with three others.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: 1964-67 series, 'three-hour tour', seven castaways https://en.wikipedia.org/wiki/Gilligan%27s_Island ; they include the Skipper, first mate Gilligan, the Professor, movie star Ginger and three others https://en.wikipedia.org/wiki/List_of_Gilligan%27s_Island_characters",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -14357,6 +14431,14 @@
      "problem": "Marilyn Monroe's 1962 performance was not checked. The 30-call web budget was used up. This matches common knowledge; no change suggested.",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Marilyn Monroe sang a breathy version of this song to President Kennedy in 1962, and most people hear it once a year over a cake.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Monroe sang it to President Kennedy on May 19, 1962, in a sultry, intimate voice https://en.wikipedia.org/wiki/Happy_Birthday,_Mr._President",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -16232,6 +16314,22 @@
      "problem": "The angel and wings are confirmed, but the text read did not name James Stewart. The 30-call web budget was used up. This matches common knowledge; no change suggested.",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This film replaced the usual crunchy painted cornflakes with a quiet fake snow made from fire-extinguisher foam, and its effects team later won a technical Academy Award for the idea.",
+     "verdict": "ok",
+     "evidence": "PopSci: cornflakes were loud and crunchy; Shearman's mix used Foamite, a fire extinguisher preparation, and won an Academy Technical Achievement Award https://www.popsci.com/environment/fake-snow-movies-its-a-wonderful-life/ ; Wikipedia confirms the award to Shearman and colleagues https://en.wikipedia.org/wiki/Russell_Shearman",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "James Stewart plays George Bailey in this Frank Capra film, about a man saved from despair by an angel who wants his wings.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: Capra film, James Stewart as George Bailey, contemplating suicide, saved by angel Clarence who needs to earn his wings https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -16777,6 +16875,14 @@
      "problem": "Burning the guitar at Monterey and playing Woodstock are confirmed, but the text read did not cover 'The Star-Spangled Banner' or left-handedness. The 30-call web budget was used up. This matches common knowledge; no change suggested.",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This left-handed guitarist set his instrument on fire at Monterey and played 'The Star-Spangled Banner' at Woodstock.",
+     "verdict": "ok",
+     "evidence": "American Songwriter describes an upside-down left-handed playing style https://americansongwriter.com/5-electric-guitars-you-didnt-know-jimi-hendrix-used ; Biography says he set his guitar on fire at Monterey in 1967 and played 'The Star-Spangled Banner' at Woodstock in 1969 https://www.biography.com/musicians/jimi-hendrix",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -16816,6 +16922,14 @@
      "verdict": "unverified",
      "evidence": "The song has no original connection to Christmas. https://en.wikipedia.org/wiki/Jingle_Bells",
      "problem": "The text read did not include the full lyrics. The 30-call web budget was used up. This matches common knowledge; no change suggested.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This winter favorite is all about dashing through the snow, and its lyrics never mention Christmas.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: neither the 1857 nor current lyrics mention Christmas; the song opens with dashing through the snow https://en.wikipedia.org/wiki/Jingle_Bells",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -21053,6 +21167,14 @@
      "problem": "The 1975 date is confirmed, but the text read did not cover the rabbit, Black Knight or Knights Who Say Ni. The 30-call web budget was used up. This matches common knowledge; no change suggested.",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This 1975 comedy pits King Arthur against a killer rabbit, a limbless Black Knight and the Knights Who Say Ni.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: 1975 comedy with King Arthur, the Killer Rabbit, the Black Knight and the Knights Who Say Ni https://en.wikipedia.org/wiki/Monty_Python_and_the_Holy_Grail ; Arthur cuts off all four of the Black Knight's limbs https://en.wikipedia.org/wiki/Black_Knight_(Monty_Python)",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -21601,6 +21723,24 @@
      "verdict": "unverified",
      "evidence": "Co-hosts. https://businessinsider.in/Mythbusters-star-explains-how-the-cohosts-survived-14-seasons-without-getting-along-Were-not-friends/articleshow/51282585.cms",
      "problem": "Not checked: the 30-call web budget ran out. Savage and Hyneman as co-hosts is confirmed; the dummies and explosives were not sourced (well known).",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "President Obama appeared on this show in 2010 to ask for a new test of whether Archimedes could have burned ships with mirrors.",
+     "verdict": "ok",
+     "evidence": "CBS News: Obama challenged the team to test the Archimedes mirror 'death ray' in a special episode airing December 8, 2010 https://www.cbsnews.com/news/president-obama-puts-mythbusters-to-the-test",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Adam Savage and Jamie Hyneman tested urban legends on this show, usually with crash-test dummies and explosives.",
+     "verdict": "loose",
+     "evidence": "Wikipedia: Savage and Hyneman's show tests urban legends and myths; crash-test dummies featured in early episodes and tests with explosives, firearms and crashes are 'relatively common', not the usual case https://en.wikipedia.org/wiki/MythBusters",
+     "problem": "'Usually with crash-test dummies and explosives' overstates it: the source says explosives tests are relatively common, and dummies were heavily used mainly in early episodes.",
+     "fix": "Adam Savage and Jamie Hyneman tested urban legends on this show, often with crash-test dummies and explosives.",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -23959,6 +24099,22 @@
      "problem": "Not checked: the 30-call web budget ran out. It matches the well-known premise.",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "American parents have reported that this show leaves their children speaking with British accents.",
+     "verdict": "ok",
+     "evidence": "ABC7: American parents report their children picking up British accents from the show https://abc7.com/peppa-pig-effect-syndrome/5138880/",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "The star of this preschool cartoon snorts when she talks, has a little brother named George, and loves jumping in muddy puddles.",
+     "verdict": "ok",
+     "evidence": "Paramount+: preschool series; Peppa loves jumping in muddy puddles and making loud snorting noises; George is her little brother https://www.paramountplus.com/shows/peppa-pig/news/1010752/meet-the-characters-from-peppa-pig/",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -25809,6 +25965,16 @@
      "evidence": "Prohibition began in 1920 under the 18th Amendment, had speakeasies, and was repealed by the 21st in 1933. https://en.wikipedia.org/wiki/Prohibition_in_the_United_States",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Shops in this era sold blocks of dried grapes with a warning not to dissolve one in water and leave the jug in a cupboard for 21 days.",
+     "verdict": "loose",
+     "evidence": "VinePair calls the product 'a brick of concentrated grape juice' (not dried grapes) and quotes the warning 'not to leave that jug in the cool cupboard for 21 days, or it would turn into wine' https://vinepair.com/wine-blog/how-wine-bricks-saved-the-u-s-wine-industry-during-prohibition/ ; the Mob Museum says stores that sold Vino Sano grape bricks displayed its ad in their windows https://themobmuseum.org/?p=32571",
+     "problem": "The bricks were compressed grape juice concentrate, not dried grapes. Shops and the 21-day warning are supported (some reprints say 20 days).",
+     "fix": "Shops in this era sold bricks of grape concentrate with a warning not to dissolve one in water and leave the jug in a cupboard for 21 days.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -26435,6 +26601,30 @@
      "verdict": "unverified",
      "evidence": "Scotland has the most per capita, then Ireland and Wales; freckles are common. https://en.wikipedia.org/wiki/Red_hair",
      "problem": "The '1 to 2 percent' figure was not confirmed (the page text read gives only 2-6% for people of northwestern European ancestry). Scotland, Ireland and freckles are confirmed.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "In a small 2004 study, women with this trait needed about 19 percent more anesthetic than women without it.",
+     "verdict": "ok",
+     "evidence": "In the 2004 Liem study redheads required 19 percent more desflurane than dark-haired women (a search result for the abstract gives 10 women per group) https://practicaldermatology.com/topics/general-topics/beware-the-redheaded-patient-fact-or-fiction-in-cosmetic-and-surgical-dermatology/21417/",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Thousands of people with this trait meet at a yearly festival in the Netherlands, which a painter started by accident in 2005 when he advertised for models.",
+     "verdict": "ok",
+     "evidence": "Painter Bart Rouwenhorst unintentionally started the yearly festival in 2005 by advertising for models; attendance has reached thousands https://en.wikipedia.org/wiki/Redhead_Day",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Only 1 to 2 percent of people have this trait, which is most common in Scotland and Ireland and often comes with freckles.",
+     "verdict": "ok",
+     "evidence": "Red hair occurs in 1 to 2 percent of the population https://www.healthline.com/health/red-hair-blue-eyes ; Scotland has the most per capita, then Ireland, and freckles are common https://en.wikipedia.org/wiki/Red_hair",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -28895,6 +29085,14 @@
      "evidence": "Eyes are open and there is usually little or no memory. https://en.wikipedia.org/wiki/Sleepwalking",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This runs in families: in one study, about 60 percent of children did it if both of their parents had.",
+     "verdict": "ok",
+     "evidence": "61.5% of children sleepwalked when both parents had, in a study of 1,940 Quebec children https://www.sciencedaily.com/releases/2015/05/150504120809.htm",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -29509,6 +29707,22 @@
      "verdict": "unverified",
      "evidence": "No page read on the premise. https://en.wikipedia.com/wiki/South_Park_(franchise)",
      "problem": "Not checked: the 30-call web budget ran out. It matches the well-known premise.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Each episode of this show is usually made in just six days, and a power outage in 2013 made it miss its deadline for the first time.",
+     "verdict": "ok",
+     "evidence": "Episodes are made on a six-day production schedule https://en.wikipedia.org/wiki/6_Days_to_Air ; after the October 2013 power outage the show missed its deadline for the first time ever https://en.wikipedia.org/wiki/South_Park",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This cartoon follows four foul-mouthed Colorado boys, including the scheming Cartman and Kenny, who kept getting killed.",
+     "verdict": "ok",
+     "evidence": "Four boys including Cartman and Kenny, set in Colorado; Kenny died in almost every episode of the first five seasons https://en.wikipedia.org/wiki/South_Park",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
@@ -35370,6 +35584,22 @@
      "text": "This undead creature drinks blood, fears garlic and casts no reflection in a mirror.",
      "verdict": "ok",
      "evidence": "Blood, garlic and no reflection are all listed traits. https://en.wikipedia.org/wiki/Vampire",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "In 1892 people in a Rhode Island town dug up 19-year-old Mercy Brown, because they suspected that she had become one of these.",
+     "verdict": "ok",
+     "evidence": "Mercy Brown died at 19 and was exhumed in Exeter, Rhode Island, on March 17, 1892, on suspicion of being undead https://www.history.com/articles/the-last-american-vampire",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The idea that sunlight kills these creatures comes from a 1922 silent film, not from folklore.",
+     "verdict": "ok",
+     "evidence": "The sunlight-death idea began with Murnau's 1922 silent film Nosferatu; earlier vampires were only weakened by daylight https://www.nationalgeographic.com/history/article/vampires-daywalkers-versus-nightwalkers",
      "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
