@@ -20,6 +20,9 @@ function rating(questionId: string, extra: Partial<RatingRecord> = {}): RatingRe
     comment: null,
     mode: "daily",
     solved: false,
+    tags: {},
+    solvedClue: null,
+    wrongGuesses: [],
     createdAt: "2026-08-04T00:00:00.000Z",
     ...extra,
   };
@@ -132,6 +135,20 @@ describe("buildReview", () => {
 
     expect(worst.rows.map((r) => r.summary.questionId)).toEqual(["hated", "loved"]);
     expect(best.rows.map((r) => r.summary.questionId)).toEqual(["loved", "hated"]);
+  });
+
+  it("filters to one quick option without changing the totals", async () => {
+    ratings.mockResolvedValue([
+      rating("easy", { tags: { "too-easy": [1] } }),
+      rating("hard", { tags: { "too-hard": [] } }),
+    ]);
+    question.mockResolvedValue(null);
+
+    const { rows, totals } = await buildReview("worst", "too-easy");
+
+    expect(rows.map((r) => r.summary.questionId)).toEqual(["easy"]);
+    expect(totals.questions).toBe(2);
+    expect(totals.tags).toEqual({ "too-easy": 1, "too-hard": 1 });
   });
 
   it("pairs each row with its own question, not another row's", async () => {

@@ -16,6 +16,7 @@ import { adminAccessAllowed } from "@/lib/ratings/adminGate";
 import { ratingsBackend } from "@/lib/ratings/store";
 import { buildReview, type ReviewRow } from "@/lib/ratings/review";
 import type { SummarySort } from "@/lib/ratings/summary";
+import { RATING_TAG_KEYS, TAG_INFO, isRatingTag, type RatingTag } from "@/lib/ratings/tags";
 import { RATING_VALUES } from "@/lib/ratings/types";
 
 export const metadata: Metadata = {
@@ -43,6 +44,23 @@ function scoreColor(score: number): string {
   if (score >= 0.34) return "text-gold-lt";
   if (score <= -0.34) return "text-pink-lt";
   return "text-lav-lt";
+}
+
+const TAG_COLOR = {
+  problem: "border-pink text-pink-lt",
+  praise: "border-gold text-gold-lt",
+} as const;
+
+function TagPill({ tag, count }: { tag: RatingTag; count: number }) {
+  const { kind, label } = TAG_INFO[tag];
+  return (
+    <span
+      className={`inline-block flex-none rounded-full border px-2 py-0.5 text-[11.5px] ${TAG_COLOR[kind]}`}
+    >
+      {label}
+      {count > 1 && <span className="tabular-nums"> ×{count}</span>}
+    </span>
+  );
 }
 
 function QuestionCard({ row }: { row: ReviewRow }) {
@@ -91,6 +109,22 @@ function QuestionCard({ row }: { row: ReviewRow }) {
         </div>
       </div>
 
+      {summary.tags.length > 0 && (
+        <ul className="mt-3 flex flex-col gap-1.5 border-t border-purple-line pt-3">
+          {summary.tags.map(({ tag, count }) => (
+            <li key={tag} className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[13px]">
+              <TagPill tag={tag} count={count} />
+              <span className="text-lav-lt">{TAG_INFO[tag].fix}</span>
+              {tag === "answer-rejected" && summary.disputedGuesses.length > 0 && (
+                <span className="text-cream">
+                  Guessed: {summary.disputedGuesses.map((g) => `“${g}”`).join(", ")}
+                </span>
+              )}
+            </li>
+          ))}
+        </ul>
+      )}
+
       {(row.clues.length > 0 || row.decoys.length > 0) && (
         <div className="mt-3 border-t border-purple-line pt-3">
           <ol className="flex flex-col gap-1.5">
@@ -99,7 +133,23 @@ function QuestionCard({ row }: { row: ReviewRow }) {
                 <span className="w-14 flex-none pt-px text-right text-[11px] text-lav tabular-nums">
                   {i + 1} · {clueValue(i)} pts
                 </span>
-                <span>{clue}</span>
+                <div>
+                  {clue}
+                  {summary.solvedOnClue[i + 1] > 0 && (
+                    <span className="ml-2 text-[11.5px] text-lav">
+                      {summary.solvedOnClue[i + 1]} solved here
+                    </span>
+                  )}
+                  {summary.tags.some((t) => t.clues[i + 1]) && (
+                    <div className="mt-1 flex flex-wrap gap-1.5">
+                      {summary.tags
+                        .filter((t) => t.clues[i + 1])
+                        .map((t) => (
+                          <TagPill key={t.tag} tag={t.tag} count={t.clues[i + 1]} />
+                        ))}
+                    </div>
+                  )}
+                </div>
               </li>
             ))}
           </ol>
@@ -160,13 +210,15 @@ export default async function RatingsPage({
   await connection();
 
   const sort = (SORTS.find((s) => s.key === params.sort)?.key ?? "worst") as SummarySort;
-  const { rows, totals } = await buildReview(sort);
+  const tag = isRatingTag(params.tag) ? params.tag : undefined;
+  const { rows, totals } = await buildReview(sort, tag);
   const backend = ratingsBackend();
 
-  const href = (next: SummarySort) => {
+  const href = (nextSort: SummarySort, nextTag: RatingTag | undefined) => {
     const q = new URLSearchParams();
     if (key) q.set("key", key);
-    q.set("sort", next);
+    q.set("sort", nextSort);
+    if (nextTag) q.set("tag", nextTag);
     return `/ratings?${q.toString()}`;
   };
 
@@ -190,7 +242,7 @@ export default async function RatingsPage({
         {SORTS.map((s) => (
           <a
             key={s.key}
-            href={href(s.key)}
+            href={href(s.key, tag)}
             aria-current={s.key === sort ? "true" : undefined}
             className={`rounded-full border px-3 py-1 text-[12.5px] ${
               s.key === sort
@@ -203,10 +255,31 @@ export default async function RatingsPage({
         ))}
       </nav>
 
+      {Object.keys(totals.tags).length > 0 && (
+        <nav className="mt-2.5 flex flex-wrap gap-2" aria-label="Show one kind of feedback">
+          {RATING_TAG_KEYS.filter((t) => totals.tags[t]).map((t) => (
+            <a
+              key={t}
+              // Following the active one again clears the filter.
+              href={href(sort, t === tag ? undefined : t)}
+              aria-current={t === tag ? "true" : undefined}
+              className={`rounded-full border px-3 py-1 text-[12.5px] ${
+                t === tag
+                  ? TAG_COLOR[TAG_INFO[t].kind]
+                  : "border-purple-line text-lav hover:text-cream"
+              }`}
+            >
+              {TAG_INFO[t].label} <span className="tabular-nums">{totals.tags[t]}</span>
+            </a>
+          ))}
+        </nav>
+      )}
+
       {rows.length === 0 ? (
         <p className="mt-8 text-[14px] text-lav">
-          No ratings yet. They appear here as soon as someone rates a question at the end of a
-          round.
+          {tag
+            ? `No question has been marked “${TAG_INFO[tag].label}” yet.`
+            : "No ratings yet. They appear here as soon as someone rates a question at the end of a round."}
         </p>
       ) : (
         <ul className="mt-5 flex flex-col gap-3">

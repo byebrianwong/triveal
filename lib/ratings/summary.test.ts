@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { overallTotals, sortSummaries, summarize } from "./summary";
+import { overallTotals, sortSummaries, summarize, withTag } from "./summary";
 import type { RatingRecord, RatingValue } from "./types";
 
 let seq = 0;
@@ -17,6 +17,9 @@ function rating(
     comment: null,
     mode: "daily",
     solved: true,
+    tags: {},
+    solvedClue: null,
+    wrongGuesses: [],
     // Ordered timestamps unless a test pins its own.
     createdAt: `2026-01-${String(seq).padStart(2, "0")}T00:00:00.000Z`,
     ...extra,
@@ -88,6 +91,52 @@ describe("summarize", () => {
   });
 });
 
+describe("quick options", () => {
+  it("counts each option and the clues it was about, most common first", () => {
+    const [salt] = summarize([
+      rating("salt", "bad", { tags: { "wrong-fact": [3] } }),
+      rating("salt", "bad", { tags: { "too-easy": [1] } }),
+      rating("salt", "okay", { tags: { "too-easy": [1, 2] } }),
+      rating("salt", "okay", { tags: { "too-easy": [] } }),
+    ]);
+
+    expect(salt.tags).toEqual([
+      { tag: "too-easy", count: 3, clues: { 1: 2, 2: 1 } },
+      { tag: "wrong-fact", count: 1, clues: { 3: 1 } },
+    ]);
+  });
+
+  it("counts which clue people solved on, ignoring ratings that don't say", () => {
+    const [salt] = summarize([
+      rating("salt", "bad", { solvedClue: 1 }),
+      rating("salt", "bad", { solvedClue: 1 }),
+      rating("salt", "good", { solvedClue: 3 }),
+      rating("salt", "good"),
+    ]);
+
+    expect(salt.solvedOnClue).toEqual({ 1: 2, 3: 1 });
+  });
+
+  it("lists guesses only from raters who said their answer should count", () => {
+    const [salt] = summarize([
+      rating("salt", "bad", { tags: { "answer-rejected": [] }, wrongGuesses: ["NaCl"] }),
+      rating("salt", "bad", { tags: { "answer-rejected": [] }, wrongGuesses: ["NaCl", "brine"] }),
+      rating("salt", "good", { wrongGuesses: ["pepper"] }),
+    ]);
+
+    expect(salt.disputedGuesses).toEqual(["NaCl", "brine"]);
+  });
+
+  it("narrows to the questions given one option", () => {
+    const summaries = summarize([
+      rating("salt", "bad", { tags: { "too-easy": [] } }),
+      rating("octopus", "bad", { tags: { "too-hard": [] } }),
+    ]);
+
+    expect(withTag(summaries, "too-easy").map((s) => s.questionId)).toEqual(["salt"]);
+  });
+});
+
 describe("sortSummaries", () => {
   const summaries = summarize([
     // one lone thumbs-down
@@ -130,13 +179,14 @@ describe("overallTotals", () => {
     const totals = overallTotals(
       summarize([
         rating("salt", "good", { comment: "nice one" }),
-        rating("salt", "bad"),
-        rating("octopus", "okay"),
+        rating("salt", "bad", { tags: { "too-easy": [1] } }),
+        rating("octopus", "okay", { tags: { "too-easy": [], confusing: [2] } }),
       ]),
     );
 
     expect(totals).toEqual({
       counts: { bad: 1, okay: 1, good: 1 },
+      tags: { "too-easy": 2, confusing: 1 },
       comments: 1,
       questions: 2,
       ratings: 3,

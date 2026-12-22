@@ -13,7 +13,8 @@ import "server-only";
 import { randomUUID } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
-import type { NewRating, RatingRecord } from "./types";
+import { parseTags } from "./tags";
+import type { NewRating, RatingPatch, RatingRecord } from "./types";
 
 // Statically scoped under a fixed subfolder — a path assembled from a variable
 // makes the build tracer give up and bundle the whole project (the same reason
@@ -46,7 +47,14 @@ async function readAll(): Promise<RatingRecord[]> {
   try {
     const raw = await readFile(ratingsFile(), "utf8");
     const parsed = JSON.parse(raw);
-    return Array.isArray(parsed) ? (parsed as RatingRecord[]) : [];
+    if (!Array.isArray(parsed)) return [];
+    // Files written before the quick options existed lack the newer fields.
+    return (parsed as RatingRecord[]).map((r) => ({
+      ...r,
+      tags: parseTags(r.tags),
+      solvedClue: r.solvedClue ?? null,
+      wrongGuesses: r.wrongGuesses ?? [],
+    }));
   } catch {
     // Missing or unreadable file — no ratings yet.
     return [];
@@ -67,6 +75,9 @@ export function saveRatingToFile(input: NewRating): Promise<RatingRecord> {
       comment: null,
       mode: input.mode,
       solved: input.solved,
+      tags: input.tags,
+      solvedClue: input.solvedClue,
+      wrongGuesses: input.wrongGuesses,
       createdAt: new Date().toISOString(),
     };
     await writeAll([...(await readAll()), record]);
@@ -74,10 +85,7 @@ export function saveRatingToFile(input: NewRating): Promise<RatingRecord> {
   });
 }
 
-export function updateRatingInFile(
-  id: string,
-  patch: Partial<Pick<RatingRecord, "rating" | "comment">>,
-): Promise<boolean> {
+export function updateRatingInFile(id: string, patch: RatingPatch): Promise<boolean> {
   return serialize(async () => {
     const records = await readAll();
     const target = records.find((r) => r.id === id);

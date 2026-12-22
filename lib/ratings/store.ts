@@ -12,7 +12,7 @@
 
 import "server-only";
 import { listRatingsFromFile, saveRatingToFile, updateRatingInFile } from "./fileStore";
-import type { NewRating, RatingRecord } from "./types";
+import type { NewRating, RatingPatch, RatingRecord } from "./types";
 import {
   listRatingsFromSupabase,
   ratingsUseSupabase,
@@ -33,18 +33,16 @@ export async function saveRating(input: NewRating): Promise<RatingRecord | null>
 }
 
 /**
- * Amends a rating already submitted this round — the player changed their
- * mind about the face, or added a note after the fact. Returns false when the
- * id doesn't exist.
+ * Amends a rating already submitted this round: the player changed their mind
+ * about the face, picked quick options, or added a note. Returns false when
+ * the id doesn't exist.
  */
-export async function updateRating(
-  id: string,
-  patch: Partial<Pick<RatingRecord, "rating" | "comment">>,
-): Promise<boolean> {
+export async function updateRating(id: string, patch: RatingPatch): Promise<boolean> {
   if (ratingsUseSupabase()) {
     return updateRatingInSupabase(id, {
       ...(patch.rating !== undefined ? { rating: patch.rating } : {}),
       ...(patch.comment !== undefined ? { comment: patch.comment } : {}),
+      ...(patch.tags !== undefined ? { tags: patch.tags } : {}),
     });
   }
   return updateRatingInFile(id, patch);
