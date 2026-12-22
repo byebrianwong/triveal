@@ -1,5 +1,5 @@
 /**
- * Supabase-backed question ratings (see migration 0004).
+ * Supabase-backed question ratings (see migrations 0004 and 0005).
  *
  * Writes go through the service role — the table carries no anon policies at
  * all, so a stray anon key can neither read other people's notes nor rewrite
@@ -9,10 +9,13 @@
 
 import "server-only";
 import { getServerSupabase } from "./questions";
-import type { NewRating, RatingRecord } from "@/lib/ratings/types";
+import { parseTags } from "@/lib/ratings/tags";
+import type { NewRating, RatingPatch, RatingRecord } from "@/lib/ratings/types";
 import { isRatingMode, isRatingValue } from "@/lib/ratings/types";
 
 const TABLE = "triveal_question_ratings";
+const COLUMNS =
+  "id, question_ref, rating, comment, mode, solved, tags, solved_clue, wrong_guesses, created_at";
 
 /** Most rows the review page pulls back. Far above any realistic volume. */
 const LIST_LIMIT = 5000;
@@ -28,6 +31,9 @@ interface RatingRow {
   comment: string | null;
   mode: string;
   solved: boolean;
+  tags: unknown;
+  solved_clue: number | null;
+  wrong_guesses: string[];
   created_at: string;
 }
 
@@ -42,6 +48,9 @@ function rowToRecord(row: RatingRow): RatingRecord | null {
     comment: row.comment,
     mode: row.mode,
     solved: row.solved,
+    tags: parseTags(row.tags),
+    solvedClue: row.solved_clue,
+    wrongGuesses: row.wrong_guesses,
     createdAt: row.created_at,
   };
 }
@@ -55,17 +64,17 @@ export async function saveRatingToSupabase(input: NewRating): Promise<RatingReco
       rating: input.rating,
       mode: input.mode,
       solved: input.solved,
+      tags: input.tags,
+      solved_clue: input.solvedClue,
+      wrong_guesses: input.wrongGuesses,
     })
-    .select("id, question_ref, rating, comment, mode, solved, created_at")
+    .select(COLUMNS)
     .single();
   if (error || !data) return null;
   return rowToRecord(data as RatingRow);
 }
 
-export async function updateRatingInSupabase(
-  id: string,
-  patch: { rating?: string; comment?: string | null },
-): Promise<boolean> {
+export async function updateRatingInSupabase(id: string, patch: RatingPatch): Promise<boolean> {
   const sb = getServerSupabase();
   const { data, error } = await sb.from(TABLE).update(patch).eq("id", id).select("id");
   return !error && (data?.length ?? 0) > 0;
@@ -75,7 +84,7 @@ export async function listRatingsFromSupabase(): Promise<RatingRecord[]> {
   const sb = getServerSupabase();
   const { data, error } = await sb
     .from(TABLE)
-    .select("id, question_ref, rating, comment, mode, solved, created_at")
+    .select(COLUMNS)
     .order("created_at", { ascending: false })
     .limit(LIST_LIMIT);
   if (error || !data) return [];

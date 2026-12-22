@@ -11,10 +11,12 @@ import "server-only";
 import type { Decoy } from "@/lib/game/types";
 import { getQuestionById } from "@/lib/questions/source";
 import { listRatings } from "./store";
+import type { RatingTag } from "./tags";
 import {
   overallTotals,
   sortSummaries,
   summarize,
+  withTag,
   type QuestionRatingSummary,
   type SummarySort,
 } from "./summary";
@@ -70,12 +72,14 @@ function reviewDecoys(decoys: Decoy[], clueCount: number): ReviewDecoy[] {
     .sort((a, b) => (a.eliminatedByClue ?? Infinity) - (b.eliminatedByClue ?? Infinity));
 }
 
-export async function buildReview(sort: SummarySort): Promise<Review> {
-  const summaries = sortSummaries(summarize(await listRatings()), sort);
+/** With `tag`, only the questions given that quick option. Totals always cover every rating. */
+export async function buildReview(sort: SummarySort, tag?: RatingTag): Promise<Review> {
+  const all = summarize(await listRatings());
+  const summaries = sortSummaries(tag ? withTag(all, tag) : all, sort);
   const questions = await Promise.all(summaries.map((s) => getQuestionById(s.questionId)));
 
   return {
-    totals: overallTotals(summaries),
+    totals: overallTotals(all),
     rows: summaries.map((summary, i) => {
       const q = questions[i];
       const clues = [...(q?.clues ?? [])].sort((a, b) => a.position - b.position);

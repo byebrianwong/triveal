@@ -106,7 +106,7 @@ export function ResultPanel({
       {/* What to do next. On desktop this is the right-hand column, held in
           view while a long clue recap scrolls. */}
       <div className="clue-enter flex flex-col items-center px-1 text-center lg:sticky lg:top-0 lg:col-start-2 lg:row-span-2 lg:row-start-1">
-        <RateQuestion questionId={questionId} mode="daily" solved={won} />
+        <RateQuestion questionId={questionId} mode="daily" round={round} />
 
         <div className="mt-4 flex w-full items-center justify-center gap-5 text-[13px] text-cream lg:mt-5 lg:text-[15px]">
           <span>
