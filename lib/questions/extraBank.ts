@@ -17013,7 +17013,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     difficulty: "medium",
     clues: [
       { position: 1, text: "Jane Goodall said in a 2002 radio interview that she was sure these creatures exist." },
-      { position: 2, text: "The FBI agreed in 1976 to test a hair sample said to come from this creature, and the answer came back as deer." },
+      { position: 2, text: "The FBI agreed in 1976 to test a sample said to come from this creature, and the answer came back as deer." },
       { position: 3, text: "In 1969 one American county made it a crime to kill one of these creatures, with a fine of up to $10,000." },
       { position: 4, text: "This tall, hairy ape-man is said to leave giant tracks in the forests of the Pacific Northwest." },
     ],
