@@ -141,6 +141,18 @@ export const ANSWER_PAGE_TITLES: Record<string, string | null> = {
   "snow white and the seven dwarfs": "Snow White and the Seven Dwarfs (film)",
   atlas: "Atlas (mythology)", // the bare name is a book of maps
   "stinging nettle": "Urtica dioica", // the common name is a disambiguation page
+  // Bare names that are disambiguation pages or a different subject (a ban on
+  // alcohol in general, the stuff you light fires with)
+  perseverance: "Perseverance (rover)",
+  "silence of the lambs": "The Silence of the Lambs (film)",
+  alien: "Alien (film)",
+  operation: "Operation (game)",
+  clue: "Cluedo",
+  doom: "Doom (1993 video game)",
+  "smiley face": "Smiley",
+  "brain freeze": "Cold-stimulus headache",
+  prohibition: "Prohibition in the United States",
+  tinder: "Tinder (app)",
 };
 
 type AnswerLike = Pick<Question, "answer" | "answerCanonical" | "answerAliases" | "category"> &
