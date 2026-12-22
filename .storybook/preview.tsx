@@ -6,6 +6,7 @@ import type { Preview } from "@storybook/nextjs-vite";
 import isChromatic from "chromatic/isChromatic";
 import "../app/globals.css";
 import "./storybook.css";
+import { resetHistoryCache } from "../components/historyStore";
 import { resetActionMocks } from "./mocks/actions";
 import { resetBrowserClientMocks } from "./mocks/browserClient";
 import { resetPartyActionMocks } from "./mocks/party-actions";
@@ -64,6 +65,7 @@ const preview: Preview = {
     resetBrowserClientMocks();
     try {
       localStorage.clear();
+      resetHistoryCache();
     } catch {
       // storage blocked; stories that need it will seed and fail loudly
     }

@@ -3,9 +3,11 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { fetchDailyPuzzle, type DailyPuzzleDto } from "@/app/actions";
 import { localDateString } from "@/lib/game/daily";
+import { entryFromRound } from "@/lib/game/history";
 import type { RoundState } from "@/lib/game/roundState";
 import { applyResult, initialStats, type PlayerStats } from "@/lib/game/stats";
 import { Game, type GameConfig } from "./Game";
+import { recordRound } from "./historyStore";
 import { ResultPanel } from "./ResultPanel";
 import { StageLoading, StreakChip } from "./chrome";
 
@@ -46,9 +48,12 @@ function saveJson(key: string, value: unknown) {
 export function DailyGame({
   onEnterPractice,
   onEnterParty,
+  onOpenHistory,
 }: {
   onEnterPractice: () => void;
   onEnterParty: () => void;
+  /** Opens the review of past answers. */
+  onOpenHistory?: () => void;
 }) {
   const [puzzle, setPuzzle] = useState<DailyPuzzleDto | null>(null);
   const [stats, setStats] = useState<PlayerStats>(initialStats());
@@ -71,13 +76,30 @@ export function DailyGame({
     saveJson(ROUND_KEY(dateRef.current), round);
   }, []);
 
-  const onResolved = useCallback((round: RoundState) => {
-    setStats((prev) => {
-      const next = applyResult(prev, dateRef.current, round);
-      saveJson(STATS_KEY, next);
-      return next;
-    });
-  }, []);
+  const onResolved = useCallback(
+    (round: RoundState, answer: string) => {
+      setStats((prev) => {
+        const next = applyResult(prev, dateRef.current, round);
+        saveJson(STATS_KEY, next);
+        return next;
+      });
+      if (puzzle) {
+        recordRound(
+          entryFromRound({
+            questionId: puzzle.questionId,
+            mode: "daily",
+            category: puzzle.category,
+            clues: puzzle.clues,
+            answer,
+            round,
+            playedAt: Date.now(),
+            dailyNumber: puzzle.dailyNumber,
+          }),
+        );
+      }
+    },
+    [puzzle],
+  );
 
   if (!puzzle || restored === undefined) return <StageLoading />;
 
@@ -99,6 +121,7 @@ export function DailyGame({
         stats={stats}
         onSecondary={onEnterPractice}
         secondaryLabel="Practice more questions"
+        onReview={onOpenHistory}
       />
     ),
   };

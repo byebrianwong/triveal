@@ -8,6 +8,7 @@ import { clueValue } from "@/lib/game/scoring";
 import { AnswerInfo } from "./AnswerInfo";
 import { EnterHint, useEnterKey } from "./keyboard";
 import { RateQuestion } from "./RateQuestion";
+import { ReviewLink } from "./ReviewLink";
 import { StarHost } from "./StarHost";
 
 interface ResultPanelProps {
@@ -20,6 +21,8 @@ interface ResultPanelProps {
   stats: PlayerStats;
   onSecondary?: () => void;
   secondaryLabel?: string;
+  /** Opens the review of past answers. */
+  onReview?: () => void;
 }
 
 export function ResultPanel({
@@ -31,6 +34,7 @@ export function ResultPanel({
   stats,
   onSecondary,
   secondaryLabel,
+  onReview,
 }: ResultPanelProps) {
   const [copied, setCopied] = useState(false);
   const won = round.status === "won";
@@ -117,6 +121,7 @@ export function ResultPanel({
             played <b className="text-gold-lt">{stats.gamesPlayed}</b>
           </span>
         </div>
+        {onReview && <ReviewLink onClick={onReview} />}
 
         <div className="mt-3 flex w-full flex-col gap-1.5" aria-label="Solve distribution">
           {Array.from({ length: clueCount }, (_, i) => {

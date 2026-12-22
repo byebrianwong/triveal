@@ -56,6 +56,8 @@ export function useEnterKey(onEnter: () => void, enabled = true) {
       if (e.key !== "Enter" || e.repeat || e.isComposing || e.defaultPrevented) return;
       if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
       if (!armed || ownsEnter(e.target)) return;
+      // A dialog over the screen (the answer history) owns the keyboard.
+      if (document.querySelector('[aria-modal="true"]')) return;
       e.preventDefault();
       fire();
     }

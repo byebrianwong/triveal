@@ -5,6 +5,7 @@ import { clueValue } from "@/lib/game/scoring";
 import { AnswerInfo } from "./AnswerInfo";
 import { EnterHint, useEnterKey } from "./keyboard";
 import { RateQuestion } from "./RateQuestion";
+import { ReviewLink } from "./ReviewLink";
 import { StarHost } from "./StarHost";
 
 interface PracticeResultProps {
@@ -18,6 +19,8 @@ interface PracticeResultProps {
   solved: number;
   onNext: () => void;
   onExit: () => void;
+  /** Opens the review of this session's answers. */
+  onReview?: () => void;
 }
 
 export function PracticeResult({
@@ -29,6 +32,7 @@ export function PracticeResult({
   solved,
   onNext,
   onExit,
+  onReview,
 }: PracticeResultProps) {
   const won = round.status === "won";
   const misses = round.wrongGuesses.length;
@@ -78,6 +82,7 @@ export function PracticeResult({
             <b className="text-gold-lt">{solved}</b>/{played} solved
           </span>
         </div>
+        {onReview && <ReviewLink onClick={onReview} />}
 
         <button
           type="button"

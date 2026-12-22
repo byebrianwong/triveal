@@ -2,20 +2,29 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { fetchPracticePuzzle, type PuzzleDto } from "@/app/actions";
+import { entryFromRound, totals } from "@/lib/game/history";
 import type { RoundState } from "@/lib/game/roundState";
 import { Game, type GameConfig } from "./Game";
+import { recordRound, useHistory } from "./historyStore";
 import { PracticeResult } from "./PracticeResult";
 import { ScoreChip, StageLoading } from "./chrome";
 
 /**
  * Endless solo practice: random verified questions, one after another.
- * Deliberately separate from the daily — no streak, no daily persistence.
+ * No streak. Every finished round goes into the play history, and the
+ * session score comes from there, so it survives a reload.
  */
-export function PracticeGame({ onExit }: { onExit: () => void }) {
+export function PracticeGame({
+  onExit,
+  onOpenHistory,
+}: {
+  onExit: () => void;
+  /** Opens the review of past answers. Without it the score chip is plain. */
+  onOpenHistory?: () => void;
+}) {
   const [puzzle, setPuzzle] = useState<PuzzleDto | null>(null);
-  const [sessionScore, setSessionScore] = useState(0);
-  const [played, setPlayed] = useState(0);
-  const [solved, setSolved] = useState(0);
+  const { session } = useHistory();
+  const { points: sessionScore, played, solved } = totals(session);
   const seenRef = useRef<string[]>([]);
   // Recent categories (newest-last) so the server can space categories apart.
   const recentCategoriesRef = useRef<string[]>([]);
@@ -41,16 +50,28 @@ export function PracticeGame({ onExit }: { onExit: () => void }) {
     loadPuzzle();
   }, [loadPuzzle]);
 
-  const onResolved = useCallback((round: RoundState) => {
-    setSessionScore((s) => s + round.score);
-    setPlayed((p) => p + 1);
-    if (round.status === "won") setSolved((s) => s + 1);
-  }, []);
+  const onResolved = useCallback(
+    (round: RoundState, answer: string) => {
+      if (!puzzle) return;
+      recordRound(
+        entryFromRound({
+          questionId: puzzle.questionId,
+          mode: "practice",
+          category: puzzle.category,
+          clues: puzzle.clues,
+          answer,
+          round,
+          playedAt: Date.now(),
+        }),
+      );
+    },
+    [puzzle],
+  );
 
   if (!puzzle) return <StageLoading />;
 
   const config: GameConfig = {
-    badge: <ScoreChip score={sessionScore} />,
+    badge: <ScoreChip score={sessionScore} onClick={onOpenHistory} />,
     sublinePrefix: "Practice",
     onResolved,
     footerLink: { label: "← Back to today's daily", onClick: onExit },
@@ -64,6 +85,7 @@ export function PracticeGame({ onExit }: { onExit: () => void }) {
         solved={solved}
         onNext={loadNext}
         onExit={onExit}
+        onReview={onOpenHistory}
       />
     ),
   };
