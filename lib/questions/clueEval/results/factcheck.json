@@ -4830,6 +4830,44 @@
     }
    ]
   },
+  "bonsai": {
+   "id": "bonsai",
+   "answer": "Bonsai",
+   "checks": [
+    {
+     "position": 1,
+     "text": "One of these plants survived the atomic bombing of Hiroshima, but the American museum given it in 1976 learned that only in 2001.",
+     "verdict": "ok",
+     "evidence": "The National Bonsai Foundation says Masaru Yamaki's pine was donated in 1976 as part of Japan's Bicentennial gift, and that the museum learned it had survived the Hiroshima bombing only on March 8, 2001, when the donor's two grandsons visited. https://www.bonsai-nbf.org/yamaki-pine",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "A mural in a Chinese prince's tomb, painted around the year 706, shows servants carrying what look like early versions of these plants.",
+     "verdict": "ok",
+     "evidence": "The earliest known image dates from 706, in a wall mural in the corridor leading to the tomb of Prince Zhang Huai. It shows two maid servants carrying miniature rockeries and fruit trees. https://en.wikipedia.org/wiki/Penjing",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "After thieves near Tokyo stole seven of these plants worth over $100,000 in 2019, the owners publicly begged them to keep up the watering.",
+     "verdict": "ok",
+     "evidence": "Seven trees were taken from a garden in Saitama, which borders Tokyo, in the month before the February 2019 report. They were valued at over CA$155,000 in total, which is more than US$100,000. The owner wrote on Facebook asking whoever took them to make sure they are watered. https://globalnews.ca/news/4952952/bonsai-tree-400-year-old-stolen-owners-thieves-water-it",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "These miniature potted trees, shaped with wire and years of pruning, are Mr. Miyagi's hobby in The Karate Kid.",
+     "verdict": "ok",
+     "evidence": "The character page says Miyagi opens a nursery for these trees and owns a valuable one he brought from Okinawa. Those details are from Part III; the page does not describe the trees in the 1984 film. The article on the plant confirms shaping by wiring and pruning. https://en.wikipedia.org/wiki/Mr._Miyagi",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "boston-tea-party": {
    "id": "boston-tea-party",
    "answer": "Boston Tea Party",
@@ -6121,6 +6159,44 @@
     }
    ]
   },
+  "ceres": {
+   "id": "ceres",
+   "answer": "Ceres",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This object was discovered on the first night of 1801 by Giuseppe Piazzi, a Catholic priest who ran an observatory in Sicily.",
+     "verdict": "ok",
+     "evidence": "Giuseppe Piazzi, a Catholic priest, discovered it on 1 January 1801 at Palermo Astronomical Observatory in Sicily. The page does not say outright that he ran the observatory; that detail is from general knowledge, not checked on a page. https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Astronomers lost track of this object within weeks of its discovery, until 24-year-old Carl Friedrich Gauss worked out where to look.",
+     "verdict": "ok",
+     "evidence": "Piazzi's last sighting was 11 February 1801, about six weeks after the discovery, and it was then lost in the Sun's glare. Gauss, then twenty-four, predicted its path, and it was found near that position on 31 December 1801. https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Strange bright spots seen in one of its craters in 2015 turned out to be salt left behind by briny water.",
+     "verdict": "ok",
+     "evidence": "Dawn imaged two bright spots inside a crater on 19 February 2015. They were later matched to salts, mainly sodium carbonate, and in August 2020 NASA confirmed that brine reaching the surface caused them. https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "The largest object in the asteroid belt, this dwarf planet is named after the Roman goddess who also gave us the word \"cereal.\"",
+     "verdict": "ok",
+     "evidence": "It is a dwarf planet in the main asteroid belt, where Vesta is the second-largest object, and it is named after the Roman goddess of agriculture (https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)). \"The word cereal derives from Ceres's association with edible grains.\" https://en.wikipedia.org/wiki/Ceres_(mythology)",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "chameleon": {
    "id": "chameleon",
    "answer": "Chameleon",
@@ -6935,6 +7011,46 @@
     }
    ]
   },
+  "chupacabra": {
+   "id": "chupacabra",
+   "answer": "Chupacabra",
+   "checks": [
+    {
+     "position": 1,
+     "text": "An investigator traced the most influential eyewitness description of this creature to the alien in the 1995 horror film Species.",
+     "verdict": "ok",
+     "evidence": "Wikipedia says Benjamin Radford's five-year investigation concluded that the original eyewitness, Madelyne Tolentino, based her description on the alien Sil in the 1995 science-fiction horror film Species. Radford calls hers 'the most important' description. https://en.wikipedia.org/wiki/Chupacabra",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "A comedian is credited with coining the name of this creature in 1995, soon after the first reports of it.",
+     "verdict": "ok",
+     "evidence": "Wikipedia says Puerto Rican comedian Silverio Pérez is credited with coining the term in 1995, soon after the first incidents were reported in the press. https://en.wikipedia.org/wiki/Chupacabra",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "DNA tests on several supposed bodies of this creature found in Texas showed they were coyotes that had lost their hair to mange.",
+     "verdict": "loose",
+     "evidence": "Wikipedia says the Elmendorf animal was a coyote with sarcoptic mange (DNA examined at UC Davis), two more carcasses from the same area were coyotes with very severe mange, the Cuero animal tested as a coyote and then as a coyote and Mexican wolf hybrid with mange the likely cause of its looks, and Texas A&M scientists identified a 2010 animal as a coyote-dog hybrid with signs of mange. https://en.wikipedia.org/wiki/Chupacabra",
+     "problem": "DNA tests show the species, not mange, and not every body was a pure coyote. A second DNA test on the Cuero animal found a coyote and Mexican wolf hybrid, and an animal shot in 2010 was identified as a coyote-dog hybrid. The source names DNA tests for only two of the Texas bodies (Elmendorf and Cuero).",
+     "fix": "Scientists who examined several supposed bodies of this creature from Texas found that they were coyotes or coyote hybrids, most of them suffering from mange.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "The Spanish name of this creature means \"goat-sucker,\" after the drained farm animals it was blamed for in Puerto Rico.",
+     "verdict": "ok",
+     "evidence": "Wikipedia supports the Puerto Rican origin in 1995, the livestock deaths blamed on the creature and the claims that the animals' blood was drained. The Spanish name joins 'chupar' (to suck) and 'cabra' (goat). https://en.wikipedia.org/wiki/Chupacabra",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "claude-monet": {
    "id": "claude-monet",
    "answer": "Claude Monet",
@@ -7299,6 +7415,54 @@
      "verdict": "ok",
      "evidence": "Wikipedia: the clavicle serves as a strut between the shoulder blade and sternum, is the only long bone lying horizontally, and 'is the most commonly broken bone'. https://en.wikipedia.org/wiki/Clavicle",
      "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "color-blindness": {
+   "id": "color-blindness",
+   "answer": "Color Blindness",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The chemist who first described this condition had it himself, and he asked for his eyes to be examined after his death.",
+     "verdict": "loose",
+     "evidence": "The color blindness article says the first well-circulated case study was Huddart's 1777 letter, and that the condition came to be scientifically studied in 1794 with Dalton's paper. The John Dalton article says he gave instructions for his eyes to be examined on his death, and this was done (https://en.wikipedia.org/wiki/John_Dalton). https://en.wikipedia.org/wiki/Color_blindness",
+     "problem": "John Dalton was not the first to describe the condition. Joseph Huddart published a case study in 1777, in a letter to Joseph Priestley about 'Harris the Shoemaker'. Dalton began its scientific study in 1794. The rest of the clue is right: he had the condition and left instructions for his eyes to be examined.",
+     "fix": "The chemist who began the scientific study of this condition in the 1790s had it himself, and he asked for his eyes to be examined after his death.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "As many as one in ten people on the Pacific atoll of Pingelap have a severe form of this condition, traced to a typhoon that left few survivors in the 1770s.",
+     "verdict": "ok",
+     "evidence": "The Pingelap article says complete achromatopsia is now prevalent in almost 10% of the population, traced to a 1775 typhoon that left only about 20 survivors. The Achromatopsia article gives a lower figure, about 5%, so 'as many as' is needed and should stay. https://en.wikipedia.org/wiki/Pingelap",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "A deadly train crash in Sweden in 1875 led railways to start testing their workers for this condition.",
+     "verdict": "ok",
+     "evidence": "Mollon and Cavonius (2012) say the November 1875 Lagerlunda crash killed nine and 'undoubtedly had a central role in the introduction of color vision testing by European and North American railroads'. They doubt that the condition alone caused the crash, but the clue does not claim that it did. http://vision.psychol.cam.ac.uk/jdmollon/papers/MollonCavoniusOnLagerlundaCollision.pdf",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "About one man in twelve has this condition, and a common test for it hides numbers in circles of dots.",
+     "verdict": "ok",
+     "evidence": "The article gives about 8% of males, which is one in twelve. The 8% figure is best supported for men of European ancestry. The Ishihara test article confirms plates of colored dots that form a number (https://en.wikipedia.org/wiki/Ishihara_test). https://en.wikipedia.org/wiki/Congenital_red%E2%80%93green_color_blindness",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "A severe form of this condition affects as many as one in ten people on the Pacific atoll of Pingelap, after a typhoon in the 1770s left few survivors.",
+     "verdict": "ok",
+     "evidence": "Pingelap is an atoll in the Pacific; a typhoon in 1775 left only about 20 survivors, and total color blindness (achromatopsia) is now \"prevalent in almost 10% of the population.\" Some other sources give about 5%, which \"as many as\" allows for. https://en.wikipedia.org/wiki/Pingelap",
+     "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
    ]
@@ -8020,6 +8184,62 @@
      "verdict": "ok",
      "evidence": "Wikipedia: the 'car-sized rover' is powered by a radioisotope thermoelectric generator. It was lowered by the thruster-driven 'sky crane' descent stage and landed in Gale crater on August 6, 2012. NASA: still active, and it reached 1 km of elevation gain climbing Mount Sharp in August 2026. https://en.wikipedia.org/wiki/Curiosity_(rover) https://science.nasa.gov/mission/msl-curiosity/",
      "checkedOn": "2026-10-19",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "curious-george": {
+   "id": "curious-george",
+   "answer": "Curious George",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This picture-book character was named Fifi in the original manuscript, but the American publisher wanted a different name.",
+     "verdict": "ok",
+     "evidence": "Legacy.com says Houghton Mifflin bought the book 'with the stipulation that they change the monkey's name from Fifi to George'. KUNC/NPR says the Reys' manuscript was called 'The Adventures of Fifi' (https://www.kunc.org/2016-09-28/curious-george-celebrates-75-years-of-monkey-business). https://www.legacy.com/news/culture-and-history/the-curious-journey-of-h-a-and-margret-rey/",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This character's creators fled Paris on bicycles in June 1940, days before the Nazis arrived, with his unpublished story in their luggage.",
+     "verdict": "ok",
+     "evidence": "Legacy.com says the Reys left on bicycles 'just two days before German tanks advanced into Paris'. Lit Hub confirms June 1940 and the manuscript in their bags, but says the Nazis entered a few hours after they left, as Wikipedia does (https://lithub.com/the-german-jewish-refugees-who-created-curious-george). https://www.legacy.com/news/culture-and-history/the-curious-journey-of-h-a-and-margret-rey/",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "British readers first met this character as Zozo, because he shared his usual name with the king.",
+     "verdict": "loose",
+     "evidence": "Wikipedia says that when the original books were released in the United Kingdom he was renamed Zozo to avoid offense, as the monarch was George VI, and that his first appearance was as a monkey named Sirocco in the 1939 book. Lit Hub also says he was called Zozo in England because of George VI (https://lithub.com/the-german-jewish-refugees-who-created-curious-george). https://en.wikipedia.org/wiki/Curious_George",
+     "problem": "'First met' is not safe. The character first appeared in Britain in Raffy and the 9 Monkeys, the UK edition of a 1939 book, and sources disagree on what he was called there (Wikipedia says Sirocco in the original edition). The name Zozo and the reason for it are supported for the British editions of his own books.",
+     "fix": "When this character's books came out in Britain, he was renamed Zozo, because he shared his usual name with the king.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This little monkey gets into trouble whenever the Man with the Yellow Hat leaves him alone.",
+     "verdict": "ok",
+     "evidence": "Wikipedia describes him as 'a good little monkey, and always very curious' who is brought from Africa by the Man with the Yellow Hat, lives with him and has a string of adventures. https://en.wikipedia.org/wiki/Curious_George",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "This picture-book character made his debut in a supporting role, in a 1939 book about a lonely giraffe.",
+     "verdict": "ok",
+     "evidence": "Wikipedia: the book was first published by Gallimard in Paris in 1939 and was the first story to feature this character, one of a family of monkeys who meet the giraffe (https://en.wikipedia.org/wiki/Cecily_G._and_the_Nine_Monkeys). The publisher's blurb calls it \"the storybook that marked the first appearance\" of the character and says \"Cecily is a lonely giraffe with no playmates.\" https://www.overdrive.com/media/1546218/cecily-g-and-the-9-monkeys",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This character's creators fled Paris on bicycles in June 1940, shortly before the Nazis arrived, with his unpublished story in their luggage.",
+     "verdict": "ok",
+     "evidence": "The Reys' own publisher brochure, quoted here, says they left Paris on bicycles in June 1940, \"a few hours before the Nazis entered,\" with their manuscripts, this character's among them, tied to the baggage racks (https://lithub.com/the-german-jewish-refugees-who-created-curious-george). The Times of Israel says 48 hours before; either way it was shortly before. It adds that the manuscripts were unpublished and the first book came out in 1941. https://www.timesofisrael.com/how-curious-georges-creators-saved-the-beloved-monkey-from-the-nazis/",
+     "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
    ]
@@ -8766,6 +8986,46 @@
      "verdict": "ok",
      "evidence": "Her $1 million donation to COVID-19 research at Vanderbilt 'helped fund the early stages of Moderna's vaccine development.' '9 to 5' and 'Islands in the Stream' both reached No. 1 on the Hot 100. https://en.wikipedia.org/wiki/Dolly_Parton",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "dolly-the-sheep": {
+   "id": "dolly-the-sheep",
+   "answer": "Dolly the Sheep",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This animal's birth in July 1996 was kept quiet for seven months, until a British newspaper broke the story early.",
+     "verdict": "ok",
+     "evidence": "Born on July 5, 1996, and kept quiet until the Nature paper; The Observer ran its story early in February 1997, before the embargo lifted. https://www.discovermagazine.com/dolly-the-sheep-was-the-first-cloned-mammal-after-hundreds-of-failed-attempts-here-s-what-happened-30-years-ago-49943",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This animal was put down at age six, and its stuffed body now stands in the National Museum of Scotland.",
+     "verdict": "ok",
+     "evidence": "Euthanised on 14 February 2003 at age six because of a progressive lung disease; the preserved body is on display at the National Museum of Scotland. https://en.wikipedia.org/wiki/Dolly_(sheep)",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This animal was the only live birth from 277 eggs prepared in the same experiment.",
+     "verdict": "loose",
+     "evidence": "\"Dolly was the only lamb that survived to adulthood from 277 attempts.\" https://en.wikipedia.org/wiki/Dolly_(sheep)",
+     "problem": "The number 277 is supported, but the pages opened count attempts and say this was the only one to survive to adulthood. They do not confirm \"the only live birth\" or \"eggs prepared in the same experiment.\" The Roslin Institute page that might settle it would not open.",
+     "fix": "This animal was the only one to survive to adulthood out of 277 attempts.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "The first mammal cloned from an adult cell, it grew from a mammary gland cell, so its creators named it after a buxom country singer.",
+     "verdict": "ok",
+     "evidence": "Called \"the first mammal that was cloned from an adult somatic cell\". Ian Wilmut: \"Dolly is derived from a mammary gland cell and we couldn't think of a more impressive pair of glands than Dolly Parton's.\" https://en.wikipedia.org/wiki/Dolly_(sheep)",
+     "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
    ]
@@ -10764,6 +11024,44 @@
     }
    ]
   },
+  "fax-machine": {
+   "id": "fax-machine",
+   "answer": "Fax Machine",
+   "checks": [
+    {
+     "position": 1,
+     "text": "A Scottish clockmaker patented an early version of this device in 1843, more than 30 years before Bell patented the telephone.",
+     "verdict": "ok",
+     "evidence": "Wikipedia says the Scottish inventor Alexander Bain received British patent 9745 on May 27, 1843. His own article lists him as a clockmaker (https://en.wikipedia.org/wiki/Alexander_Bain_(inventor)). Bell's telephone patent dates from 1876, 33 years later (well-known date, not looked up in this session).https://en.wikipedia.org/wiki/Fax",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "An Italian priest's version of this device linked Paris and Lyon in the 1860s, and it was used mostly to check signatures for banks.",
+     "verdict": "ok",
+     "evidence": "Wikipedia says the pantelegraph ran between Paris and Lyon in the 1860s (public use from 1863, official operation from 1865) and that its most common use was signature verification in banking transactions. The Giovanni Caselli article says he was an Italian priest (https://en.wikipedia.org/wiki/Giovanni_Caselli). https://en.wikipedia.org/wiki/Pantelegraph",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Japan's government tried to drop this device from its offices in 2021, then backed down after ministries sent in hundreds of objections.",
+     "verdict": "ok",
+     "evidence": "A July 13, 2021 article says a cabinet body told all ministries and agencies in June to stop general use, about 400 responses argued for keeping it, and the government 'has now virtually abandoned its new policy'. http://www.equisys.com/blog/japanese-ministers-back-down-on-policy-to-abolish-fax-after-government-offices-rebel",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Before email took over, this office device screeched down the phone line to send someone a copy of a page.",
+     "verdict": "ok",
+     "evidence": "Wikipedia describes sending copies of pages over telephone lines as audio tones, and says the device has largely been made obsolete by email and the web. https://en.wikipedia.org/wiki/Fax",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "femur": {
    "id": "femur",
    "answer": "Femur",
@@ -11070,6 +11368,44 @@
      "verdict": "ok",
      "evidence": "Wikipedia: 'Fireflies are beetles'; they glow mainly at twilight; adults live a few weeks in summer; light organs sit on the lower abdomen. Catching them in jars is a common pastime, not a factual claim needing support. https://en.wikipedia.org/wiki/Firefly",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "firefox": {
+   "id": "firefox",
+   "answer": "Firefox",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This program had to change its name twice, first over a trademark claim and then because a database project already used the new name.",
+     "verdict": "ok",
+     "evidence": "Wikipedia says the browser was first called Phoenix, was renamed in 2003 because of a trademark claim from Phoenix Technologies, and that the replacement name, Firebird, drew an intense response from the Firebird database project before the final name was chosen. https://en.wikipedia.org/wiki/Firefox",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "About 10,000 fans of this program paid for a two-page ad for it in The New York Times in 2004, and the ad listed their names.",
+     "verdict": "ok",
+     "evidence": "Mozilla says 'In 2004 nearly 10,000 fans underwrote a two-page ad in the New York Times'. The Firefox article on Wikipedia says the December 16, 2004 ad featured the names of the people who contributed (https://en.wikipedia.org/wiki/Firefox). https://blog.mozilla.org/press/2006/12/mozilla-firefox-headed-for-primetime/",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Students in Oregon made a crop circle of this program's logo, over 200 feet wide, in an oat field in 2006.",
+     "verdict": "ok",
+     "evidence": "Mozilla's community blog says students made a crop circle of the logo in an oat field in Oregon on August 12, 2006 (https://blog.mozilla.org/community/?p=1129). An August 2006 blog post gives the size as '220 foot wide', which fits Mozilla's figure of 40,000 square feet. https://www.jeremyg.dev/firefox-crop-circles",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This web browser from Mozilla shares its name with a nickname for the red panda.",
+     "verdict": "ok",
+     "evidence": "Wikipedia describes it as a web browser made by Mozilla and says the name derives from a nickname of the red panda. https://en.wikipedia.org/wiki/Firefox",
+     "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
    ]
@@ -11696,6 +12032,44 @@
      "verdict": "ok",
      "evidence": "Covers the Storming of the Bastille on 14 July 1789, the Reign of Terror, and the 1799 coup making Napoleon First Consul. https://en.wikipedia.org/wiki/French_Revolution",
      "checkedOn": "2026-10-12",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "fresh-prince-of-bel-air": {
+   "id": "fresh-prince-of-bel-air",
+   "answer": "The Fresh Prince of Bel-Air",
+   "checks": [
+    {
+     "position": 1,
+     "text": "In early episodes of this sitcom, the star can be seen silently mouthing the other actors' lines, because he had memorized the whole script.",
+     "verdict": "ok",
+     "evidence": "Will Smith said he memorized every character's dialogue and that in the first four or five episodes 'you can see I'm mouthing other people's lines.' https://www.thewrap.com/will-smith-cant-watch-himself-fresh-prince-of-bel-air",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The star of this sitcom won the part by auditioning on the spot, in front of the guests at a Quincy Jones party.",
+     "verdict": "ok",
+     "evidence": "At a party at Quincy Jones's house, Jones handed Smith a script and challenged him to audition on the spot for NBC's Brandon Tartikoff. A first contract was drawn up that night in a limo outside. https://en.wikipedia.org/wiki/The_Fresh_Prince_of_Bel-Air",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The actress who first played this sitcom's aunt left after three seasons, and her feud with the star lasted until a 2020 reunion.",
+     "verdict": "ok",
+     "evidence": "Janet Hubert left in 1993 and was replaced by Daphne Maxwell Reid. At the November 2020 reunion she and Smith spoke for the first time since her departure. https://en.wikipedia.org/wiki/The_Fresh_Prince_of_Bel-Air shows her in seasons 1-3 only. https://en.wikipedia.org/wiki/Janet_Hubert",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This sitcom's theme song raps about a teenager from West Philadelphia who is sent to live with his rich relatives in Los Angeles.",
+     "verdict": "ok",
+     "evidence": "The theme song sets up the premise: a teenager born and raised in West Philadelphia is sent to live with his wealthy aunt and uncle in the Bel Air neighborhood of Los Angeles. https://en.wikipedia.org/wiki/The_Fresh_Prince_of_Bel-Air",
+     "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
    ]
@@ -14098,6 +14472,52 @@
      "evidence": "Wikipedia: 1937 painting responding to the German/Italian bombing of the Basque town of Guernica. https://en.wikipedia.org/wiki/Guernica_(Picasso)",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    }
+   ]
+  },
+  "guillotine": {
+   "id": "guillotine",
+   "answer": "Guillotine",
+   "checks": [
+    {
+     "position": 1,
+     "text": "A German harpsichord maker living in Paris built the first working version of this device in 1792.",
+     "verdict": "ok",
+     "evidence": "Tobias Schmidt, a German harpsichord maker with a workshop in the Cour du Commerce in Paris, built the first working prototype. It was set up and tried on sheep and calves on April 11, 1792. https://www.guillotine.dk/pages/history.html",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The family of the doctor this device is named after is said to have asked France to rename it, then changed their own surname instead.",
+     "verdict": "ok",
+     "evidence": "Says Guillotin's embarrassed family petitioned the French government to rename the device and changed their own family name when it refused. https://en.wikipedia.org/wiki/Joseph-Ignace_Guillotin",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "France last used this device in September 1977, a few months after Star Wars opened in theaters.",
+     "verdict": "ok",
+     "evidence": "Hamida Djandoubi's execution on September 10, 1977, was the last use of the device by any government. https://en.wikipedia.org/wiki/Star_Wars_(film) gives the US release date as May 25, 1977. https://en.wikipedia.org/wiki/Guillotine",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Louis XVI, Marie Antoinette and Robespierre all lost their heads to this device's falling blade.",
+     "verdict": "ok",
+     "evidence": "Louis XVI (January 21, 1793), Marie Antoinette (October 16, 1793) and Robespierre (1794) were all executed with it. https://en.wikipedia.org/wiki/Guillotine",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This device was last used in September 1977, a few months after the first Star Wars film opened in American theaters.",
+     "verdict": "ok",
+     "evidence": "Star Wars was first released in U.S. theaters on May 25, 1977 (https://en.wikipedia.org/wiki/Star_Wars_(film)). The last person executed by a government with this device was Hamida Djandoubi, in Marseille on September 10, 1977, about three and a half months later. https://en.wikipedia.org/wiki/Guillotine",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -17501,6 +17921,56 @@
     }
    ]
   },
+  "karaoke": {
+   "id": "karaoke",
+   "answer": "Karaoke",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This pastime's inventor won the 2004 Ig Nobel Peace Prize for giving people \"an entirely new way\" to \"learn to tolerate each other.\"",
+     "verdict": "loose",
+     "evidence": "The Ig Nobel site lists the Peace prize to Daisuke Inoue \"for inventing karaoke, thereby providing an entirely new way for people to learn to tolerate each other\" (https://improbable.com/ig/winners/). The Negishi article says the All-Japan Karaoke Industrialist Association recognizes him as the first among five independent inventors. https://en.wikipedia.org/wiki/Shigeichi_Negishi",
+     "problem": "The prize, year and quote are right, but \"This pastime's inventor\" states a disputed claim as fact. Shigeichi Negishi built a machine in Tokyo in 1967, and Japan's karaoke industry association recognizes him as the first of five independent inventors.",
+     "fix": "The musician often credited with inventing this pastime won the 2004 Ig Nobel Peace Prize for giving people \"an entirely new way\" to \"learn to tolerate each other.\"",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The first setup for it, built in Kobe in 1971, combined a car's tape player, a coin box and a small amplifier.",
+     "verdict": "wrong",
+     "evidence": "Inoue's 8 Juke was a box with an amplifier, a microphone, a coin box and a car stereo, loaned to Kobe establishments from 1971; Negishi's coin-operated Sparko Box dates from 1967 and is called the first commercially available machine. https://en.wikipedia.org/wiki/Karaoke",
+     "problem": "The Kobe setup was not the first. Shigeichi Negishi wired together a speaker, microphone and tape deck in Tokyo in 1967 and sold coin-operated versions as the Sparko Box. Daisuke Inoue's Kobe machines went into bars from 1971. \"Small\" amplifier was also not confirmed.",
+     "fix": "An early machine for it, rented out to bars in Kobe from 1971, combined a car stereo, a coin box and an amplifier.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The Japanese name of this pastime joins a word meaning \"empty\" with a shortened form of the word \"orchestra.\"",
+     "verdict": "ok",
+     "evidence": "The word is formed from kara, \"empty\", and oke, a clipped form of okesutora, \"orchestra\". https://en.wikipedia.org/wiki/Karaoke",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Some bars in the Philippines dropped \"My Way\" from the song lists for this sing-along pastime after a string of deadly fights.",
+     "verdict": "ok",
+     "evidence": "A spate of killings \"prompted many bars to remove it from their playbooks\"; the article is about Filipino bars and summarizes a 2010 New York Times report. https://www.newser.com/story/80305/my-way-killings-plague-filipino-karaoke-bars.html",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This pastime's name joins a word meaning \"empty\" with a shortened form of the word \"orchestra.\"",
+     "verdict": "ok",
+     "evidence": "The etymology section says the word was formed from 空 (kara, \"empty\") and オケ (oke), a clipped form of オーケストラ (ōkesutora, \"orchestra\"). https://en.wikipedia.org/wiki/Karaoke",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "kelp": {
    "id": "kelp",
    "answer": "Kelp",
@@ -17871,6 +18341,50 @@
      "verdict": "ok",
      "evidence": "Wikipedia: Camelot became Arthur's primary court in the Vulgate Cycle; Knights of the Round Table; Arthur fought Mordred at Camlann; Geoffrey's account ends with Arthur's 'final rest in Avalon'. https://en.wikipedia.org/wiki/King_Arthur",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "king-kong": {
+   "id": "king-kong",
+   "answer": "King Kong",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This film's leading lady was promised \"the tallest, darkest leading man in Hollywood,\" and she assumed that meant Cary Grant.",
+     "verdict": "loose",
+     "evidence": "TCM gives Cooper's line, \"You're going to have the tallest, darkest leading man in Hollywood\", and says Wray was hoping for Cary Grant. The Seattle Times obituary names Cary Grant or Gary Cooper (https://archive.seattletimes.com/archive/20040810/wrayobit10/fay-wray-1907-2004-king-kongs-co-star-horror-heroine-icon). https://www.tcm.com/articles/1230152/fay-wray-8-4",
+     "problem": "The promise is right, but \"assumed that meant Cary Grant\" is too definite. TCM says she was hoping for Cary Grant, and the Seattle Times obituary says she pictured Cary Grant or Gary Cooper. A search result also showed an Empire obituary quoting her as saying Clark Gable, but that page would not open.",
+     "fix": "This film's leading lady was promised \"the tallest, darkest leading man in Hollywood,\" and she hoped that meant Cary Grant.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The roar in this film was made by playing recordings of a lion and a tiger backward and slowed down.",
+     "verdict": "loose",
+     "evidence": "No Film School: Murray Spivack recorded a tiger and a lion at the Selig Zoo, reversed the tiger's sounds and layered them over the lion's, and also changed playback speed (https://nofilmschool.com/king-kong-roar-sonic-history). Wikipedia: the roar mixed recorded lions and tigers, slowly played backward. https://en.wikipedia.org/wiki/King_Kong_(1933_film)",
+     "problem": "Sources disagree on the exact recipe. Wikipedia says lion and tiger recordings were mixed and slowly played backward. No Film School says only the tiger was reversed and laid over the lion, with playback speed changed for variations. The clue says both animals were reversed and slowed, and leaves out the mixing.",
+     "fix": "The roar in this film was made by mixing recordings of a lion and a tiger, with some of the sounds slowed down and played backward.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The title character of this film was mostly an 18-inch model covered in rabbit fur, which ripples on screen where the animators touched it.",
+     "verdict": "loose",
+     "evidence": "The models were about 14 to 18 inches in height, made of metal armatures padded with cotton, latex and rabbit fur, and \"the fur moved as the animators handled the models\"; close-ups used a full-size head and shoulders. https://en.wikipedia.org/wiki/King_Kong_(1933_film)",
+     "problem": "There was more than one model, and they ranged from about 14 to 18 inches, so \"an 18-inch model\" is too exact. The rabbit fur and the movement from the animators' handling are right.",
+     "fix": "The title character of this film was mostly played by models no more than about 18 inches tall, covered in rabbit fur that ripples on screen where the animators touched it.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This 1933 film ends with its giant ape swatting at biplanes from the top of the Empire State Building.",
+     "verdict": "ok",
+     "evidence": "In the climax Kong climbs the Empire State Building and swats at four biplanes at the top, then falls to the street, followed by a short closing scene. https://en.wikipedia.org/wiki/King_Kong_(1933_film)",
+     "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
    ]
@@ -23492,6 +24006,63 @@
     }
    ]
   },
+  "oreo": {
+   "id": "oreo",
+   "answer": "Oreo",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This snack's maker has never settled where its name came from, though one guess is the French word for gold.",
+     "verdict": "unverified",
+     "evidence": "Says the origin of the name is obscure and lists the French word 'or', meaning gold, among several hypotheses. It does not report the maker's own position. https://en.wikipedia.org/wiki/Oreo",
+     "problem": "The unknown origin and the French 'or' (gold) guess are confirmed. The part about the maker is not: no page opened says what the maker itself says about the name. A version the source fully supports: \"Nobody knows for sure where this snack's name came from, though one guess is the French word for gold.\"",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The design stamped on this snack has fed conspiracy theories, because one symbol looks like a cross used by the Knights Templar.",
+     "verdict": "ok",
+     "evidence": "Some observers say the four-petal flower resembles a cross pattée, which the Knights Templar carried, and the two-bar cross has also been linked to the Templars and Freemasons. The designer's son says the choices were aesthetic. https://www.mentalfloss.com/food/enduring-mystery-oreo-cookie-design",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Lard was an ingredient in this snack until the 1990s, so it couldn't be certified kosher before then.",
+     "verdict": "ok",
+     "evidence": "The cookies were made with lard until the 1990s, when Nabisco replaced it with vegetable oil. The page says the change made kosher certification possible. https://en.wikipedia.org/wiki/Oreo",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This black-and-white sandwich cookie has been twisted apart and dunked in milk since 1912.",
+     "verdict": "loose",
+     "evidence": "Dates the 'twist, lick, and dunk' campaign to 1923, with 1912 only as the brand's start. https://en.wikipedia.org/wiki/Oreo confirms the first sale on March 6, 1912. https://www.tastingtable.com/1942320/oreo-marketing-strategy/",
+     "problem": "The cookie has been sold since 1912, but the clue says people have been twisting and dunking it since then. The source found dates the 'twist, lick, and dunk' campaign to 1923 and gives 1912 only as the year the brand began.",
+     "fix": "This black-and-white sandwich cookie, on sale since 1912, is famous for being twisted apart and dunked in milk.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "Nobody knows for sure where this snack's name came from, though one guess is the French word for gold.",
+     "verdict": "ok",
+     "evidence": "The article says the origin of the name \"is obscure, but there are many hypotheses,\" and lists the French word \"or\" (gold) among them. https://en.wikipedia.org/wiki/Oreo",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This snack couldn't be certified kosher until the 1990s, because its recipe included lard.",
+     "verdict": "ok",
+     "evidence": "Cornell: the cookies were made with lard, going kosher became possible once Nabisco removed it, and the conversion to a kosher product came in December 1997, according to the Orthodox Union (https://news.cornell.edu/node/273805). A January 1998 report dates the lard removal to 1992 and says the baking lines also had to be made kosher, so the lard was the main obstacle but not the only one. https://jweekly.com/1998/01/16/kosher-oreos-can-nabisco-lick-its-opposition/",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "origami": {
    "id": "origami",
    "answer": "Origami",
@@ -24738,6 +25309,54 @@
     }
    ]
   },
+  "pez": {
+   "id": "pez",
+   "answer": "Pez",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This candy was launched in Vienna in 1927 as a breath mint for adults, and it was promoted as an alternative to smoking.",
+     "verdict": "ok",
+     "evidence": "Wikipedia says it was first marketed as a compressed peppermint sweet in Vienna in 1927 by Eduard Haas III, and that the early dispensers held 'an adult breath mint marketed as an alternative to tobacco'. EBSCO's article agrees on 1927 and on the aim of helping people give up smoking (https://www.ebsco.com/research-starters/nutrition-and-dietetics/pez-collecting). The company's own history page says only 'Austria', not Vienna, for 1927. https://en.wikipedia.org/wiki/Pez",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The name of this candy comes from the first, middle and last letters of the German word for peppermint.",
+     "verdict": "ok",
+     "evidence": "The company's history page says the name takes the first, middle and last letters of 'Pfefferminz', the German word for peppermint. https://us.pez.com/pages/history",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "eBay's early publicist made up a story that the site was founded to help people trade this candy's collectibles.",
+     "verdict": "loose",
+     "evidence": "The Pierre Omidyar article says the story that eBay was founded to help Omidyar's fiancée trade the candy's dispensers was fabricated by a public relations manager in 1997 to interest the media, as revealed in Adam Cohen's 2002 book The Perfect Store and confirmed by eBay. https://en.wikipedia.org/wiki/Pierre_Omidyar",
+     "problem": "The invented story was narrower than the clue says. It claimed the site was founded to help the founder's fiancée trade the dispensers, not to help people in general.",
+     "fix": "eBay's early publicist made up a story that the site was founded to help the founder's fiancée trade this candy's collectibles.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This candy pops out of plastic dispensers topped with the heads of characters such as Mickey Mouse and Santa Claus.",
+     "verdict": "ok",
+     "evidence": "Wikipedia says heads were placed on the dispensers in 1955 and that Santa Claus and Mickey Mouse were among the first character dispensers. https://en.wikipedia.org/wiki/Pez",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "eBay's early publicist made up a romantic story that the founder built the site for his fiancée, and this candy was at the center of it.",
+     "verdict": "ok",
+     "evidence": "Quotes David Rowan's 2002 article: eBay PR chief Mary Lou Song admitted inventing, about five years earlier, the story that Pierre Omidyar built the site so his fiancée, Pam Wesley, could trade her dispensers for this candy. https://signalvnoise.com/posts/1814-the-ebay-creation-myth-and-other-corporate-origin-stories",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "phoenix": {
    "id": "phoenix",
    "answer": "Phoenix",
@@ -24932,6 +25551,46 @@
      "verdict": "ok",
      "evidence": "Wikipedia: Wilde's novel in which Dorian stays young while his hidden portrait ages and records his sins. https://en.wikipedia.org/wiki/The_Picture_of_Dorian_Gray",
      "checkedOn": "2026-10-23",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "pinball": {
+   "id": "pinball",
+   "answer": "Pinball",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This game was illegal in New York City until 1976, when a magazine writer called his shot in front of officials to prove it took skill.",
+     "verdict": "ok",
+     "evidence": "Roger Sharpe, then working for GQ, showed Manhattan City Council members at a 1976 hearing that the game took skill by predicting where the ball would go. https://en.wikipedia.org/wiki/Pinball says the city's ban ran from the early 1940s until 1976 and that he called his shot. https://en.wikipedia.org/wiki/Roger_Sharpe_(pinball)",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This game went without its most important controls until 1947, when a machine called Humpty Dumpty added them.",
+     "verdict": "ok",
+     "evidence": "Humpty Dumpty, released by Gottlieb on October 25, 1947, was the first machine with electromechanical flippers. Before it, players could control the ball only with the plunger and by nudging. https://en.wikipedia.org/wiki/Humpty_Dumpty_(pinball)",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The best-selling machine for this game, with more than 20,000 made, was based on the 1991 movie The Addams Family.",
+     "verdict": "loose",
+     "evidence": "Calls The Addams Family's 20,270 machines 'a modern sales record' and says Ballyhoo sold 50,000 units in 7 months. https://en.wikipedia.org/wiki/The_Addams_Family_(pinball) calls it the best-selling solid-state machine and says it was based on the 1991 film. https://en.wikipedia.org/wiki/Pinball",
+     "problem": "It is not the best seller of all time. The Addams Family's 20,270 is a record only for modern (solid-state) machines; Ballyhoo sold 50,000 units in seven months in 1932.",
+     "fix": "The best-selling modern machine for this game, with more than 20,000 made, was based on the 1991 movie The Addams Family.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "The Who's Tommy is a \"deaf, dumb and blind kid\" who becomes a wizard at this arcade game of flippers and bumpers.",
+     "verdict": "ok",
+     "evidence": "The song is about the title character of The Who's rock opera Tommy, and the quoted description of him appears in its lyrics. https://en.wikipedia.org/wiki/Pinball_Wizard",
+     "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
    ]
@@ -27884,6 +28543,46 @@
     }
    ]
   },
+  "rugby": {
+   "id": "rugby",
+   "answer": "Rugby",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The United States is still the reigning Olympic champion in the full-size version of this sport, which was dropped after the 1924 Games.",
+     "verdict": "ok",
+     "evidence": "The 15-a-side game was dropped after the 1924 Games, where the United States beat France 17-3 in the final. Only the sevens version has returned. https://en.wikipedia.org/wiki/Rugby_union_at_the_Summer_Olympics",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This sport's balls once held pig bladders, and an early ball maker's wife is said to have died from illness she caught by blowing them up.",
+     "verdict": "ok",
+     "evidence": "Says ball maker Richard Lindon's wife Rebecca inflated the pig's bladders by mouth, fell ill after blowing up enough infected ones, and died. https://en.wikipedia.org/wiki/Richard_Lindon",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The same antique whistle is blown to start the opening match of every World Cup in this sport.",
+     "verdict": "loose",
+     "evidence": "Says the whistle, used in the 1905 England v New Zealand match, was used at World Cup openers from 1987 to 2015, and lists men's tournaments only. https://www.medicalindependent.ie/2023/09/24/from-hedgerows-to-head-injury-assessments/ said in September 2023 that it still starts the first game of every World Cup. https://nzherald.co.nz/sport/rugby/rugby-world-cup/rugby-world-cup-historic-whistle-kicks-off-world-cup/WT5DX3JENLNNQ2BHGSWVUGCGSA",
+     "problem": "The sources describe this tradition for the men's tournament, starting in 1987, and every opener they list is a men's one. Nothing found shows the whistle being used at the Women's World Cup, so 'every World Cup in this sport' claims too much.",
+     "fix": "The same antique whistle is blown to start the opening match of every men's World Cup in this sport.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Legend traces this sport of scrums and tries to an English schoolboy who picked up the ball in 1823 and ran with it.",
+     "verdict": "ok",
+     "evidence": "William Webb Ellis is said to have caught the ball and run with it in a school match in 1823. Some historians call it an origin myth, so 'legend' is right. https://en.wikipedia.org/wiki/William_Webb_Ellis",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "russia": {
    "id": "russia",
    "answer": "Russia",
@@ -29982,6 +30681,52 @@
     }
    ]
   },
+  "solitaire": {
+   "id": "solitaire",
+   "answer": "Solitaire",
+   "checks": [
+    {
+     "position": 1,
+     "text": "A mathematician recovering from an illness in 1946 tried to work out his odds of winning this game, and ended up with a method used in nuclear weapons research.",
+     "verdict": "ok",
+     "evidence": "Stanisław Ulam said the idea came in 1946, while he was convalescing from an illness and playing this game, when he wondered about the chances of a Canfield layout coming out. The resulting Monte Carlo method was used on nuclear weapons problems at Los Alamos. https://en.wikipedia.org/wiki/Monte_Carlo_method",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Legend says Napoleon passed the time in exile with this game, and several versions of it are named after him.",
+     "verdict": "ok",
+     "evidence": "It is popularly said that Napoleon played the game during his exile on St Helena, though historical research does not support it, so 'legend says' is right. Games named after him include Napoleon at St Helena, Napoleon's Square and Napoleon's Favorite (the last two are on Wikipedia's list of these games). https://en.wikipedia.org/wiki/Napoleon_at_St_Helena",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "New York mayor Michael Bloomberg fired a city worker in 2006 after spotting this game on his office computer.",
+     "verdict": "ok",
+     "evidence": "Bloomberg saw the game on office assistant Edward Greenwood IX's screen at the city's legislative office in Albany and later told an aide to fire him. The report is from February 2006. https://www.deseret.com/2006/2/12/19937742/bloomberg-sacks-worker-over-computer-game/",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Klondike is the best-known version of this one-player card game, which came free with Windows for years.",
+     "verdict": "ok",
+     "evidence": "Microsoft has included the game with Windows since Windows 3.0 in 1990. https://en.wikipedia.org/wiki/Solitaire says the Windows game is Klondike and that Klondike is the best-known variation. https://en.wikipedia.org/wiki/Microsoft_Solitaire",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "New York mayor Michael Bloomberg fired a city worker in 2006 after spotting this game on the worker's office computer.",
+     "verdict": "ok",
+     "evidence": "A February 9, 2006 report says Mayor Michael Bloomberg had a clerical worker in the city's Albany lobbying office fired after seeing the game on the worker's computer during a visit. https://www.nbcnews.com/news/amp/wbna11261224",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "sonic-the-hedgehog": {
    "id": "sonic-the-hedgehog",
    "answer": "Sonic the Hedgehog",
@@ -32062,6 +32807,62 @@
     }
    ]
   },
+  "tattoo": {
+   "id": "tattoo",
+   "answer": "Tattoo",
+   "checks": [
+    {
+     "position": 1,
+     "text": "New York City banned this art form in 1961, blaming it for a hepatitis outbreak, and kept it illegal until 1997.",
+     "verdict": "ok",
+     "evidence": "The city banned it in 1961, with health officials blaming it for a minor outbreak of hepatitis B, and made it legal again in 1997. The article argues that the hepatitis link was not real, but the clue only says the city blamed it. https://reason.com/2014/03/08/the-rise-and-fall-of-the-new-york-city-t/",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The first electric machine for this art form, patented in 1891, was based on Thomas Edison's pen for copying documents.",
+     "verdict": "ok",
+     "evidence": "Edison's electric pen, a duplicating device, was the predecessor. In 1891 Samuel O'Reilly found it could be modified to put ink into skin, and he patented a tube and needle system. The page says \"later patented\" without giving the patent's year, so 1891 as the patent year is from general knowledge. https://en.wikipedia.org/wiki/Tattoo_machine",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Ötzi the Iceman, who died in the Alps about 5,300 years ago, had 61 examples of this art, many of them near worn-out joints.",
+     "verdict": "ok",
+     "evidence": "He had 61 tattoos and died around 3230 BCE. Bone degeneration matched many of the tattooed areas, including the lower spine, knee and ankle joints. https://en.wikipedia.org/wiki/%C3%96tzi",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Captain Cook's sailors brought home the Polynesian word for this art form, and some of them had it on their own skin.",
+     "verdict": "ok",
+     "evidence": "Cook's voyages imported the word \"tattow\", from Polynesian tatau, into Western languages. Sydney Parkinson is believed to have been tattooed in Tahiti, and officers and ordinary seamen were tattooed on later voyages. https://en.wikipedia.org/wiki/Tattoo",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "This art form was illegal in New York City from 1961 to 1997, so its artists worked in secret, often out of their own apartments.",
+     "verdict": "loose",
+     "evidence": "CBS: \"Most tattoo shops moved to the suburbs, but some brave artists stayed and did them discreetly,\" in painted-over storefronts, apartments and a garage (https://www.cbsnews.com/newyork/news/history-of-tattooing-in-nyc). Gothamist: the ban \"came down in 1961 and lasted until 1997\"; some artists left the city, others adapted \"by opening shops in their NYC apartments,\" and the exhibit curator describes illegal studios \"operating out of private apartments.\" https://tollbit.gothamist.com/2017/01/31/nyc_tattoo_ban_history.php",
+     "problem": "The dates, the secrecy and the apartments all check out, but \"its artists worked in secret\" covers every artist. CBS says most shops moved to the suburbs and only some artists stayed and worked discreetly; Gothamist also says some left for Mount Vernon and Long Island while others opened shops in their apartments.",
+     "fix": "This art form was illegal in New York City from 1961 to 1997, so the artists who stayed worked in secret, often out of their own apartments.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Britain's future King George V came home from an 1881 visit to Japan with a dragon done in this art form.",
+     "verdict": "ok",
+     "evidence": "A report on the Royal Collection's Japan exhibition quotes George's own 1881 diary: a \"large dragon in blue and red writhing all down the arm,\" done in Tokyo while he was a midshipman on HMS Bacchante. He also got a tiger on the other arm in Kyoto, which the clue leaves out but does not contradict. https://uk.news.yahoo.com/royal-dragon-tattoo-forms-part-154419314.html",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "taylor-swift": {
    "id": "taylor-swift",
    "answer": "Taylor Swift",
@@ -33568,6 +34369,46 @@
      "verdict": "ok",
      "evidence": "Wikipedia: Dwight 'lives on his family's beet farm alongside his cousin Mose' and runs Schrute Farms; the show is set at the Scranton branch of Dunder Mifflin. https://en.wikipedia.org/wiki/Dwight_Schrute",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "the-princess-bride": {
+   "id": "the-princess-bride",
+   "answer": "The Princess Bride",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This movie's lead actor was really knocked out by a blow from a sword handle, and that take is in the finished film.",
+     "verdict": "ok",
+     "evidence": "Elwes lost consciousness when Christopher Guest's sword hit his head, and said \"That particular take was the one that ended up in the film.\" The page as read did not say which part of the sword hit him; the handle (hilt or pommel) comes from web search results only. https://www.slashfilm.com/802841/the-princess-bride-had-an-on-set-accident-that-put-cary-elwes-in-the-hospital",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "A 7-foot-4 co-star in this movie had such a bad back that wires had to hold up the actress he catches in his arms.",
+     "verdict": "loose",
+     "evidence": "The infobox gives a \"billed height\" of 7 ft 4 in (https://en.wikipedia.org/wiki/Andr%C3%A9_the_Giant). He had major back surgery before filming and could not support Robin Wright's weight, so she was suspended by cables. https://en.wikipedia.org/wiki/The_Princess_Bride_(film)",
+     "problem": "The bad back and the wires are right, but 7-foot-4 is André the Giant's billed wrestling height, and the clue states it as his real height.",
+     "fix": "A co-star in this movie, billed as 7-foot-4, had such a bad back that wires had to hold up the actress he catches in his arms.",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "One of its actors bruised a rib trying not to laugh while Billy Crystal improvised his lines.",
+     "verdict": "ok",
+     "evidence": "Mandy Patinkin suffered \"a bruised rib from holding in laughter\" while Billy Crystal ad-libbed as Miracle Max. https://www.upworthy.com/billy-crystal-princes-bride-ad-libs-ex1/?nb=1",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "In this fairy-tale comedy, \"As you wish\" means \"I love you,\" and Inigo Montoya hunts the six-fingered man who killed his father.",
+     "verdict": "ok",
+     "evidence": "Buttercup realizes that \"As you wish\" means Westley loves her, and Inigo Montoya seeks the six-fingered man who killed his father. https://en.wikipedia.org/wiki/The_Princess_Bride_(film)",
+     "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
    ]
@@ -35702,6 +36543,44 @@
      "verdict": "ok",
      "evidence": "Wiktionary: the primary spatial sense of German 'über' is 'above' or 'over'. Wikipedia: Uber launched Uber Eats food delivery in 2014. https://en.wiktionary.org/wiki/%C3%BCber https://en.wikipedia.org/wiki/Uber",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "ukulele": {
+   "id": "ukulele",
+   "answer": "Ukulele",
+   "checks": [
+    {
+     "position": 1,
+     "text": "Neil Armstrong was photographed playing this instrument while in quarantine after Apollo 11.",
+     "verdict": "ok",
+     "evidence": "The article shows a photo from around July 27, 1969 of Armstrong playing the instrument during the Apollo 11 crew's quarantine. https://ukulelemagazine.com/?p=16459",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The name of this instrument is usually translated as \"jumping flea,\" perhaps for the way a player's fingers hop around.",
+     "verdict": "ok",
+     "evidence": "The Hawaiian word \"roughly translates as 'jumping flea', perhaps because of the movement of the player's fingers\". https://en.wikipedia.org/wiki/Ukulele",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Marilyn Monroe plays this instrument in Some Like It Hot, as the singer in an all-female band.",
+     "verdict": "ok",
+     "evidence": "Sugar Kane, played by Monroe, is the vocalist and ukulele player of Sweet Sue and her Society Syncopators, an all-female band. https://en.wikipedia.org/wiki/Some_Like_It_Hot",
+     "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Portuguese immigrants' small guitars inspired this four-stringed instrument, now a musical symbol of Hawaii.",
+     "verdict": "ok",
+     "evidence": "It was developed in the 1880s from small guitar-like instruments brought to Hawaii by Portuguese immigrants, and generally has four strings. https://en.wikipedia.org/wiki/Ukulele",
+     "checkedOn": "2026-12-22",
      "checker": "claude-code-subagent"
     }
    ]

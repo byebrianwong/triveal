@@ -153,6 +153,11 @@ export const ANSWER_PAGE_TITLES: Record<string, string | null> = {
   "brain freeze": "Cold-stimulus headache",
   prohibition: "Prohibition in the United States",
   tinder: "Tinder (app)",
+  // Bare names that are disambiguation pages or a different subject (the
+  // character rather than the film, the genre rather than the one sport)
+  ceres: "Ceres (dwarf planet)",
+  "king kong": "King Kong (1933 film)",
+  rugby: "Rugby union",
 };
 
 type AnswerLike = Pick<Question, "answer" | "answerCanonical" | "answerAliases" | "category"> &
