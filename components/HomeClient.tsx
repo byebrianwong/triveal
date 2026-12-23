@@ -16,7 +16,13 @@ export function HomeClient() {
 
   let screen: React.ReactNode;
   if (mode === "practice") {
-    screen = <PracticeGame onExit={() => setMode("daily")} onOpenHistory={openHistory} />;
+    screen = (
+      <PracticeGame
+        onExit={() => setMode("daily")}
+        onEnterParty={() => setMode("party")}
+        onOpenHistory={openHistory}
+      />
+    );
   } else if (mode === "party") {
     screen = <PartyGame onExit={() => setMode("daily")} />;
   } else {

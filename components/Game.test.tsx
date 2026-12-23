@@ -3,7 +3,7 @@
 /**
  * Keyboard play through a round: the answer box is ready to type into the
  * moment a question opens and again after every new clue, and Enter moves on
- * from the practice result. Touchscreens keep the old behaviour, because
+ * from a result. Touchscreens keep the old behaviour, because
  * focusing the field there would pop the on-screen keyboard over the clues.
  *
  * Also covers which clues show once the round is over.
@@ -15,7 +15,7 @@ import type { PuzzleDto } from "@/app/actions";
 import { initialRoundState } from "@/lib/game/roundState";
 import { Game, type GameConfig } from "./Game";
 import { ENTER_ARM_DELAY_MS } from "./keyboard";
-import { PracticeResult } from "./PracticeResult";
+import { ResultActions } from "./ResultActions";
 
 // The real module is a "use server" file that reaches for the question bank.
 vi.mock("@/app/actions", () => ({
@@ -37,9 +37,12 @@ const PUZZLE: PuzzleDto = {
 };
 
 const CONFIG: GameConfig = {
-  badge: null,
-  sublinePrefix: "Practice",
-  renderResult: (_round, answer) => <p>Answer: {answer}</p>,
+  mode: "practice",
+  who: "goose",
+  issue: "Practice",
+  otherMode: { label: "Today’s comic", onClick: () => {} },
+  links: [],
+  resultActions: () => null,
 };
 
 function stubPointer(kind: "fine" | "coarse") {
@@ -57,8 +60,6 @@ function stubPointer(kind: "fine" | "coarse") {
 const answerBox = () => screen.getByRole("textbox", { name: "Your answer" });
 
 beforeEach(() => {
-  // jsdom has no layout, so the clue ladder's scroll-to-latest is a no-op.
-  Element.prototype.scrollTo = () => {};
   vi.mocked(checkGuess).mockReset();
   vi.mocked(revealAnswer).mockResolvedValue({ answer: "Salt" });
   vi.mocked(fetchAnswerInfo).mockResolvedValue(null);
@@ -95,17 +96,17 @@ describe("Game keyboard play", () => {
     render(<Game puzzle={PUZZLE} config={CONFIG} />);
 
     fireEvent.change(answerBox(), { target: { value: "Pepper" } });
-    const lockIn = screen.getByRole("button", { name: /Lock in your guess/ });
-    lockIn.focus();
+    const button = screen.getByRole("button", { name: "Guess" });
+    button.focus();
     await act(async () => {
-      fireEvent.click(lockIn);
+      fireEvent.click(button);
     });
 
     expect(screen.getByText("Clue two")).toBeTruthy();
     expect(document.activeElement).toBe(answerBox());
   });
 
-  it("lets the clue list take keyboard focus without keeping it on a new clue", () => {
+  it("lets the clue take keyboard focus without keeping it on a new clue", () => {
     stubPointer("fine");
     render(<Game puzzle={PUZZLE} config={CONFIG} />);
 
@@ -133,7 +134,7 @@ describe("Game keyboard play", () => {
     await act(async () => {
       render(<Game puzzle={PUZZLE} config={{ ...CONFIG, restoredRound }} />);
     });
-    expect(screen.getByText("Answer: Salt")).toBeTruthy();
+    expect(screen.getByRole("heading", { name: "Salt." })).toBeTruthy();
     expect(screen.queryByRole("textbox", { name: "Your answer" })).toBeNull();
   });
 });
@@ -147,10 +148,10 @@ describe("Game clues after the round", () => {
 
     fireEvent.change(answerBox(), { target: { value: "Salt" } });
     await act(async () => {
-      fireEvent.click(screen.getByRole("button", { name: /Lock in your guess/ }));
+      fireEvent.click(screen.getByRole("button", { name: /^Guess/ }));
     });
 
-    expect(screen.getByText("Answer: Salt")).toBeTruthy();
+    expect(screen.getByRole("heading", { name: /Salt/ })).toBeTruthy();
     for (const clue of PUZZLE.clues) expect(screen.getByText(clue)).toBeTruthy();
   });
 
@@ -161,37 +162,45 @@ describe("Game clues after the round", () => {
       fireEvent.click(screen.getByRole("button", { name: "Give up" }));
     });
 
-    expect(screen.getByText("Answer: Salt")).toBeTruthy();
+    expect(screen.getByRole("heading", { name: /Salt/ })).toBeTruthy();
     expect(screen.getByText("Clue one")).toBeTruthy();
     expect(screen.queryByText("Clue two")).toBeNull();
   });
 });
 
-describe("PracticeResult keyboard", () => {
-  it("goes to the next question on Enter", async () => {
+describe("Enter on a result", () => {
+  function showButtons(enter: "main" | "other") {
     vi.useFakeTimers();
-    const onNext = vi.fn();
-    await act(async () => {
-      render(
-        <PracticeResult
-          round={{ ...initialRoundState(), status: "won", solvedClueIndex: 0, score: 10 }}
-          answer="Salt"
-          questionId="salt"
-          sessionScore={10}
-          played={1}
-          solved={1}
-          onNext={onNext}
-          onExit={() => {}}
-        />,
-      );
-    });
+    const main = vi.fn();
+    const other = vi.fn();
+    render(
+      <ResultActions
+        main={{ label: "Main", onClick: main }}
+        other={{ label: "Other", onClick: other }}
+        enter={enter}
+      />,
+    );
+    return { main, other };
+  }
+
+  it("goes to the next question", () => {
+    const { main } = showButtons("main");
 
     // Straight away it is ignored: that is the guess's own Enter, pressed twice.
     fireEvent.keyDown(document.body, { key: "Enter" });
-    expect(onNext).not.toHaveBeenCalled();
+    expect(main).not.toHaveBeenCalled();
 
     vi.advanceTimersByTime(ENTER_ARM_DELAY_MS);
     fireEvent.keyDown(document.body, { key: "Enter" });
-    expect(onNext).toHaveBeenCalledTimes(1);
+    expect(main).toHaveBeenCalledTimes(1);
+  });
+
+  it("goes to practice from the daily, not to the share screen", () => {
+    const { main, other } = showButtons("other");
+
+    vi.advanceTimersByTime(ENTER_ARM_DELAY_MS);
+    fireEvent.keyDown(document.body, { key: "Enter" });
+    expect(other).toHaveBeenCalledTimes(1);
+    expect(main).not.toHaveBeenCalled();
   });
 });

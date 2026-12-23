@@ -43,7 +43,7 @@ const pressed = (label: string) => face(label).getAttribute("aria-pressed") === 
 
 function show(props: Partial<React.ComponentProps<typeof RateQuestion>> = {}) {
   return render(
-    <RateQuestion questionId="salt" mode="daily" round={solvedOn(3)} {...props} />,
+    <RateQuestion who="pig" questionId="salt" mode="daily" round={solvedOn(3)} {...props} />,
   );
 }
 
@@ -80,7 +80,7 @@ describe("RateQuestion", () => {
       wrongGuesses: ["pepper"],
     });
     expect(face("Good question").getAttribute("aria-pressed")).toBe("true");
-    expect(screen.getByText("Thanks!")).toBeTruthy();
+    expect(screen.getByText("The pig has been told.")).toBeTruthy();
   });
 
   it("revises the rating already sent instead of adding a second one", async () => {

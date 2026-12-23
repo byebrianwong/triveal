@@ -19,6 +19,9 @@ import { clueValue } from "./scoring";
 export const ROOM_CODE_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
 export const ROOM_CODE_LENGTH = 4;
 
+/** The most players a room takes. Each one gets a different face (lib/cast/session.ts). */
+export const MAX_PLAYERS = 12;
+
 /**
  * Generate a room code from the unambiguous alphabet. `rng` is injectable so
  * tests are deterministic; defaults to Math.random in real use.

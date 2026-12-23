@@ -13,6 +13,7 @@ import {
   STATS,
 } from "../.storybook/fixtures";
 import { ROUND_KEY, STATS_KEY } from "./DailyGame";
+import { HOST_KEY } from "./hostStore";
 
 /**
  * The home page as a player sees it, through each stage of the daily. These
@@ -39,7 +40,7 @@ export const Loading: Story = {
     mocked(fetchDailyPuzzle).mockReturnValue(new Promise(() => {}));
   },
   play: async ({ canvas }) => {
-    await canvas.findByText("Setting the stage…");
+    await canvas.findByText("Sharpening the pencils…");
   },
 };
 
@@ -52,7 +53,7 @@ export const FirstClue: Story = {
   },
 };
 
-/** A decoy guess: the miss message, the −1 badge, and clue 2 unlocked. */
+/** A decoy guess: it is crossed out, clue 2 opens, and a point is gone. */
 export const AfterAWrongGuess: Story = {
   beforeEach() {
     mocked(checkGuess).mockResolvedValue({ correct: false, kind: "decoy", close: false });
@@ -60,20 +61,20 @@ export const AfterAWrongGuess: Story = {
   play: async ({ canvas, userEvent }) => {
     const box = await canvas.findByRole("textbox", { name: "Your answer" });
     await userEvent.type(box, "Comet{Enter}");
-    await canvas.findByText(/a fair trap, but no/);
+    await canvas.findByText("Good guess. Wrong, but good.");
     await canvas.findByText(DAILY_PUZZLE.clues[1]);
-    await expect(canvas.getByText("Solve now for")).toBeVisible();
+    await expect(canvas.getByRole("button", { name: "Next clue, worth 5" })).toBeVisible();
   },
 };
 
-/** The giveaway clue after two misses, with the earlier clues stacked above. */
+/** The giveaway clue after two misses. There is no next clue to buy. */
 export const LastClue: Story = {
   beforeEach() {
     seedToday(ROUND_LAST_CLUE);
   },
   play: async ({ canvas }) => {
     await canvas.findByText(DAILY_PUZZLE.clues[3]);
-    await expect(canvas.getByText("Last clue — make it count")).toBeVisible();
+    await expect(canvas.queryByRole("button", { name: /Next clue/ })).toBeNull();
   },
 };
 
@@ -83,7 +84,7 @@ export const Solved: Story = {
     seedToday(ROUND_WON);
   },
   play: async ({ canvas }) => {
-    await canvas.findByRole("heading", { name: "Correct!" });
+    await canvas.findByRole("heading", { name: /Asteroid!/ });
     await canvas.findByRole("img", { name: ANSWER_INFO.asteroid.image.alt });
     await expect(canvas.getByText("Clues you saw")).toBeVisible();
     await expect(canvas.getByText("Clues you didn’t get to")).toBeVisible();
@@ -97,8 +98,45 @@ export const OutOfClues: Story = {
     mocked(fetchAnswerInfo).mockResolvedValue({ ...ANSWER_INFO.asteroid, image: null });
   },
   play: async ({ canvas }) => {
-    await canvas.findByRole("heading", { name: "Out of clues" });
-    await canvas.findByText("Asteroid");
+    await canvas.findByRole("heading", { name: "Asteroid." });
     await canvas.findByText(ANSWER_INFO.asteroid.summary);
+  },
+};
+
+/** Back after two hours: a new character, who says who it is filling in for. */
+export const SomeoneNew: Story = {
+  beforeEach() {
+    // Two hours away. The new character is random, so pin the draw.
+    localStorage.setItem(
+      HOST_KEY,
+      JSON.stringify({ who: "snowman", at: Date.now() - 2 * 60 * 60 * 1000 }),
+    );
+    const random = Math.random;
+    Math.random = () => 0.99;
+    return () => {
+      Math.random = random;
+    };
+  },
+  play: async ({ canvas }) => {
+    await canvas.findByText("The reindeer is filling in for the snowman.");
+    const box = canvas.getByRole("textbox", { name: "Your answer" });
+    await waitFor(() => expect(box).toHaveFocus());
+  },
+};
+
+/** The picture of a finished daily, ready to send. */
+export const Sharing: Story = {
+  beforeEach() {
+    seedToday(ROUND_WON);
+  },
+  play: async ({ canvas, userEvent }) => {
+    await userEvent.click(await canvas.findByRole("button", { name: /Share your comic/ }));
+    // The browser draws the picture itself, which can take over a second.
+    const picture = await canvas.findByRole(
+      "img",
+      { name: /as four comic panels, solved on clue 2/ },
+      { timeout: 10_000 },
+    );
+    await waitFor(() => expect((picture as HTMLImageElement).naturalWidth).toBe(1200));
   },
 };

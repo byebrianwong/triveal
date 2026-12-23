@@ -17,7 +17,7 @@ afterEach(cleanup);
 
 describe("ClueRecap", () => {
   it("shows every clue the player reached", () => {
-    render(<ClueRecap clues={CLUES} lastClueIndex={2} wrongGuesses={[]} />);
+    render(<ClueRecap who="pig" clues={CLUES} lastClueIndex={2} wrongGuesses={[]} />);
 
     expect(screen.getByText("First clue")).toBeTruthy();
     expect(screen.getByText("Second clue")).toBeTruthy();
@@ -25,7 +25,7 @@ describe("ClueRecap", () => {
   });
 
   it("keeps the clues never unlocked out of the recap by default", () => {
-    render(<ClueRecap clues={CLUES} lastClueIndex={2} wrongGuesses={[]} />);
+    render(<ClueRecap who="pig" clues={CLUES} lastClueIndex={2} wrongGuesses={[]} />);
 
     expect(screen.queryByText("Fourth clue")).toBeNull();
     expect(screen.queryByText("Fifth clue")).toBeNull();
@@ -34,24 +34,23 @@ describe("ClueRecap", () => {
   });
 
   it("lists the clues never unlocked, numbered in order, when asked to", () => {
-    render(<ClueRecap clues={CLUES} lastClueIndex={2} wrongGuesses={[]} showUnseen />);
+    render(<ClueRecap who="pig" clues={CLUES} lastClueIndex={2} wrongGuesses={[]} showUnseen />);
 
-    const unseen = screen.getByText(UNSEEN_HEADING).closest("section")!;
-    expect(within(unseen).queryByText("Third clue")).toBeNull();
-    expect(within(unseen).getByText("Fourth clue")).toBeTruthy();
-    expect(within(unseen).getByText("Clue 4")).toBeTruthy();
-    expect(within(unseen).getByText("Fifth clue")).toBeTruthy();
-    expect(within(unseen).getByText("Clue 5")).toBeTruthy();
+    const unseen = within(screen.getByText(UNSEEN_HEADING).closest("section")!);
+    expect(unseen.queryByText("Third clue")).toBeNull();
+    const rows = unseen.getAllByRole("listitem");
+    expect(rows.map((row) => row.textContent)).toEqual(["4Fourth clue", "5Fifth clue"]);
+    expect((unseen.getByRole("list") as HTMLOListElement).start).toBe(4);
   });
 
   it("has no unseen section when the player reached every clue", () => {
-    render(<ClueRecap clues={CLUES} lastClueIndex={4} wrongGuesses={[]} showUnseen />);
+    render(<ClueRecap who="pig" clues={CLUES} lastClueIndex={4} wrongGuesses={[]} showUnseen />);
 
     expect(screen.queryByText(UNSEEN_HEADING)).toBeNull();
   });
 
   it("drops the count once every clue was seen", () => {
-    render(<ClueRecap clues={CLUES} lastClueIndex={4} wrongGuesses={[]} />);
+    render(<ClueRecap who="pig" clues={CLUES} lastClueIndex={4} wrongGuesses={[]} />);
 
     expect(screen.getByText("Fifth clue")).toBeTruthy();
     expect(screen.queryByText(/of 5/)).toBeNull();
@@ -60,6 +59,7 @@ describe("ClueRecap", () => {
   it("attaches each wrong guess to the clue it was made on", () => {
     render(
       <ClueRecap
+        who="pig"
         clues={CLUES}
         lastClueIndex={2}
         wrongGuesses={[
@@ -74,7 +74,7 @@ describe("ClueRecap", () => {
   });
 
   it("renders nothing when there is no history to show", () => {
-    const { container } = render(<ClueRecap clues={[]} lastClueIndex={0} wrongGuesses={[]} />);
+    const { container } = render(<ClueRecap who="pig" clues={[]} lastClueIndex={0} wrongGuesses={[]} />);
 
     expect(container.firstChild).toBeNull();
   });

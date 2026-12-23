@@ -4,10 +4,14 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { fetchPracticePuzzle, type PuzzleDto } from "@/app/actions";
 import { entryFromRound, totals } from "@/lib/game/history";
 import type { RoundState } from "@/lib/game/roundState";
+import type { HostVisit } from "@/lib/cast/session";
+import { StageLoading } from "./chrome";
+import { plural } from "./comic/Burst";
+import { BOX } from "./comic/ui";
 import { Game, type GameConfig } from "./Game";
 import { recordRound, useHistory } from "./historyStore";
-import { PracticeResult } from "./PracticeResult";
-import { ScoreChip, StageLoading } from "./chrome";
+import { greeting, hostForQuestion } from "./hostStore";
+import { ResultActions } from "./ResultActions";
 
 /**
  * Endless solo practice: random verified questions, one after another.
@@ -16,13 +20,19 @@ import { ScoreChip, StageLoading } from "./chrome";
  */
 export function PracticeGame({
   onExit,
+  onEnterParty,
   onOpenHistory,
 }: {
   onExit: () => void;
-  /** Opens the review of past answers. Without it the score chip is plain. */
-  onOpenHistory?: () => void;
+  onEnterParty: () => void;
+  /** Opens the review of past answers. */
+  onOpenHistory: () => void;
 }) {
-  const [puzzle, setPuzzle] = useState<PuzzleDto | null>(null);
+  // The character is chosen as each question opens. It stays the same through
+  // a session, and changes if the player left this open and came back later.
+  const [question, setQuestion] = useState<{ puzzle: PuzzleDto; visit: HostVisit } | null>(null);
+  const puzzle = question?.puzzle;
+  const who = question?.visit.who;
   const { session } = useHistory();
   const { points: sessionScore, played, solved } = totals(session);
   const seenRef = useRef<string[]>([]);
@@ -33,14 +43,14 @@ export function PracticeGame({
     return fetchPracticePuzzle(seenRef.current, recentCategoriesRef.current).then((p) => {
       seenRef.current = [...seenRef.current, p.questionId].slice(-12);
       recentCategoriesRef.current = [...recentCategoriesRef.current, p.category].slice(-3);
-      setPuzzle(p);
+      setQuestion({ puzzle: p, visit: hostForQuestion() });
     });
   }, []);
 
   // Called from the "Next question" button (an event handler): clear the
   // current puzzle to show the loading stage, then fetch the next one.
   const loadNext = useCallback(() => {
-    setPuzzle(null);
+    setQuestion(null);
     loadPuzzle();
   }, [loadPuzzle]);
 
@@ -62,31 +72,41 @@ export function PracticeGame({
           answer,
           round,
           playedAt: Date.now(),
+          host: who,
         }),
       );
     },
-    [puzzle],
+    [puzzle, who],
   );
 
-  if (!puzzle) return <StageLoading />;
+  if (!question || !puzzle) return <StageLoading />;
 
   const config: GameConfig = {
-    badge: <ScoreChip score={sessionScore} onClick={onOpenHistory} />,
-    sublinePrefix: "Practice",
+    mode: "practice",
+    who: question.visit.who,
+    greeting: greeting(question.visit),
+    issue: "Practice",
+    badge: plural(sessionScore, "point"),
     onResolved,
-    footerLink: { label: "← Back to today's daily", onClick: onExit },
-    renderResult: (round, answer) => (
-      <PracticeResult
-        round={round}
-        answer={answer}
-        questionId={puzzle.questionId}
-        sessionScore={sessionScore}
-        played={played}
-        solved={solved}
-        onNext={loadNext}
-        onExit={onExit}
-        onReview={onOpenHistory}
+    otherMode: { label: "Today’s comic", onClick: onExit },
+    links: [
+      { label: "Party", onClick: onEnterParty },
+      { label: "Back issues", onClick: onOpenHistory },
+    ],
+    resultActions: () => (
+      <ResultActions
+        main={{ label: "Next question", onClick: loadNext }}
+        other={{ label: "Today’s comic", onClick: onExit }}
+        enter="main"
       />
+    ),
+    resultTotals: () => (
+      <section className={`${BOX} px-3.5 py-3 text-center`}>
+        <h3 className="text-[19px] font-extrabold leading-[1.2]">This session</h3>
+        <p className="mt-0.5 text-[17px] font-bold">
+          {plural(sessionScore, "point")}, {solved} of {played} solved
+        </p>
+      </section>
     ),
   };
 

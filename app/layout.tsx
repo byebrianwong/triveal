@@ -1,11 +1,11 @@
 import type { Metadata, Viewport } from "next";
-import { Fredoka } from "next/font/google";
+import { Shantell_Sans } from "next/font/google";
 import "./globals.css";
 
-const fredoka = Fredoka({
-  variable: "--font-fredoka",
+// A variable font, so one file covers every weight.
+const shantell = Shantell_Sans({
+  variable: "--font-shantell",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
 });
 
 export const metadata: Metadata = {
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#1d2c63",
+  themeColor: "#ffffff",
   // An on-screen keyboard covers the page instead of shrinking it. This is
   // already the default in Chrome and Safari; naming it makes every browser
   // that reads it behave the same way, which StageFrame relies on to tell
@@ -29,7 +29,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${fredoka.variable} h-full antialiased`}>
+    <html lang="en" className={`${shantell.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );

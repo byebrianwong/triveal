@@ -11,6 +11,7 @@
  * player who comes back the next day starts a new one.
  */
 
+import type { CastId } from "@/lib/cast/cast";
 import type { RoundState, WrongGuess } from "./roundState";
 
 export type HistoryMode = "daily" | "practice";
@@ -35,6 +36,8 @@ export interface HistoryEntry {
   wrongGuesses: WrongGuess[];
   /** Set for daily rounds, e.g. 32 for "Daily No. 32". */
   dailyNumber?: number;
+  /** The character who hosted. Missing on rounds from before there were any. */
+  host?: CastId;
 }
 
 /** Rounds further apart than this start a new session. */
@@ -55,6 +58,7 @@ export interface RoundSummaryInput {
   round: RoundState;
   playedAt: number;
   dailyNumber?: number;
+  host?: CastId;
 }
 
 /** Build the history entry for a finished round. */
@@ -74,6 +78,7 @@ export function entryFromRound(input: RoundSummaryInput): HistoryEntry {
     wrongGuesses: round.wrongGuesses,
   };
   if (input.dailyNumber != null) entry.dailyNumber = input.dailyNumber;
+  if (input.host) entry.host = input.host;
   return entry;
 }
 

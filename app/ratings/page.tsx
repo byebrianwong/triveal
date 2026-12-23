@@ -41,21 +41,21 @@ function requireAdmin(key: string | undefined): void {
 }
 
 function scoreColor(score: number): string {
-  if (score >= 0.34) return "text-gold-lt";
-  if (score <= -0.34) return "text-pink-lt";
-  return "text-lav-lt";
+  if (score >= 0.34) return "text-correct";
+  if (score <= -0.34) return "text-wrong";
+  return "text-dim";
 }
 
 const TAG_COLOR = {
-  problem: "border-pink text-pink-lt",
-  praise: "border-gold text-gold-lt",
+  problem: "border-wrong text-wrong",
+  praise: "border-correct text-correct",
 } as const;
 
 function TagPill({ tag, count }: { tag: RatingTag; count: number }) {
   const { kind, label } = TAG_INFO[tag];
   return (
     <span
-      className={`inline-block flex-none rounded-full border px-2 py-0.5 text-[11.5px] ${TAG_COLOR[kind]}`}
+      className={`inline-block flex-none rounded-full border px-2 py-0.5 text-[13px] font-bold ${TAG_COLOR[kind]}`}
     >
       {label}
       {count > 1 && <span className="tabular-nums"> ×{count}</span>}
@@ -74,15 +74,15 @@ function QuestionCard({ row }: { row: ReviewRow }) {
   ].filter(Boolean);
 
   return (
-    <li className="rounded-2xl border border-purple-line bg-[#2c2456]/50 p-4">
+    <li className="rounded-md border-4 border-ink bg-paper p-4">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="min-w-0">
-          <h2 className="text-[18px] font-semibold text-gold-lt">
-            {row.answer ?? <span className="text-lav">Question no longer in the bank</span>}
+          <h2 className="text-[19px] font-extrabold">
+            {row.answer ?? <span className="text-dim">Question no longer in the bank</span>}
           </h2>
-          <p className="mt-0.5 text-[12px] text-lav">{meta.join(" · ")}</p>
+          <p className="mt-0.5 text-[13.5px] text-dim">{meta.join(" · ")}</p>
           {!row.answer && (
-            <p className="mt-0.5 font-mono text-[11px] text-lav-dim">{summary.questionId}</p>
+            <p className="mt-0.5 font-mono text-[12.5px] text-dim">{summary.questionId}</p>
           )}
         </div>
 
@@ -93,7 +93,7 @@ function QuestionCard({ row }: { row: ReviewRow }) {
                 key={value}
                 title={RATING_LABEL[value]}
                 className={`flex items-center gap-1 text-[13px] ${
-                  summary.counts[value] > 0 ? RATING_COLOR[value] : "text-lav-dim"
+                  summary.counts[value] > 0 ? RATING_COLOR[value] : "text-dim"
                 }`}
               >
                 <RatingFace kind={value} size={20} />
@@ -102,7 +102,7 @@ function QuestionCard({ row }: { row: ReviewRow }) {
               </span>
             ))}
           </div>
-          <div className={`w-16 text-right text-[19px] font-semibold ${scoreColor(summary.score)}`}>
+          <div className={`w-16 text-right text-[19px] font-extrabold ${scoreColor(summary.score)}`}>
             {summary.score > 0 ? "+" : ""}
             {summary.score.toFixed(2)}
           </div>
@@ -110,13 +110,13 @@ function QuestionCard({ row }: { row: ReviewRow }) {
       </div>
 
       {summary.tags.length > 0 && (
-        <ul className="mt-3 flex flex-col gap-1.5 border-t border-purple-line pt-3">
+        <ul className="mt-3 flex flex-col gap-1.5 border-t-2 border-ink/20 pt-3">
           {summary.tags.map(({ tag, count }) => (
             <li key={tag} className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[13px]">
               <TagPill tag={tag} count={count} />
-              <span className="text-lav-lt">{TAG_INFO[tag].fix}</span>
+              <span className="text-dim">{TAG_INFO[tag].fix}</span>
               {tag === "answer-rejected" && summary.disputedGuesses.length > 0 && (
-                <span className="text-cream">
+                <span>
                   Guessed: {summary.disputedGuesses.map((g) => `“${g}”`).join(", ")}
                 </span>
               )}
@@ -126,17 +126,17 @@ function QuestionCard({ row }: { row: ReviewRow }) {
       )}
 
       {(row.clues.length > 0 || row.decoys.length > 0) && (
-        <div className="mt-3 border-t border-purple-line pt-3">
+        <div className="mt-3 border-t-2 border-ink/20 pt-3">
           <ol className="flex flex-col gap-1.5">
             {row.clues.map((clue, i) => (
-              <li key={i} className="flex gap-2.5 text-[13px] leading-snug text-cream">
-                <span className="w-14 flex-none pt-px text-right text-[11px] text-lav tabular-nums">
+              <li key={i} className="flex gap-2.5 text-[14.5px] leading-snug">
+                <span className="w-16 flex-none whitespace-nowrap pt-px text-right text-[12.5px] text-dim tabular-nums">
                   {i + 1} · {clueValue(i)} pts
                 </span>
                 <div>
                   {clue}
                   {summary.solvedOnClue[i + 1] > 0 && (
-                    <span className="ml-2 text-[11.5px] text-lav">
+                    <span className="ml-2 text-[14px] text-dim">
                       {summary.solvedOnClue[i + 1]} solved here
                     </span>
                   )}
@@ -156,20 +156,20 @@ function QuestionCard({ row }: { row: ReviewRow }) {
 
           {row.decoys.length > 0 && (
             <div className="mt-2.5 flex flex-wrap items-center gap-x-2 gap-y-1.5">
-              <span className="w-14 flex-none text-right text-[11px] uppercase tracking-[1px] text-lav-dim">
+              <span className="w-14 flex-none text-right text-[12.5px] uppercase tracking-[1px] text-dim">
                 decoys
               </span>
               {row.decoys.map((decoy, i) => (
                 <span
                   key={i}
-                  className={`rounded-full border px-2 py-0.5 text-[11.5px] ${
+                  className={`rounded-full border px-2 py-0.5 text-[13px] ${
                     decoy.eliminatedByClue === null
-                      ? "border-pink text-pink-lt"
-                      : "border-purple-line text-lav-lt"
+                      ? "border-wrong text-wrong"
+                      : "border-ink/40"
                   }`}
                 >
                   {decoy.text}{" "}
-                  <span className={decoy.eliminatedByClue === null ? "" : "text-lav"}>
+                  <span className={decoy.eliminatedByClue === null ? "" : "text-dim"}>
                     {decoy.eliminatedByClue === null
                       ? "· never ruled out"
                       : `· out at clue ${decoy.eliminatedByClue}`}
@@ -182,11 +182,11 @@ function QuestionCard({ row }: { row: ReviewRow }) {
       )}
 
       {summary.comments.length > 0 && (
-        <ul className="mt-3 flex flex-col gap-2 border-t border-purple-line pt-3">
+        <ul className="mt-3 flex flex-col gap-2 border-t-2 border-ink/20 pt-3">
           {summary.comments.map((c, i) => (
-            <li key={i} className="text-[13px] text-cream">
+            <li key={i} className="text-[13px]">
               <span className={RATING_COLOR[c.rating]}>&ldquo;{c.text}&rdquo;</span>{" "}
-              <span className="text-[11.5px] text-lav">
+              <span className="text-[14px] text-dim">
                 — {c.rating}, {c.mode}, {c.createdAt.slice(0, 10)}
               </span>
             </li>
@@ -224,15 +224,15 @@ export default async function RatingsPage({
 
   return (
     <main className="mx-auto w-full max-w-4xl px-5 py-8">
-      <h1 className="text-[26px] font-semibold text-gold-lt">Question ratings</h1>
-      <p className="mt-1 text-[13px] text-lav">
+      <h1 className="text-[34px] font-extrabold leading-[1.15]">Question ratings</h1>
+      <p className="mt-1 text-[14px] text-dim">
         {totals.ratings} {totals.ratings === 1 ? "rating" : "ratings"} across {totals.questions}{" "}
         {totals.questions === 1 ? "question" : "questions"} · {totals.comments}{" "}
         {totals.comments === 1 ? "note" : "notes"} ·{" "}
         {backend === "supabase" ? (
           "stored in Supabase"
         ) : (
-          <span className="text-[#ffd9a8]">
+          <span className="font-bold text-wrong">
             stored in a local file — set SUPABASE_SERVICE_ROLE_KEY to keep these
           </span>
         )}
@@ -244,10 +244,10 @@ export default async function RatingsPage({
             key={s.key}
             href={href(s.key, tag)}
             aria-current={s.key === sort ? "true" : undefined}
-            className={`rounded-full border px-3 py-1 text-[12.5px] ${
+            className={`rounded-full border px-3 py-1 text-[14px] ${
               s.key === sort
-                ? "border-gold-lt text-gold-lt"
-                : "border-purple-line text-lav hover:text-cream"
+                ? "border-ink bg-sun font-bold"
+                : "border-ink/40 hover:border-ink"
             }`}
           >
             {s.label}
@@ -263,10 +263,10 @@ export default async function RatingsPage({
               // Following the active one again clears the filter.
               href={href(sort, t === tag ? undefined : t)}
               aria-current={t === tag ? "true" : undefined}
-              className={`rounded-full border px-3 py-1 text-[12.5px] ${
+              className={`rounded-full border px-3 py-1 text-[14px] ${
                 t === tag
                   ? TAG_COLOR[TAG_INFO[t].kind]
-                  : "border-purple-line text-lav hover:text-cream"
+                  : "border-ink/40 hover:border-ink"
               }`}
             >
               {TAG_INFO[t].label} <span className="tabular-nums">{totals.tags[t]}</span>
@@ -276,7 +276,7 @@ export default async function RatingsPage({
       )}
 
       {rows.length === 0 ? (
-        <p className="mt-8 text-[14px] text-lav">
+        <p className="mt-8 text-[14px] text-dim">
           {tag
             ? `No question has been marked “${TAG_INFO[tag].label}” yet.`
             : "No ratings yet. They appear here as soon as someone rates a question at the end of a round."}
