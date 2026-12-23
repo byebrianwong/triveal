@@ -58,6 +58,7 @@ function partyState(round: Partial<PartyRoundDto> = {}): PartyStateDto {
       clueIndex: 0,
       clueCount: 4,
       revealedClues: ["Round one, clue one"],
+      unseenClues: [],
       category: "History",
       status: "revealing",
       winner: null,
@@ -186,6 +187,26 @@ describe("PartyRound round transitions", () => {
     update({ clueIndex: 1, revealedClues: ["Round one, clue one", "Round one, clue two"] });
 
     expect(guessBox().value).toBe("half an idea");
+  });
+});
+
+describe("PartyRound clues after the round", () => {
+  it("shows the clues the round never reached, then drops them on the next round", () => {
+    const update = show();
+    expect(screen.queryByText("Clues you didn’t get to")).toBeNull();
+
+    update({
+      status: "resolved",
+      winner: { playerId: "p1", name: "Grace" },
+      answer: "Cluedo",
+      unseenClues: ["Round one, clue two", "Round one, clue three"],
+    });
+    expect(screen.getByText("Clues you didn’t get to")).toBeTruthy();
+    expect(screen.getByText("Round one, clue two")).toBeTruthy();
+    expect(screen.getByText("Round one, clue three")).toBeTruthy();
+
+    update({ roundNumber: 2, revealedClues: ["Round two, clue one"] });
+    expect(screen.queryByText("Clues you didn’t get to")).toBeNull();
   });
 });
 

@@ -86,6 +86,7 @@ export const Solved: Story = {
     await canvas.findByRole("heading", { name: "Correct!" });
     await canvas.findByRole("img", { name: ANSWER_INFO.asteroid.image.alt });
     await expect(canvas.getByText("Clues you saw")).toBeVisible();
+    await expect(canvas.getByText("Clues you didn’t get to")).toBeVisible();
   },
 };
 

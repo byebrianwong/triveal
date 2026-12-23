@@ -4,7 +4,8 @@
  * Party-mode server actions. Everything that touches the answer or decides a
  * winner happens here, server-side, with the Supabase service-role key. The
  * client only ever receives sanitized state: clue texts up to the revealed
- * index, scores, and the answer only once a round has resolved.
+ * index, scores, and the answer and remaining clues only once a round has
+ * resolved.
  *
  * Party mode requires Supabase to be configured WITH the service-role key —
  * RLS grants anon only SELECT on the coordination tables, so all writes (and
@@ -59,6 +60,8 @@ export interface PartyRoundDto {
   clueCount: number;
   /** Clue texts revealed so far (0..clueIndex). Future clues are withheld. */
   revealedClues: string[];
+  /** Clues the round never reached. Empty until the round has resolved. */
+  unseenClues: string[];
   category: string;
   status: "revealing" | "resolved";
   winner: { playerId: string; name: string } | null;
@@ -438,6 +441,7 @@ export async function getPartyState(gameId: string, playerId: string): Promise<P
         clueIndex: r.current_clue - 1,
         clueCount: r.clue_count,
         revealedClues: clueTexts.slice(0, r.current_clue),
+        unseenClues: r.state === "resolved" ? clueTexts.slice(r.current_clue) : [],
         category: question.category,
         status: r.state,
         winner: winnerPlayer ? { playerId: winnerPlayer.id, name: winnerPlayer.name } : null,
