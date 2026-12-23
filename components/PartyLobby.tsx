@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { startPartyGame, type PartyStateDto } from "@/app/party-actions";
 import { Drawing } from "./comic/Drawing";
-import { BOX, ComicButton, TextButton } from "./comic/ui";
+import { BOX, SCROLLER, ComicButton, TextButton } from "./comic/ui";
 import { plural } from "./comic/Burst";
 import { EnterHint, useEnterKey } from "./keyboard";
 import { partyCast } from "./partyCast";
@@ -81,7 +81,7 @@ export function PartyLobby({
         </div>
 
         {/* A room holds up to 12 players, and that list doesn't fit a phone screen. */}
-        <div className="scroll-thin flex min-h-0 flex-1 flex-col overflow-y-auto">
+        <div role="region" aria-label="Who’s here" tabIndex={0} className={`${SCROLLER} flex min-h-0 flex-1 flex-col`}>
           <ul
             aria-label="Players"
             className="my-auto grid flex-none grid-cols-3 gap-x-2 gap-y-4 px-4 py-3 lg:grid-cols-6"

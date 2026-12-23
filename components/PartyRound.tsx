@@ -13,7 +13,7 @@ import { AnswerNotes } from "./AnswerNotes";
 import { ClueRecap } from "./ClueRecap";
 import { ClueStrip } from "./comic/ClueStrip";
 import { Drawing } from "./comic/Drawing";
-import { ComicButton, TextButton } from "./comic/ui";
+import { SCROLLER, ComicButton, TextButton } from "./comic/ui";
 import { useAnswerInfo } from "./comic/useAnswerInfo";
 import { EnterHint, focusForTyping, useEnterKey } from "./keyboard";
 import { partyCast } from "./partyCast";
@@ -252,7 +252,7 @@ function RoundView({ state, playerId, onLeave }: PartyRoundProps) {
       {resolved ? (
         // The panel, the picture's credit and the clues are taller than a
         // phone screen, and than many desktop windows, so this part scrolls.
-        <main className="scroll-thin mt-2.5 min-h-0 flex-1 overflow-y-auto">
+        <main aria-label="The answer and the clues" tabIndex={0} className={`${SCROLLER} mt-2.5 min-h-0 flex-1`}>
           <div className="flex flex-col gap-3.5 px-4 pb-3 lg:mx-auto lg:grid lg:max-w-[1344px] lg:grid-cols-2 lg:items-start lg:gap-[22px] lg:px-8">
             <div className="flex min-w-0 flex-col gap-3">
               <PartyReveal

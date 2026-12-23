@@ -8,7 +8,7 @@ import { ClueList } from "./ClueRecap";
 import { plural } from "./comic/Burst";
 import { CLUE_BACKGROUNDS } from "./comic/CluePanel";
 import { Drawing } from "./comic/Drawing";
-import { BOX, ComicButton } from "./comic/ui";
+import { BOX, SCROLLER, ComicButton } from "./comic/ui";
 import { useHistory } from "./historyStore";
 
 /**
@@ -236,7 +236,7 @@ function OneIssue({ entry: e, onBack }: { entry: HistoryEntry; onBack: () => voi
           Back
         </ComicButton>
       </header>
-      <div className="scroll-thin min-h-0 flex-1 overflow-y-auto">
+      <div role="region" aria-label="The clues" tabIndex={0} className={`${SCROLLER} min-h-0 flex-1`}>
         <div className="mx-auto w-full max-w-2xl px-4 pb-6 lg:px-8">
           <p className="mb-2 text-[19px] font-extrabold leading-[1.2]">{outcomeLine(e)}</p>
           <ClueList

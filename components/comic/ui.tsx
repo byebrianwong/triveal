@@ -41,6 +41,13 @@ export function TextButton({
   );
 }
 
+/**
+ * An area that scrolls. Give it `tabIndex={0}` and a label when it may hold no
+ * link or button, because the keyboard can only scroll what it can reach.
+ */
+export const SCROLLER =
+  "scroll-thin overflow-y-auto focus-visible:outline-4 focus-visible:-outline-offset-4 focus-visible:outline-focus";
+
 /** A bordered box, the shape of a comic panel. */
 export const BOX = "rounded-md border-4 border-ink";
 

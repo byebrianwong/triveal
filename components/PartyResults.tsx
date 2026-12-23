@@ -4,7 +4,7 @@ import type { PartyStateDto } from "@/app/party-actions";
 import { SiteLinks } from "./chrome";
 import { plural } from "./comic/Burst";
 import { Drawing } from "./comic/Drawing";
-import { BOX, ComicButton, TextButton } from "./comic/ui";
+import { BOX, SCROLLER, ComicButton, TextButton } from "./comic/ui";
 import { partyCast } from "./partyCast";
 import { PartyShell } from "./PartyShell";
 
@@ -60,7 +60,7 @@ export function PartyResults({
     >
       {/* With a full room of 12 the standings don't fit a phone screen, so
           they scroll. With a few players the panel fills the space. */}
-      <main className="scroll-thin min-h-0 flex-1 overflow-y-auto">
+      <main aria-label="Final scores" tabIndex={0} className={`${SCROLLER} min-h-0 flex-1`}>
         <div className="flex min-h-full flex-col px-4 pt-2.5 pb-3 lg:mx-auto lg:max-w-2xl">
           <section className={`${BOX} dots-sky flex flex-1 flex-col overflow-hidden`}>
             <h2 className="mx-3 mt-3.5 mb-3 text-center text-[38px] font-extrabold leading-[1.1] text-balance [overflow-wrap:anywhere]">
