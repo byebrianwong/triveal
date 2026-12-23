@@ -1,12 +1,8 @@
 import type { RatingValue } from "@/lib/ratings/types";
 
 /**
- * The bad / okay / good symbol. Drawn inline rather than pulled from an icon
- * font because the app ships none, and shared by the rating control and the
- * review page so both speak the same three faces.
- *
- * Not a client component: it's plain markup, so the server-rendered review
- * page can use it too.
+ * The bad / okay / good symbol on the private review page. The game itself
+ * asks with the character's own faces (see RateQuestion).
  */
 export function RatingFace({ kind, size = 24 }: { kind: RatingValue; size?: number }) {
   const mouth =
@@ -34,11 +30,11 @@ export function RatingFace({ kind, size = 24 }: { kind: RatingValue; size?: numb
   );
 }
 
-/** Face colours, shared so a "good" is the same gold everywhere it appears. */
+/** Face colours on the review page. */
 export const RATING_COLOR: Record<RatingValue, string> = {
-  bad: "text-pink-lt",
-  okay: "text-lav-lt",
-  good: "text-gold-lt",
+  bad: "text-wrong",
+  okay: "text-dim",
+  good: "text-correct",
 };
 
 export const RATING_LABEL: Record<RatingValue, string> = {

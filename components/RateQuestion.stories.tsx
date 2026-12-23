@@ -17,7 +17,7 @@ const ROUND: RoundState = {
 const meta = {
   title: "Components/Rate question",
   component: RateQuestion,
-  args: { questionId: "asteroid", mode: "daily", round: ROUND },
+  args: { who: "pig", questionId: "asteroid", mode: "daily", round: ROUND },
   decorators: [
     (Story) => (
       <div className="mx-auto w-full max-w-md">
@@ -45,6 +45,7 @@ export const NotRatedYet: Story = {};
 export const Rated: Story = {
   play: async ({ canvas, userEvent }) => {
     await userEvent.click(canvas.getByRole("button", { name: "Fun" }));
+    await canvas.findByText("The pig has been told.");
     await canvas.findByRole("button", { name: "Add a note" });
     dropFocus();
   },

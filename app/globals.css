@@ -8,46 +8,50 @@
 @custom-variant keyboard-up (&:where([data-keyboard="up"] *));
 
 /*
-  The same, but only when the space left above the keyboard is short: about
-  what an iPhone mini or SE has, where the game header and a clue no longer
-  fit together. Measured against the page frame, which StageFrame makes a
-  container named "stage" and sizes to the visible area.
+  Styles for a short window, e.g. stage-short:hidden: a small phone, or one
+  with the browser's toolbars showing. Measured against the page frame, which
+  StageFrame makes a container named "stage".
 */
-@custom-variant keyboard-up-short {
-  @container stage (height < 24rem) {
-    &:where([data-keyboard="up"] *) {
-      @slot;
-    }
+@custom-variant stage-short {
+  @container stage (height < 41rem) {
+    @slot;
   }
 }
 
 :root {
-  --gold: #e8b94a;
-  --gold-lt: #f6dd9b;
-  --cream: #f3eede;
-  --ink: #221b40;
-  --lav: #9c92cc;
-  --lav-lt: #b3a8e0;
-  --lav-dim: #8a7fbe;
-  --purple-line: #4a3f7d;
-  --pink: #e0567a;
-  --pink-lt: #ff9ecb;
-  /* Background for small white text. White on --pink is only 3.6:1; this is 4.8:1. */
-  --pink-dk: #c93f66;
+  --ink: #16130f;
+  /* Quieter text. 7:1 on white. */
+  --dim: #5b554c;
+  --paper: #ffffff;
+  --tang: #ff7a1a;
+  --sun: #ffe45c;
+  --sky: #9fd8ff;
+  --blush: #ffb0c8;
+  --mint: #c4f2d3;
+  --ash: #e3ddd0;
+  --peach: #ffa76b;
+  /* These three are used for small text, so each is at least 4.5:1 on white. */
+  --wrong: #c4122b;
+  --correct: #1a7a3c;
+  --link: #0f4fae;
+  --focus: #1f6fe5;
 }
 
 @theme inline {
-  --color-gold: var(--gold);
-  --color-gold-lt: var(--gold-lt);
-  --color-cream: var(--cream);
-  --color-lav: var(--lav);
-  --color-lav-lt: var(--lav-lt);
-  --color-lav-dim: var(--lav-dim);
-  --color-purple-line: var(--purple-line);
-  --color-pink: var(--pink);
-  --color-pink-lt: var(--pink-lt);
-  --color-pink-dk: var(--pink-dk);
-  --font-display: var(--font-fredoka);
+  --color-ink: var(--ink);
+  --color-dim: var(--dim);
+  --color-paper: var(--paper);
+  --color-tang: var(--tang);
+  --color-sun: var(--sun);
+  --color-sky: var(--sky);
+  --color-blush: var(--blush);
+  --color-mint: var(--mint);
+  --color-ash: var(--ash);
+  --color-wrong: var(--wrong);
+  --color-correct: var(--correct);
+  --color-link: var(--link);
+  --color-focus: var(--focus);
+  --font-comic: var(--font-shantell), "Comic Sans MS", cursive;
 }
 
 html,
@@ -56,139 +60,140 @@ body {
 }
 
 body {
-  background: #14102a;
-  color: var(--cream);
-  font-family: var(--font-fredoka), system-ui, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-shantell), "Comic Sans MS", cursive;
+  font-weight: 500;
 }
 
-/* The starlit stage: full-height gradient column. */
 .stage {
-  background: linear-gradient(180deg, #1d2c63 0%, #20254f 55%, #221b40 100%);
+  background: var(--paper);
 }
 
-.spotlight {
-  background: radial-gradient(ellipse at center, rgba(255, 240, 200, 0.15), transparent 70%);
+/*
+  Panel backgrounds. The dots are a strip that repeats across and fades out
+  going up, so one small file covers a panel of any width.
+*/
+.dots-sky {
+  background: var(--sky) url("/cast/dots-blue.svg") repeat-x 0 100%;
+}
+.dots-blush {
+  background: var(--blush) url("/cast/dots-pink.svg") repeat-x 0 100%;
+}
+.dots-sun {
+  background: var(--sun) url("/cast/dots-yellow.svg") repeat-x 0 100%;
+}
+.dots-mint {
+  background: var(--mint) url("/cast/dots-green.svg") repeat-x 0 100%;
+}
+.dots-ash {
+  background: var(--ash) url("/cast/dots-grey.svg") repeat-x 0 100%;
+}
+.rays {
+  background: var(--peach) url("/cast/rays.svg") no-repeat 50% 40% / cover;
 }
 
-.medallion {
-  border: 3px solid var(--gold-lt);
-  background: radial-gradient(circle at 38% 30%, #fdeebd, #ecc45f 46%, #c8993a 100%);
-  box-shadow:
-    0 0 26px rgba(232, 185, 74, 0.42),
-    inset 0 -6px 10px rgba(132, 94, 26, 0.45),
-    inset 0 4px 8px rgba(255, 255, 255, 0.55);
-  color: #3a2c0a;
-  transition: transform 0.25s ease;
-}
-
-.medallion-shine {
-  position: absolute;
-  top: 9px;
-  left: 17px;
-  width: 21px;
-  height: 11px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.55);
-  transform: rotate(-20deg);
-}
-
-/* The medallion is 1.4× larger on desktop (lg), so its highlight scales too. */
-@media (width >= 64rem) {
-  .medallion-shine {
-    top: 13px;
-    left: 24px;
-    width: 29px;
-    height: 15px;
+/* Every control: a thick ring when reached by keyboard, a squeeze when pressed. */
+@utility press {
+  cursor: pointer;
+  transition: transform 0.12s ease;
+  &:focus-visible {
+    outline: 4px solid var(--focus);
+    outline-offset: 2px;
+  }
+  &:active:not(:disabled) {
+    transform: scale(0.96);
+  }
+  &:disabled {
+    cursor: default;
   }
 }
 
-.btn-gold {
-  background: linear-gradient(180deg, #f6dd9b, #e8b94a);
-  color: #27306a;
-  box-shadow: 0 5px 14px rgba(232, 185, 74, 0.32);
-  transition: transform 0.12s ease, filter 0.12s ease;
-}
-.btn-gold:hover { filter: brightness(1.05); }
-.btn-gold:active { transform: scale(0.98); }
-.btn-gold:disabled { filter: grayscale(0.5) brightness(0.8); box-shadow: none; }
-
-.pill-gold {
-  background: linear-gradient(180deg, #f6dd9b, #e8b94a);
-  color: #1f2350;
-}
-
-.bulb-on {
-  background: radial-gradient(circle at 38% 32%, #fdeebd, #e8b94a 70%);
-  border-color: var(--gold-lt);
-  box-shadow: 0 0 9px rgba(232, 185, 74, 0.7);
+/* The same on the orange footer, where the blue ring is hard to see. */
+@utility press-on-tang {
+  cursor: pointer;
+  transition: transform 0.12s ease;
+  &:focus-visible {
+    outline: 4px solid var(--paper);
+    outline-offset: 0;
+    box-shadow: 0 0 0 7px var(--ink);
+  }
+  &:active:not(:disabled) {
+    transform: scale(0.96);
+  }
+  &:disabled {
+    cursor: default;
+  }
 }
 
-.clue-live {
-  background: rgba(58, 46, 110, 0.72);
-  border: 1px solid var(--gold);
-  box-shadow: 0 0 0 3px rgba(232, 185, 74, 0.1);
+.field {
+  background: var(--paper);
+  border: 4px solid var(--ink);
+  color: var(--ink);
+  caret-color: var(--ink);
 }
-
-.clue-past {
-  background: rgba(36, 31, 77, 0.5);
-  border: 1px solid #362f63;
+.field::placeholder {
+  color: var(--dim);
+  opacity: 1;
 }
-
-.field-dark {
-  background: #181433;
-  border: 1px solid var(--purple-line);
-  color: var(--cream);
-  caret-color: var(--gold);
+.field:focus-visible {
+  outline: 4px solid var(--paper);
+  outline-offset: 0;
 }
-.field-dark::placeholder { color: var(--lav-dim); }
-.field-dark:focus {
-  outline: none;
-  border-color: var(--gold);
-  box-shadow: 0 0 0 3px rgba(232, 185, 74, 0.18);
-}
-
-.toast-miss {
-  background: rgba(255, 120, 140, 0.13);
-  border: 1px solid #864056;
-  color: #ffc2cf;
+/* On a white or pale background the white ring would not show. */
+.field-on-pale:focus-visible {
+  outline-color: var(--focus);
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .clue-enter {
-    animation: clue-in 0.45s ease both;
+  .anim-in {
+    animation: panel-in 0.4s ease-out;
   }
-  .medallion-tick {
-    animation: med-pop 0.35s ease;
+  .anim-pop {
+    animation: pop 0.5s ease-out;
   }
-  .twinkle {
-    animation: twinkle 2.6s ease-in-out infinite;
+  .anim-calm {
+    animation: calm 1.6s ease-in-out infinite alternate;
+  }
+  /* Shakes for about five seconds, then stands still. */
+  .anim-loud {
+    animation: loud 0.45s linear 11;
+  }
+  .anim-won {
+    animation: won 0.9s ease-in-out infinite alternate;
   }
 }
 
-@keyframes clue-in {
-  from { opacity: 0; transform: translateY(14px); }
-  to { opacity: 1; transform: translateY(0); }
+@keyframes panel-in {
+  from { transform: translateX(60px) rotate(3deg); opacity: 0; }
+  to { transform: none; opacity: 1; }
 }
 
-@keyframes med-pop {
-  0% { transform: scale(1); }
-  40% { transform: scale(1.12); }
-  100% { transform: scale(1); }
+@keyframes pop {
+  from { transform: scale(0.3) rotate(-25deg); }
+  70% { transform: scale(1.12) rotate(4deg); }
+  to { transform: none; }
 }
 
-@keyframes twinkle {
-  0%, 100% { opacity: 0.35; }
-  50% { opacity: 1; }
+@keyframes calm {
+  from { transform: scale(1, 1); }
+  to { transform: scale(1.012, 0.985); }
+}
+
+@keyframes loud {
+  0%, 100% { transform: rotate(0); }
+  25% { transform: rotate(-1.8deg); }
+  75% { transform: rotate(1.8deg); }
+}
+
+@keyframes won {
+  from { transform: translateY(0) rotate(-0.8deg); }
+  to { transform: translateY(-7px) rotate(0.8deg); }
 }
 
 .scroll-thin {
   scrollbar-width: thin;
-  scrollbar-color: var(--purple-line) transparent;
-}
-.scroll-thin::-webkit-scrollbar { width: 6px; }
-.scroll-thin::-webkit-scrollbar-thumb {
-  background: var(--purple-line);
-  border-radius: 6px;
+  scrollbar-color: var(--ink) transparent;
 }
 
 .sr-only-live {

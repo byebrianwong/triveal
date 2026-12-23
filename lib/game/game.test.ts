@@ -4,7 +4,7 @@ import { containsAnswerName, fuzzyTolerance, levenshtein, matchGuess, normalizeA
 import { giveUp, initialRoundState, revealNextClue, submitGuess } from "./roundState";
 import { dailyQuestionIndex, hashString, localDateString } from "./daily";
 import { applyResult, initialStats } from "./stats";
-import { buildShareGlyphs, buildShareText } from "./shareCard";
+import { buildShareGlyphs, buildShareText, shareChallenge, sharePanels } from "./shareCard";
 import { SEED_QUESTIONS } from "@/lib/questions/seed";
 import { EXTRA_QUESTIONS } from "@/lib/questions/extraBank";
 import { loadPrivateBank } from "@/lib/questions/privateBank";
@@ -217,6 +217,19 @@ describe("share card", () => {
     expect(text).toContain("Triveal No. 142");
     expect(text).toContain("7 pts");
     expect(text.toLowerCase()).not.toContain("venus");
+  });
+
+  it("gives the picture a panel per clue, without the guesses", () => {
+    const miss = submitGuess(initialRoundState(), venus, "Mercury").state;
+    const won = submitGuess(revealNextClue(miss, 4), venus, "Venus").state;
+    expect(sharePanels(won, 4)).toEqual(["missed", "read", "won", "unopened"]);
+    expect(shareChallenge(won, "goose")).toBe("Got it on clue 3. Can you beat the goose?");
+  });
+
+  it("ends the picture of a lost round on the losing panel, wherever they gave up", () => {
+    const lost = giveUp(submitGuess(initialRoundState(), venus, "Mercury").state);
+    expect(sharePanels(lost, 4)).toEqual(["missed", "read", "unopened", "lost"]);
+    expect(shareChallenge(lost, "pig")).toBe("The pig won today. Your turn.");
   });
 });
 

@@ -27,7 +27,7 @@ every new clue, so you can start typing straight away.
 
 | Screen | Key | Action |
 |---|---|---|
-| Question | Enter | Lock in your guess |
+| Question | Enter | Guess |
 | Question | Tab to *Next clue* or *Give up*, then Enter | Skip a clue, or give up |
 | Daily result | Enter | Practice more questions |
 | Practice result | Enter | Next question |
@@ -318,8 +318,13 @@ set null` (it blocked deleting an individual player who had won a round).
 ```
 app/                 Next.js App Router; server actions keep answers server-side.
                      app/ratings is the private question-review page.
-components/          DailyGame, ClueStack, ClueRecap, Medallion, StarHost, ResultPanel,
-                     AnswerInfo, RateQuestion
+components/          the screens: DailyGame, PracticeGame, Party*, ResultScreen,
+                     HistorySheet, ShareComic, RateQuestion
+components/comic/    the comic itself: clue panels, the result picture, buttons, and
+                     the share picture drawn on a canvas
+lib/cast/            the seven characters: their lines, where each drawing's mouth and
+                     hands are, and the rule for who hosts
+public/cast/         the characters' drawings (SVG)
 lib/game/            pure game logic (no React/Supabase) — scoring, matching,
                      round state, streaks, share card. Portable to RN later.
 lib/questions/       public samples + gitignored private bank + data source
@@ -359,11 +364,21 @@ database, no network and no `.env`.
 
 ## Design
 
-"Starlit stage" — cosmic game-show: dusk gradient, gold prize medallion
-(shows the current clue's value; a pink badge tracks the wrong-guess
-penalty), lit-bulb clue ladder, star host placeholder mascot with
-per-beat expressions. Clues stack into a scrollable history carrying your
-wrong guesses; the answer box never leaves the screen.
+Each question is a four-panel comic. A character says the clues, one per
+panel, and gets less patient with each. The points on offer are in a
+starburst. A wrong guess is crossed out on the character's sign. After a
+solve, the character holds up the answer's picture.
+
+There are seven characters: goose, toaster, snowman, squirrel, pig, sheep and
+reindeer. One hosts a whole visit. After an hour without a move, the next
+question brings a different one, picked at random. A finished daily keeps the
+character it was played with. In party mode everyone sees the same host, and
+each player gets a different face.
+
+On a phone one panel shows at a time, with small ones above it for going back
+to earlier clues. On a desktop all four are side by side. The daily can be
+shared as a picture. It shows how the round went, but not the answer, the
+clues or the guesses.
 
 ## Status
 

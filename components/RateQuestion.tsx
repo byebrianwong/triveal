@@ -2,6 +2,7 @@
 
 import { useId, useRef, useState } from "react";
 import { commentOnRating, rateQuestion } from "@/app/actions";
+import { drawing, type CastId } from "@/lib/cast/cast";
 import type { RoundState } from "@/lib/game/roundState";
 import {
   DIFFICULTY_TAGS,
@@ -15,11 +16,14 @@ import {
   type RatingTags,
 } from "@/lib/ratings/tags";
 import { MAX_COMMENT_LENGTH, RATING_VALUES, type RatingMode, type RatingValue } from "@/lib/ratings/types";
-import { RATING_COLOR, RATING_LABEL, RatingFace } from "./RatingFace";
+import { RATING_LABEL } from "./RatingFace";
+import { Drawing } from "./comic/Drawing";
+import { BOX, ComicButton } from "./comic/ui";
 
 /**
  * Two questions under a finished round: was it fun, and how hard was it? They
  * are separate because an easy question can be fun and a hard one can be dull.
+ * The character's three faces answer the first.
  *
  * One tap on a face is a complete rating. The difficulty question appears after
  * it, along with quick options ("Boring clue", "Wrong fact"). The player can
@@ -78,17 +82,24 @@ const FUN_QUESTION = "Was it fun?";
 const DIFFICULTY_QUESTION = "How hard was it?";
 const OPTIONS_PROMPT = "Anything else? Pick any that fit.";
 
-const CHIP =
-  "min-h-[34px] rounded-full border px-3 py-1 text-[12.5px] transition-colors lg:text-[14px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold";
-const QUESTION = "text-[12.5px] text-lav-lt lg:text-[14px]";
-const CHIP_ON = "border-gold-lt bg-gold/20 text-gold-lt";
-const CHIP_OFF = "border-purple-line text-lav-lt hover:border-lav hover:text-cream";
+/** The character's face for each rating, and the word under it. */
+const FACE = {
+  bad: ["f0", "Not fun"],
+  okay: ["f1", "Okay"],
+  good: ["f2", "Fun"],
+} as const satisfies Record<RatingValue, readonly [string, string]>;
+
+const CHIP = "press min-h-[38px] rounded-lg border-[3px] border-ink px-2.5 text-[15px] font-bold leading-[1.1]";
+const chipTone = (on: boolean) => (on ? "bg-tang" : "bg-paper");
+const PROMPT = "text-center text-[15.5px] font-bold leading-[1.25]";
 
 export function RateQuestion({
+  who,
   questionId,
   mode,
   round,
 }: {
+  who: CastId;
   questionId: string;
   mode: RatingMode;
   /** The finished round. How it went is stored alongside the rating. */
@@ -198,42 +209,41 @@ export function RateQuestion({
   const askAbout = cluesSeen > 1 ? offered.filter((t) => tags[t] && TAG_INFO[t].askClue) : [];
 
   return (
-    <div className="mt-4 w-full rounded-2xl border border-purple-line/70 px-3 py-2.5 lg:py-3">
-      <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
-        <span className={QUESTION}>{FUN_QUESTION}</span>
-        <div className="flex gap-1" role="group" aria-label={FUN_QUESTION}>
-          {RATING_VALUES.map((value) => {
-            const on = choice === value;
-            return (
-              <button
-                key={value}
-                type="button"
-                onClick={() => pick(value)}
-                aria-label={RATING_LABEL[value]}
-                aria-pressed={on}
-                className={`rounded-full p-1.5 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold ${
-                  on ? `${RATING_COLOR[value]} bg-[#3a3168]/70` : "text-lav-dim hover:text-cream"
-                }`}
-              >
-                <RatingFace kind={value} />
-              </button>
-            );
-          })}
-        </div>
+    <section className={`${BOX} dots-sun px-3 pt-3 pb-3.5`}>
+      <h3 className="text-center text-[19px] font-extrabold leading-[1.2]">
+        {choice ? `The ${who} has been told.` : FUN_QUESTION}
+      </h3>
+      <div className="mt-2 flex justify-center gap-3.5" role="group" aria-label={FUN_QUESTION}>
+        {RATING_VALUES.map((value) => {
+          const [face, word] = FACE[value];
+          return (
+            <button
+              key={value}
+              type="button"
+              onClick={() => pick(value)}
+              aria-label={RATING_LABEL[value]}
+              aria-pressed={choice === value}
+              className={`press h-24 w-[88px] overflow-hidden rounded-lg border-4 border-ink ${chipTone(choice === value)}`}
+            >
+              <Drawing src={drawing(who, face)} className="mx-auto mt-1 block h-[58px] w-[58px]" />
+              <span className="block text-[16px] font-extrabold leading-[1.3]">{word}</span>
+            </button>
+          );
+        })}
       </div>
 
       {choice && (
-        <div className="mt-1.5 flex flex-col items-center gap-2.5 pb-1">
-          <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5">
-            <span className={QUESTION}>{DIFFICULTY_QUESTION}</span>
-            <div className="flex gap-1.5" role="group" aria-label={DIFFICULTY_QUESTION}>
+        <div className="mt-3 flex flex-col items-center gap-2.5">
+          <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2">
+            <span className={PROMPT}>{DIFFICULTY_QUESTION}</span>
+            <div className="flex gap-2" role="group" aria-label={DIFFICULTY_QUESTION}>
               {DIFFICULTY_TAGS.map((tag) => (
                 <button
                   key={tag}
                   type="button"
                   onClick={() => changeTags(toggleTag(tags, tag, cluesSeen))}
                   aria-pressed={Boolean(tags[tag])}
-                  className={`${CHIP} ${tags[tag] ? CHIP_ON : CHIP_OFF}`}
+                  className={`${CHIP} ${chipTone(Boolean(tags[tag]))}`}
                 >
                   {TAG_INFO[tag].label}
                 </button>
@@ -241,9 +251,9 @@ export function RateQuestion({
             </div>
           </div>
 
-          <p className={`mt-1 ${QUESTION}`}>{OPTIONS_PROMPT}</p>
+          <p className={`mt-1 ${PROMPT}`}>{OPTIONS_PROMPT}</p>
           <div
-            className="flex flex-wrap justify-center gap-1.5"
+            className="flex flex-wrap justify-center gap-2"
             role="group"
             aria-label={OPTIONS_PROMPT}
           >
@@ -253,7 +263,7 @@ export function RateQuestion({
                 type="button"
                 onClick={() => changeTags(toggleTag(tags, tag, cluesSeen))}
                 aria-pressed={Boolean(tags[tag])}
-                className={`${CHIP} ${tags[tag] ? CHIP_ON : CHIP_OFF}`}
+                className={`${CHIP} ${chipTone(Boolean(tags[tag]))}`}
               >
                 {TAG_INFO[tag].label}
               </button>
@@ -265,7 +275,7 @@ export function RateQuestion({
               <button
                 type="button"
                 onClick={() => setNoteOpen(true)}
-                className={`${CHIP} border-dashed ${CHIP_OFF}`}
+                className={`${CHIP} border-dashed bg-paper`}
               >
                 Add a note
               </button>
@@ -282,15 +292,16 @@ export function RateQuestion({
             />
           ))}
 
-          {noteSaved && <span className="text-[11.5px] text-lav-dim lg:text-[14px]">Note saved</span>}
+          {noteSaved && <span className="text-[14.5px] font-bold">Note saved</span>}
         </div>
       )}
 
       {noteOpen && (
-        <div className="mt-2 flex items-start gap-2">
+        <div className="mt-3 flex items-stretch gap-2">
           <label htmlFor={noteId} className="sr-only-live">
             Anything to add about this question?
           </label>
+          {/* 16px or more, so iPhones don't zoom in on the field. */}
           <textarea
             id={noteId}
             value={note}
@@ -299,25 +310,18 @@ export function RateQuestion({
             maxLength={MAX_COMMENT_LENGTH}
             placeholder="Optional: anything else we should know?"
             autoFocus
-            className="field-dark min-h-[38px] flex-1 rounded-xl px-2.5 py-1.5 text-[12.5px] lg:text-[14.5px]"
+            className="field field-on-pale min-w-0 flex-1 rounded-lg px-2.5 py-1.5 text-[16px] font-medium leading-[1.3]"
           />
-          <button
-            type="button"
-            onClick={sendNote}
-            disabled={sendingNote || !ratingId || !note.trim()}
-            className="btn-gold rounded-xl px-3 py-1.5 text-[12.5px] font-semibold lg:text-[14.5px]"
-          >
+          <ComicButton onClick={sendNote} disabled={sendingNote || !ratingId || !note.trim()}>
             Send
-          </button>
+          </ComicButton>
         </div>
       )}
 
       {failed && (
-        <p className="mt-1.5 text-center text-[11px] text-lav-dim lg:text-[13px]">
-          Couldn&rsquo;t save that just now.
-        </p>
+        <p className="mt-2 text-center text-[14px] font-bold">Couldn&rsquo;t save that just now.</p>
       )}
-    </div>
+    </section>
   );
 }
 
@@ -336,7 +340,7 @@ function CluePicker({
   const question = TAG_INFO[tag].askClue;
   return (
     <div className="flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1.5">
-      <span className={QUESTION}>{question}</span>
+      <span className="text-[15px] font-bold">{question}</span>
       <div className="flex gap-1.5" role="group" aria-label={question}>
         {Array.from({ length: cluesSeen }, (_, i) => i + 1).map((clue) => {
           const on = picked.includes(clue);
@@ -347,9 +351,7 @@ function CluePicker({
               onClick={() => onToggle(clue)}
               aria-label={`Clue ${clue}`}
               aria-pressed={on}
-              className={`h-[34px] w-[34px] rounded-full border text-[13px] font-semibold tabular-nums transition-colors lg:text-[14px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold ${
-                on ? CHIP_ON : CHIP_OFF
-              }`}
+              className={`${CHIP} min-w-[38px] tabular-nums ${chipTone(on)}`}
             >
               {clue}
             </button>

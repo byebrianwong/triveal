@@ -6,7 +6,12 @@ import { ClueRecap } from "./ClueRecap";
 const meta = {
   title: "Components/Clue recap",
   component: ClueRecap,
-  args: { clues: DAILY_PUZZLE.clues, lastClueIndex: 3, wrongGuesses: ROUND_LOST.wrongGuesses },
+  args: {
+    who: "sheep",
+    clues: DAILY_PUZZLE.clues,
+    lastClueIndex: 3,
+    wrongGuesses: ROUND_LOST.wrongGuesses,
+  },
   decorators: [
     (Story) => (
       <div className="mx-auto w-full max-w-md">
@@ -23,7 +28,7 @@ export const EveryClue: Story = {};
 
 /** Solved on clue 2: the other two clues follow under their own heading. */
 export const SolvedEarly: Story = {
-  args: { lastClueIndex: 1, wrongGuesses: ROUND_WON.wrongGuesses, showUnseen: true },
+  args: { lastClueIndex: 1, solvedClueIndex: 1, wrongGuesses: ROUND_WON.wrongGuesses, showUnseen: true },
 };
 
 /** Gave up on clue 2: unseen clues stay hidden, and the heading says "2 of 4". */

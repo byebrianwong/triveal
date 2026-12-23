@@ -2,8 +2,12 @@
 
 import { useState } from "react";
 import { startPartyGame, type PartyStateDto } from "@/app/party-actions";
-import { ScrollScreen } from "./chrome";
+import { Drawing } from "./comic/Drawing";
+import { BOX, SCROLLER, ComicButton, TextButton } from "./comic/ui";
+import { plural } from "./comic/Burst";
 import { EnterHint, useEnterKey } from "./keyboard";
+import { partyCast } from "./partyCast";
+import { PartyError, PartyShell } from "./PartyShell";
 
 /** Waiting room: room code to share, player list, host start button. */
 export function PartyLobby({
@@ -32,63 +36,76 @@ export function PartyLobby({
   const canStart = state.youAreHost && !busy && state.players.length >= 1;
   useEnterKey(start, canStart);
 
+  const { faceOf } = partyCast(state);
+
   return (
-    // A room holds up to 12 players, and that list doesn't fit a phone screen.
-    <ScrollScreen className="flex max-w-sm flex-col gap-6 px-6 py-8">
-      <div className="text-center">
-        <p className="text-sm text-lav">Room code</p>
-        <p className="text-4xl font-bold tracking-[0.4em] text-gold">{state.roomCode}</p>
-        <p className="mt-1 text-xs text-lav-dim">Share it so friends can join.</p>
-      </div>
-
-      <div className="flex flex-col gap-2">
-        <p className="text-sm font-semibold text-lav">
-          Players ({state.players.length})
-        </p>
-        <ul className="flex flex-col gap-2">
-          {state.players.map((p) => (
-            <li
-              key={p.id}
-              className="flex items-center justify-between rounded-lg bg-[#241f4d]/60 px-3 py-2 text-cream"
+    <PartyShell
+      title="Party"
+      aside={plural(state.players.length, "player")}
+      footer={
+        <>
+          {error && <PartyError>{error}</PartyError>}
+          {state.youAreHost ? (
+            <ComicButton
+              onTang
+              disabled={!canStart}
+              onClick={start}
+              aria-keyshortcuts="Enter"
+              className="min-h-[58px] text-[19px]"
             >
-              <span>
-                {p.name}
-                {p.id === playerId && <span className="text-lav-dim"> (you)</span>}
-              </span>
-              {p.isHost && <span className="pill-gold rounded-full px-2 py-0.5 text-xs">Host</span>}
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      {error && (
-        <p className="toast-miss rounded-lg px-3 py-2 text-sm" role="alert">
-          {error}
-        </p>
-      )}
-
-      {state.youAreHost ? (
-        <button
-          type="button"
-          className="btn-gold rounded-full py-3 text-base font-bold disabled:cursor-not-allowed"
-          disabled={!canStart}
-          onClick={start}
-          aria-keyshortcuts="Enter"
-        >
-          {busy ? "Starting…" : (
-            <>
-              Start game ({state.totalRounds} rounds)
-              <EnterHint />
-            </>
+              {busy ? (
+                "Starting…"
+              ) : (
+                <>
+                  Start game, {plural(state.totalRounds, "round")}
+                  <EnterHint />
+                </>
+              )}
+            </ComicButton>
+          ) : (
+            <p className="py-2 text-center text-[17px] font-bold">Waiting for the host to start…</p>
           )}
-        </button>
-      ) : (
-        <p className="text-center text-sm text-lav">Waiting for the host to start…</p>
-      )}
+          <TextButton onTang onClick={onLeave} className="self-center">
+            Leave room
+          </TextButton>
+        </>
+      }
+    >
+      <main className="flex min-h-0 flex-1 flex-col lg:mx-auto lg:w-full lg:max-w-3xl">
+        <div className={`${BOX} dots-sun mx-4 mt-2.5 flex-none px-3 pt-2.5 pb-3 text-center`}>
+          <p className="text-[16px] font-bold">Room code</p>
+          <p className="indent-[6px] text-[72px] font-extrabold leading-none tracking-[6px] stage-short:text-[52px]">
+            {state.roomCode}
+          </p>
+          <p className="mt-1 text-[15px] font-bold">Friends type this in to join.</p>
+        </div>
 
-      <button type="button" className="text-center text-sm text-lav underline" onClick={onLeave}>
-        Leave room
-      </button>
-    </ScrollScreen>
+        {/* A room holds up to 12 players, and that list doesn't fit a phone screen. */}
+        <div role="region" aria-label="Who’s here" tabIndex={0} className={`${SCROLLER} flex min-h-0 flex-1 flex-col`}>
+          <ul
+            aria-label="Players"
+            className="my-auto grid flex-none grid-cols-3 gap-x-2 gap-y-4 px-4 py-3 lg:grid-cols-6"
+          >
+            {state.players.map((p) => (
+              <li key={p.id} className="flex flex-col text-center">
+                <Drawing src={faceOf(p.id)} className="mx-auto mb-0.5 block h-[108px] w-[108px] stage-short:h-20 stage-short:w-20" />
+                <div
+                  className={`${BOX} flex-1 px-1 pt-1 pb-1.5 text-[17px] font-extrabold leading-[1.15] [overflow-wrap:anywhere] ${
+                    p.id === playerId ? "bg-sun" : "bg-paper"
+                  }`}
+                >
+                  {p.name}
+                  {(p.id === playerId || p.isHost) && (
+                    <span className="block text-[14px] font-bold">
+                      {[p.id === playerId && "you", p.isHost && "host"].filter(Boolean).join(", ")}
+                    </span>
+                  )}
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </main>
+    </PartyShell>
   );
 }

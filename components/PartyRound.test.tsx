@@ -33,8 +33,8 @@ const guessAction = vi.mocked(submitPartyGuess);
 const WON: PartyGuessResult = { accepted: true, correct: true, wonRound: true, tooLate: false };
 const MISSED: PartyGuessResult = { accepted: true, correct: false, wonRound: false, tooLate: false };
 
-const WIN_BANNER = "🎉 You got it!";
-const LOCKOUT = "Not it — locked out until the next clue.";
+const WIN_BANNER = "You got it!";
+const LOCKOUT = "Wrong. You’re locked out until the next clue.";
 
 function partyState(round: Partial<PartyRoundDto> = {}): PartyStateDto {
   const roundNumber = round.roundNumber ?? 1;

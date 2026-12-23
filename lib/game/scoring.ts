@@ -20,7 +20,7 @@ export function scoreForSolve(clueIndex: number, wrongGuessCount: number): numbe
   return Math.max(0, clueValue(clueIndex) - wrongGuessCount * WRONG_GUESS_PENALTY);
 }
 
-/** What a solve is worth right now — shown under the medallion. */
+/** What a solve is worth right now — shown in the starburst. */
 export function currentNetValue(clueIndex: number, wrongGuessCount: number): number {
   return scoreForSolve(clueIndex, wrongGuessCount);
 }

@@ -8,7 +8,7 @@ import { StageFrame } from "./StageFrame";
 const meta = {
   title: "Screens/Practice",
   component: PracticeGame,
-  args: { onExit: fn() },
+  args: { onExit: fn(), onEnterParty: fn(), onOpenHistory: fn() },
   parameters: { screen: true },
   decorators: [
     (Story) => (
@@ -25,7 +25,7 @@ type Story = StoryObj<typeof meta>;
 export const FirstClue: Story = {
   play: async ({ canvas }) => {
     await canvas.findByText(PRACTICE_PUZZLE.clues[0]);
-    await expect(canvas.getByText("← Back to today's daily")).toBeVisible();
+    await expect(canvas.getByRole("button", { name: "Today’s comic" })).toBeVisible();
     // The answer box takes focus just after the clue appears; wait for it so
     // every snapshot shows the same focus ring.
     const box = canvas.getByRole("textbox", { name: "Your answer" });
@@ -33,21 +33,21 @@ export const FirstClue: Story = {
   },
 };
 
-/** Solved on the first clue: 10 points banked in the score chip. */
+/** Solved on the first clue: 10 points banked for the session. */
 export const Solved: Story = {
   play: async ({ canvas, userEvent }) => {
     const box = await canvas.findByRole("textbox", { name: "Your answer" });
     await userEvent.type(box, "Octopus{Enter}");
-    await canvas.findByRole("heading", { name: "Correct!" });
+    await canvas.findByRole("heading", { name: /Octopus!/ });
     await canvas.findByRole("img", { name: ANSWER_INFO.octopus.image.alt });
-    await expect(canvas.getByLabelText("10 points this session")).toBeVisible();
+    await expect(canvas.getByText("10 points, 1 of 1 solved")).toBeVisible();
   },
 };
 
 export const GaveUp: Story = {
   play: async ({ canvas, userEvent }) => {
     await userEvent.click(await canvas.findByRole("button", { name: "Give up" }));
-    await canvas.findByRole("heading", { name: "Out of clues" });
+    await canvas.findByRole("heading", { name: "Octopus." });
     await canvas.findByRole("img", { name: ANSWER_INFO.octopus.image.alt });
   },
 };
