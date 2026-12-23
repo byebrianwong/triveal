@@ -1,5 +1,11 @@
 /**
- * The quick options a player can pick after rating a question.
+ * What a player can add after picking a face: how hard the question felt, and
+ * any quick options that fit.
+ *
+ * Fun and difficulty are asked separately because they are separate. An easy
+ * question can be fun, and a hard one can be dull. The difficulty answers use
+ * the same words as a question's own `difficulty` label, so the two can be
+ * compared.
  *
  * Each option is here because it leads to a specific edit, which `fix` spells
  * out for the review page. Before adding one, check that you would do something
@@ -8,21 +14,24 @@
  * Pure data and helpers: no React, no Supabase.
  */
 
+import type { Difficulty } from "@/lib/game/types";
 import type { RatingValue } from "./types";
 
+/** The answers to "How hard was it?". A rating has one of these at most. */
+export const DIFFICULTY_TAGS = ["easy", "medium", "hard"] as const satisfies readonly Difficulty[];
+
 export const RATING_TAG_KEYS = [
-  "too-easy",
-  "too-hard",
+  ...DIFFICULTY_TAGS,
   "dull-clue",
   "similar-clues",
   "confusing",
-  "wrong-fact",
   "obscure-answer",
-  "answer-rejected",
   "great-clue",
   "learned-something",
-  "right-difficulty",
   "fun-topic",
+  // Offered with every face, so they come last: praise leads after a good face.
+  "wrong-fact",
+  "answer-rejected",
 ] as const;
 export type RatingTag = (typeof RATING_TAG_KEYS)[number];
 
@@ -36,29 +45,39 @@ export type RatingTags = Partial<Record<RatingTag, number[]>>;
 export interface TagInfo {
   /** Button text. */
   label: string;
-  /** "problem" options go with the bad and okay faces, "praise" with good. */
-  kind: "problem" | "praise";
+  /**
+   * "problem" options go with the bad and okay faces, "praise" with good.
+   * "difficulty" goes with every face and is asked as its own question.
+   */
+  kind: "problem" | "praise" | "difficulty";
+  /** A problem that a player can report even on a question they enjoyed. */
+  anyFace?: true;
   /** Follow-up question, for options that are about particular clues. */
   askClue?: string;
   /** What to do about it. Shown on the review page. */
   fix: string;
-  /** An option that contradicts this one. Picking either drops the other. */
-  opposite?: RatingTag;
+  /** Shown instead of `fix` when everyone who picked this gave a good face. */
+  ifLiked?: string;
 }
 
 export const TAG_INFO: Record<RatingTag, TagInfo> = {
-  "too-easy": {
-    label: "Too easy",
-    kind: "problem",
-    askClue: "Which clue gave it away?",
-    fix: "Swap the clue that gave it away for a lesser-known fact.",
-    opposite: "too-hard",
+  easy: {
+    label: "Easy",
+    kind: "difficulty",
+    fix: "Swap the clue they solved on for a lesser-known fact.",
+    ifLiked: "Keep it. It works as a warm-up.",
   },
-  "too-hard": {
-    label: "Too hard",
-    kind: "problem",
-    fix: "Make clues 3 and 4 point more clearly at the answer.",
-    opposite: "too-easy",
+  medium: {
+    label: "Medium",
+    kind: "difficulty",
+    fix: "The difficulty is right, so look for more surprising facts.",
+    ifLiked: "Keep it, and write more like it.",
+  },
+  hard: {
+    label: "Hard",
+    kind: "difficulty",
+    fix: "Make clues 3 and 4 point more clearly at the answer, or retire the question.",
+    ifLiked: "Keep it.",
   },
   "dull-clue": {
     label: "Boring clue",
@@ -81,6 +100,7 @@ export const TAG_INFO: Record<RatingTag, TagInfo> = {
   "wrong-fact": {
     label: "Wrong fact",
     kind: "problem",
+    anyFace: true,
     askClue: "Which clue is wrong?",
     fix: "Check the clue against a source, then correct or replace it.",
   },
@@ -92,6 +112,7 @@ export const TAG_INFO: Record<RatingTag, TagInfo> = {
   "answer-rejected": {
     label: "My answer should count",
     kind: "problem",
+    anyFace: true,
     fix: "If one of these guesses is right, add it as an alias.",
   },
   "great-clue": {
@@ -106,17 +127,22 @@ export const TAG_INFO: Record<RatingTag, TagInfo> = {
     askClue: "Which clue taught you something?",
     fix: "Keep this fact if you edit the question.",
   },
-  "right-difficulty": {
-    label: "Just hard enough",
-    kind: "praise",
-    fix: "Leave the difficulty alone.",
-  },
   "fun-topic": {
     label: "Fun topic",
     kind: "praise",
     fix: "Write more questions like this one.",
   },
 };
+
+/**
+ * Options that have since been renamed. Stored ratings, and ratings remembered
+ * in a player's browser, may still use the old names.
+ */
+const RENAMED = new Map<string, RatingTag>([
+  ["too-easy", "easy"],
+  ["right-difficulty", "medium"],
+  ["too-hard", "hard"],
+]);
 
 /** Upper bound on a clue number from the browser. Questions have 4 clues today. */
 const MAX_CLUE_NUMBER = 10;
@@ -129,21 +155,28 @@ export function isRatingTag(value: unknown): value is RatingTag {
   return typeof value === "string" && (RATING_TAG_KEYS as readonly string[]).includes(value);
 }
 
-function kindFor(rating: RatingValue): TagInfo["kind"] {
-  return rating === "good" ? "praise" : "problem";
+function isDifficultyTag(tag: RatingTag): tag is Difficulty {
+  return TAG_INFO[tag].kind === "difficulty";
+}
+
+function goesWith(tag: RatingTag, rating: RatingValue): boolean {
+  const { kind, anyFace } = TAG_INFO[tag];
+  if (kind === "difficulty" || anyFace) return true;
+  return kind === (rating === "good" ? "praise" : "problem");
 }
 
 /**
- * The options worth offering for this face and this round. Two are left out
- * when they can't apply: clues can't be too similar if you saw only one, and no
- * answer was turned away if you never guessed wrong.
+ * The quick options worth offering for this face and this round. Two are left
+ * out when they can't apply: clues can't be too similar if you saw only one,
+ * and no answer was turned away if you never guessed wrong. Difficulty is left
+ * out too, because it is asked as its own question.
  */
 export function tagsToOffer(
   rating: RatingValue,
   round: { cluesSeen: number; wrongGuesses: number },
 ): RatingTag[] {
   return RATING_TAG_KEYS.filter((tag) => {
-    if (TAG_INFO[tag].kind !== kindFor(rating)) return false;
+    if (isDifficultyTag(tag) || !goesWith(tag, rating)) return false;
     if (tag === "similar-clues") return round.cluesSeen > 1;
     if (tag === "answer-rejected") return round.wrongGuesses > 0;
     return true;
@@ -151,8 +184,9 @@ export function tagsToOffer(
 }
 
 /**
- * Pick or unpick an option. If the player saw only one clue, an option about a
- * clue must mean that one, so it is filled in rather than asked.
+ * Pick or unpick an option. Picking a difficulty replaces the one picked
+ * before. If the player saw only one clue, an option about a clue must mean
+ * that one, so it is filled in rather than asked.
  */
 export function toggleTag(tags: RatingTags, tag: RatingTag, cluesSeen: number): RatingTags {
   const next = { ...tags };
@@ -160,9 +194,8 @@ export function toggleTag(tags: RatingTags, tag: RatingTag, cluesSeen: number): 
     delete next[tag];
     return next;
   }
-  const { askClue, opposite } = TAG_INFO[tag];
-  if (opposite) delete next[opposite];
-  next[tag] = askClue && cluesSeen === 1 ? [1] : [];
+  if (isDifficultyTag(tag)) for (const other of DIFFICULTY_TAGS) delete next[other];
+  next[tag] = TAG_INFO[tag].askClue && cluesSeen === 1 ? [1] : [];
   return next;
 }
 
@@ -178,22 +211,28 @@ export function toggleClue(tags: RatingTags, tag: RatingTag, clue: number): Rati
   };
 }
 
-/** Drops options that don't go with this face, e.g. after changing bad to good. */
+/**
+ * Drops options that don't go with this face, e.g. after changing bad to good.
+ * The difficulty stays: it is true whichever face goes with it.
+ */
 export function tagsForRating(tags: RatingTags, rating: RatingValue): RatingTags {
   return Object.fromEntries(
-    Object.entries(tags).filter(([tag]) => TAG_INFO[tag as RatingTag].kind === kindFor(rating)),
+    Object.entries(tags).filter(([tag]) => goesWith(tag as RatingTag, rating)),
   );
 }
 
 /**
- * Turns untrusted input (a server action argument, a stored row) into valid
- * tags. Unknown options and impossible clue numbers are dropped.
+ * Turns untrusted input (a server action argument, a stored row, what a browser
+ * remembered) into valid tags. Old names become the current ones. Unknown
+ * options, impossible clue numbers and a second difficulty are dropped.
  */
 export function parseTags(raw: unknown): RatingTags {
   if (typeof raw !== "object" || raw === null || Array.isArray(raw)) return {};
   const tags: RatingTags = {};
-  for (const [tag, clues] of Object.entries(raw)) {
+  for (const [key, clues] of Object.entries(raw)) {
+    const tag = RENAMED.get(key) ?? key;
     if (!isRatingTag(tag)) continue;
+    if (isDifficultyTag(tag) && DIFFICULTY_TAGS.some((d) => tags[d])) continue;
     const valid = TAG_INFO[tag].askClue && Array.isArray(clues) ? clues.filter(isClueNumber) : [];
     tags[tag] = [...new Set(valid)].sort((a, b) => a - b);
   }

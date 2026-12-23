@@ -25,7 +25,7 @@ const input = (extra: object = {}) =>
     rating: "bad",
     mode: "daily",
     solved: true,
-    tags: { "too-easy": [1] },
+    tags: { easy: [], "dull-clue": [1] },
     solvedClue: 1,
     wrongGuesses: [],
     ...extra,
@@ -46,24 +46,31 @@ describe("rateQuestion", () => {
       rating: "bad",
       mode: "daily",
       solved: true,
-      tags: { "too-easy": [1] },
+      tags: { easy: [], "dull-clue": [1] },
       solvedClue: 2,
       wrongGuesses: ["pepper"],
     });
   });
 
   it("replaces the options when revising a rating", async () => {
-    expect(await rateQuestion(input({ ratingId: "r1", tags: { "too-hard": [] } }))).toEqual({
+    expect(await rateQuestion(input({ ratingId: "r1", tags: { hard: [] } }))).toEqual({
       ratingId: "r1",
     });
 
-    expect(update).toHaveBeenCalledWith("r1", { rating: "bad", tags: { "too-hard": [] } });
+    expect(update).toHaveBeenCalledWith("r1", { rating: "bad", tags: { hard: [] } });
     expect(save).not.toHaveBeenCalled();
   });
 
   it("drops options that don't go with the face", async () => {
-    await rateQuestion(input({ rating: "good", tags: { "too-easy": [1], "fun-topic": [] } }));
+    await rateQuestion(input({ rating: "good", tags: { "dull-clue": [1], "fun-topic": [] } }));
     expect(save.mock.calls[0][0].tags).toEqual({ "fun-topic": [] });
+  });
+
+  it("stores 'easy' next to a good face, and accepts its old name from an open tab", async () => {
+    await rateQuestion(input({ rating: "good", tags: { easy: [] } }));
+    await rateQuestion(input({ rating: "bad", tags: { "too-easy": [1] } }));
+
+    expect(save.mock.calls.map(([saved]) => saved.tags)).toEqual([{ easy: [] }, { easy: [] }]);
   });
 
   it("still records the face when the extra fields are missing or nonsense", async () => {

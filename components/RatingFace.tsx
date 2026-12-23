@@ -42,7 +42,7 @@ export const RATING_COLOR: Record<RatingValue, string> = {
 };
 
 export const RATING_LABEL: Record<RatingValue, string> = {
-  bad: "Bad question",
-  okay: "Okay question",
-  good: "Good question",
+  bad: "Not fun",
+  okay: "It was okay",
+  good: "Fun",
 };

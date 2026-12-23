@@ -15,7 +15,7 @@ import { clueValue } from "@/lib/game/scoring";
 import { adminAccessAllowed } from "@/lib/ratings/adminGate";
 import { ratingsBackend } from "@/lib/ratings/store";
 import { buildReview, type ReviewRow } from "@/lib/ratings/review";
-import type { SummarySort } from "@/lib/ratings/summary";
+import type { SummarySort, TagCount } from "@/lib/ratings/summary";
 import { RATING_TAG_KEYS, TAG_INFO, isRatingTag, type RatingTag } from "@/lib/ratings/tags";
 import { RATING_VALUES } from "@/lib/ratings/types";
 
@@ -49,7 +49,14 @@ function scoreColor(score: number): string {
 const TAG_COLOR = {
   problem: "border-pink text-pink-lt",
   praise: "border-gold text-gold-lt",
+  difficulty: "border-lav text-lav-lt",
 } as const;
+
+/** What to do about an option. For a difficulty, that depends on whether it was still fun. */
+function whatToDo({ tag, notGood }: TagCount): string {
+  const { fix, ifLiked } = TAG_INFO[tag];
+  return ifLiked && notGood === 0 ? ifLiked : fix;
+}
 
 function TagPill({ tag, count }: { tag: RatingTag; count: number }) {
   const { kind, label } = TAG_INFO[tag];
@@ -111,11 +118,14 @@ function QuestionCard({ row }: { row: ReviewRow }) {
 
       {summary.tags.length > 0 && (
         <ul className="mt-3 flex flex-col gap-1.5 border-t border-purple-line pt-3">
-          {summary.tags.map(({ tag, count }) => (
-            <li key={tag} className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[13px]">
-              <TagPill tag={tag} count={count} />
-              <span className="text-lav-lt">{TAG_INFO[tag].fix}</span>
-              {tag === "answer-rejected" && summary.disputedGuesses.length > 0 && (
+          {summary.tags.map((t) => (
+            <li key={t.tag} className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[13px]">
+              <TagPill tag={t.tag} count={t.count} />
+              <span className="text-lav-lt">{whatToDo(t)}</span>
+              {TAG_INFO[t.tag].kind === "difficulty" && row.difficulty && row.difficulty !== t.tag && (
+                <span className="text-cream">We labelled it {row.difficulty}.</span>
+              )}
+              {t.tag === "answer-rejected" && summary.disputedGuesses.length > 0 && (
                 <span className="text-cream">
                   Guessed: {summary.disputedGuesses.map((g) => `“${g}”`).join(", ")}
                 </span>

@@ -139,16 +139,16 @@ describe("buildReview", () => {
 
   it("filters to one quick option without changing the totals", async () => {
     ratings.mockResolvedValue([
-      rating("easy", { tags: { "too-easy": [1] } }),
-      rating("hard", { tags: { "too-hard": [] } }),
+      rating("easy", { tags: { easy: [] } }),
+      rating("hard", { tags: { hard: [] } }),
     ]);
     question.mockResolvedValue(null);
 
-    const { rows, totals } = await buildReview("worst", "too-easy");
+    const { rows, totals } = await buildReview("worst", "easy");
 
     expect(rows.map((r) => r.summary.questionId)).toEqual(["easy"]);
     expect(totals.questions).toBe(2);
-    expect(totals.tags).toEqual({ "too-easy": 1, "too-hard": 1 });
+    expect(totals.tags).toEqual({ easy: 1, hard: 1 });
   });
 
   it("pairs each row with its own question, not another row's", async () => {

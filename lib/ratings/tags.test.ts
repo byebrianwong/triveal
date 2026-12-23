@@ -1,16 +1,38 @@
 import { describe, expect, it } from "vitest";
-import { TAG_INFO, parseTags, tagsForRating, tagsToOffer, toggleClue, toggleTag } from "./tags";
+import {
+  DIFFICULTY_TAGS,
+  TAG_INFO,
+  parseTags,
+  tagsForRating,
+  tagsToOffer,
+  toggleClue,
+  toggleTag,
+} from "./tags";
 
 const FULL_ROUND = { cluesSeen: 4, wrongGuesses: 2 };
 
 describe("tagsToOffer", () => {
-  it("offers problems for bad and okay, and praise for good", () => {
-    const kinds = (rating: "bad" | "okay" | "good") =>
-      new Set(tagsToOffer(rating, FULL_ROUND).map((t) => TAG_INFO[t].kind));
+  it("offers problems for bad and okay", () => {
+    for (const rating of ["bad", "okay"] as const) {
+      const kinds = tagsToOffer(rating, FULL_ROUND).map((t) => TAG_INFO[t].kind);
+      expect(new Set(kinds)).toEqual(new Set(["problem"]));
+    }
+  });
 
-    expect(kinds("bad")).toEqual(new Set(["problem"]));
-    expect(kinds("okay")).toEqual(new Set(["problem"]));
-    expect(kinds("good")).toEqual(new Set(["praise"]));
+  it("offers praise first for good, then mistakes a player can spot in a fun question", () => {
+    expect(tagsToOffer("good", FULL_ROUND)).toEqual([
+      "great-clue",
+      "learned-something",
+      "fun-topic",
+      "wrong-fact",
+      "answer-rejected",
+    ]);
+  });
+
+  it("leaves difficulty out, since it is asked as its own question", () => {
+    for (const rating of ["bad", "okay", "good"] as const) {
+      for (const tag of DIFFICULTY_TAGS) expect(tagsToOffer(rating, FULL_ROUND)).not.toContain(tag);
+    }
   });
 
   it("offers 'Clues too similar' only to someone who saw two or more", () => {
@@ -26,18 +48,20 @@ describe("tagsToOffer", () => {
 
 describe("toggleTag", () => {
   it("adds options side by side and removes them again", () => {
-    const both = toggleTag(toggleTag({}, "too-easy", 4), "wrong-fact", 4);
-    expect(both).toEqual({ "too-easy": [], "wrong-fact": [] });
-    expect(toggleTag(both, "too-easy", 4)).toEqual({ "wrong-fact": [] });
+    const both = toggleTag(toggleTag({}, "confusing", 4), "wrong-fact", 4);
+    expect(both).toEqual({ confusing: [], "wrong-fact": [] });
+    expect(toggleTag(both, "confusing", 4)).toEqual({ "wrong-fact": [] });
   });
 
-  it("swaps 'Too easy' for 'Too hard', since both can't be true", () => {
-    const easy = toggleTag({ "wrong-fact": [2] }, "too-easy", 4);
-    expect(toggleTag(easy, "too-hard", 4)).toEqual({ "wrong-fact": [2], "too-hard": [] });
+  it("keeps one difficulty at a time, and lets it be taken back", () => {
+    const easy = toggleTag({ "wrong-fact": [2] }, "easy", 4);
+    const hard = toggleTag(easy, "hard", 4);
+    expect(hard).toEqual({ "wrong-fact": [2], hard: [] });
+    expect(toggleTag(hard, "hard", 4)).toEqual({ "wrong-fact": [2] });
   });
 
   it("fills in the clue when the player only saw one", () => {
-    expect(toggleTag({}, "too-easy", 1)).toEqual({ "too-easy": [1] });
+    expect(toggleTag({}, "dull-clue", 1)).toEqual({ "dull-clue": [1] });
     // Not about a clue, so there is nothing to fill in.
     expect(toggleTag({}, "obscure-answer", 1)).toEqual({ "obscure-answer": [] });
   });
@@ -51,14 +75,21 @@ describe("toggleClue", () => {
   });
 
   it("does nothing for an option that isn't picked", () => {
-    expect(toggleClue({}, "too-easy", 1)).toEqual({});
+    expect(toggleClue({}, "dull-clue", 1)).toEqual({});
   });
 });
 
 describe("tagsForRating", () => {
   it("keeps problems between bad and okay, and drops them for good", () => {
-    expect(tagsForRating({ "too-easy": [1] }, "okay")).toEqual({ "too-easy": [1] });
-    expect(tagsForRating({ "too-easy": [1] }, "good")).toEqual({});
+    expect(tagsForRating({ "dull-clue": [1] }, "okay")).toEqual({ "dull-clue": [1] });
+    expect(tagsForRating({ "dull-clue": [1] }, "good")).toEqual({});
+  });
+
+  it("keeps the difficulty and a wrong fact whatever the face", () => {
+    const tags = { easy: [], "wrong-fact": [2] };
+    for (const rating of ["bad", "okay", "good"] as const) {
+      expect(tagsForRating(tags, rating)).toEqual(tags);
+    }
   });
 });
 
@@ -66,17 +97,27 @@ describe("parseTags", () => {
   it("keeps valid tags and drops everything else", () => {
     expect(
       parseTags({
-        "too-easy": [2, 1, 2, 0, -1, 99, 1.5, "3", null],
+        "dull-clue": [2, 1, 2, 0, -1, 99, 1.5, "3", null],
         "obscure-answer": [1], // not about a clue
         "wrong-fact": "nonsense",
         "drop-table": [1],
         constructor: [1],
       }),
-    ).toEqual({ "too-easy": [1, 2], "obscure-answer": [], "wrong-fact": [] });
+    ).toEqual({ "dull-clue": [1, 2], "obscure-answer": [], "wrong-fact": [] });
+  });
+
+  it("reads the old names for the difficulty options", () => {
+    expect(parseTags({ "too-easy": [1], "wrong-fact": [2] })).toEqual({ easy: [], "wrong-fact": [2] });
+    expect(parseTags({ "right-difficulty": [] })).toEqual({ medium: [] });
+    expect(parseTags({ "too-hard": [] })).toEqual({ hard: [] });
+  });
+
+  it("keeps only the first difficulty", () => {
+    expect(parseTags({ hard: [], easy: [], "too-easy": [] })).toEqual({ hard: [] });
   });
 
   it("treats anything that isn't an object as no tags", () => {
-    for (const raw of [undefined, null, "too-easy", 3, ["too-easy"]]) {
+    for (const raw of [undefined, null, "easy", 3, ["easy"]]) {
       expect(parseTags(raw)).toEqual({});
     }
   });

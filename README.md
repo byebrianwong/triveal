@@ -124,15 +124,20 @@ response), neither is shown.
 
 ## Rating questions
 
-Every finished round — daily and practice — ends with one line under the
-answer: **How was this question?** and three faces, ☹ / 😐 / ☺. One tap
-records it.
+Every finished round — daily and practice — ends with **Was it fun?** and
+three faces, ☹ / 😐 / ☺. One tap records it.
 
-After that, quick options ask why. The player can pick any number of them:
+After that, two more things appear. Both are optional:
 
-- **☹ and 😐:** Too easy, Too hard, Boring clue, Clues too similar, Confusing
-  wording, Wrong fact, Never heard of it, My answer should count.
-- **☺:** Great clue, Learned something, Just hard enough, Fun topic.
+1. **How hard was it?** Easy, Medium or Hard. It is separate from the faces
+   because an easy question can be fun and a hard one can be dull. The answers
+   use the same words as the question's own `difficulty` label, so the two can
+   be compared.
+2. **Quick options.** The player can pick any number of them:
+   - **☹ and 😐:** Boring clue, Clues too similar, Confusing wording, Never
+     heard of it, Wrong fact, My answer should count.
+   - **☺:** Great clue, Learned something, Fun topic, Wrong fact, My answer
+     should count.
 
 An option about a clue then asks which clue, listing only the clues the player
 saw. If they saw just one, that clue is filled in and nothing is asked. "Clues
@@ -145,9 +150,11 @@ choices are remembered locally, so re-opening a finished daily shows them
 instead of asking again.
 
 Each rating also stores which clue the player solved on and what they guessed
-wrong, with no extra taps.
+wrong, with no extra taps. That is why "Easy" doesn't ask which clue gave the
+answer away: the clue they solved on stands in for it. It can be wrong, for
+example when clue 1 gave it away but the player waited for clue 2 to be sure.
 
-The options live in `lib/ratings/tags.ts`. Each one has a `fix`, the edit it
+The difficulties and options live in `lib/ratings/tags.ts`. Each one has a `fix`, the edit it
 should lead to. Adding an option there is enough: no migration is needed.
 
 ### Reviewing them
@@ -156,16 +163,20 @@ should lead to. Adding an option there is enough: no migration is needed.
 category, the three counts, a score from −1 (unanimously bad) to +1
 (unanimously good), how many raters actually solved it, and any notes. Sort
 by best, most-rated or most-recent from the links at the top. A second row of
-links counts each quick option; follow one to see only those questions, such as
-everything marked "Too easy".
+links counts each difficulty and quick option; follow one to see only those
+questions, such as everything marked "Easy".
 
 Each card also carries the question itself, because a score doesn't say what
 went wrong:
 
-- **The quick options** players picked, how many picked each, and what to do
-  about it. "My answer should count" also lists what those players guessed.
+- **The difficulty and quick options** players picked, how many picked each,
+  and what to do about it. For a difficulty, that depends on the faces: an easy
+  question everyone enjoyed is fine, but one somebody didn't enjoy needs a
+  harder clue. The card also says when players disagree with the question's own
+  difficulty label. "My answer should count" lists what those players guessed.
 - **The clue ladder** in play order, hardest first, labelled with what each
   clue is worth, how many raters solved on it, and any options that name it.
+  "Easy" is shown on the clue those players solved on.
 - **The decoys**, ordered by the clue that eliminates them. Any decoy that no
   clue rules out is flagged in pink as *never ruled out* and sorted last: it
   means the question stays ambiguous to the end, which is often what a bad
@@ -364,7 +375,7 @@ wrong guesses; the answer box never leaves the screen.
 - ✅ Answer pictures and summaries: freely-licensed Wikimedia Commons art and
   the article's opening lines on every reveal (daily, practice and party),
   credited and degrading to nothing
-- ✅ Question ratings: three faces, quick options and an optional note,
+- ✅ Question ratings: how fun, how hard, quick options and an optional note,
   reviewed worst-first at `/ratings` (see "Rating questions")
 - ✅ Supabase schema + env-gated data layer (seed fallback with zero config)
 - ✅ Pipeline scaffolded end to end (needs ANTHROPIC_API_KEY + kaggle CSV)

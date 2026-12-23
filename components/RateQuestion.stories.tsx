@@ -13,7 +13,7 @@ const ROUND: RoundState = {
   score: 5,
 };
 
-/** The faces under a finished round, the quick options that say why, and the optional note. */
+/** Under a finished round: was it fun, how hard was it, quick options, and an optional note. */
 const meta = {
   title: "Components/Rate question",
   component: RateQuestion,
@@ -41,12 +41,25 @@ function dropFocus() {
 
 export const NotRatedYet: Story = {};
 
-/** One tap sends the rating; the quick options appear. */
+/** One tap sends the rating. The difficulty question and quick options appear. */
 export const Rated: Story = {
   play: async ({ canvas, userEvent }) => {
-    await userEvent.click(canvas.getByRole("button", { name: "Good question" }));
-    await canvas.findByText("Thanks!");
+    await userEvent.click(canvas.getByRole("button", { name: "Fun" }));
     await canvas.findByRole("button", { name: "Add a note" });
+    dropFocus();
+  },
+};
+
+/** Easy, but fun: the two answers are independent. */
+export const EasyButFun: Story = {
+  play: async ({ canvas, userEvent }) => {
+    await userEvent.click(canvas.getByRole("button", { name: "Fun" }));
+    await canvas.findByRole("button", { name: "Add a note" });
+    await userEvent.click(canvas.getByRole("button", { name: "Easy" }));
+    await expect(canvas.getByRole("button", { name: "Easy" })).toHaveAttribute(
+      "aria-pressed",
+      "true",
+    );
     dropFocus();
   },
 };
@@ -54,9 +67,10 @@ export const Rated: Story = {
 /** Several options picked. Each one about a clue asks which clue. */
 export const OptionsPicked: Story = {
   play: async ({ canvas, userEvent }) => {
-    await userEvent.click(canvas.getByRole("button", { name: "Bad question" }));
+    await userEvent.click(canvas.getByRole("button", { name: "Not fun" }));
     await canvas.findByRole("button", { name: "Add a note" });
-    await userEvent.click(canvas.getByRole("button", { name: "Too easy" }));
+    await userEvent.click(canvas.getByRole("button", { name: "Medium" }));
+    await userEvent.click(canvas.getByRole("button", { name: "Boring clue" }));
     await userEvent.click(canvas.getByRole("button", { name: "Clue 1" }));
     await userEvent.click(canvas.getByRole("button", { name: "Clues too similar" }));
     const similar = within(canvas.getByRole("group", { name: "Which clues were too similar?" }));
@@ -76,17 +90,17 @@ export const SawOneClue: Story = {
     round: { status: "won", clueIndex: 0, solvedClueIndex: 0, wrongGuesses: [], score: 10 },
   },
   play: async ({ canvas, userEvent }) => {
-    await userEvent.click(canvas.getByRole("button", { name: "Okay question" }));
+    await userEvent.click(canvas.getByRole("button", { name: "It was okay" }));
     await canvas.findByRole("button", { name: "Add a note" });
-    await userEvent.click(canvas.getByRole("button", { name: "Too easy" }));
-    await expect(canvas.queryByText("Which clue gave it away?")).toBeNull();
+    await userEvent.click(canvas.getByRole("button", { name: "Boring clue" }));
+    await expect(canvas.queryByText("Which clue was boring?")).toBeNull();
     dropFocus();
   },
 };
 
 export const WritingANote: Story = {
   play: async ({ canvas, userEvent }) => {
-    await userEvent.click(canvas.getByRole("button", { name: "Bad question" }));
+    await userEvent.click(canvas.getByRole("button", { name: "Not fun" }));
     await userEvent.click(await canvas.findByRole("button", { name: "Add a note" }));
     await userEvent.type(canvas.getByRole("textbox"), "Clue 3 gives it away.");
     await expect(canvas.getByRole("button", { name: "Send" })).toBeEnabled();
@@ -102,7 +116,7 @@ export const AlreadyRatedWithNote: Story = {
         asteroid: {
           ratingId: "rating-1",
           rating: "okay",
-          tags: { "dull-clue": [2] },
+          tags: { medium: [], "dull-clue": [2] },
           noted: true,
         },
       }),
@@ -119,7 +133,7 @@ export const CouldNotSave: Story = {
     mocked(rateQuestion).mockResolvedValue({ ratingId: null });
   },
   play: async ({ canvas, userEvent }) => {
-    await userEvent.click(canvas.getByRole("button", { name: "Okay question" }));
+    await userEvent.click(canvas.getByRole("button", { name: "It was okay" }));
     await canvas.findByText(/Couldn’t save that/);
     dropFocus();
   },

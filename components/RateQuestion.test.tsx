@@ -8,7 +8,7 @@
  */
 
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { act, cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { initialRoundState, type RoundState } from "@/lib/game/roundState";
 import { RateQuestion } from "./RateQuestion";
 
@@ -67,7 +67,7 @@ describe("RateQuestion", () => {
         wrongGuesses: [{ clueIndex: 0, guess: "pepper" }],
       },
     });
-    await click("Good question");
+    await click("Fun");
 
     expect(rate).toHaveBeenCalledTimes(1);
     expect(rate).toHaveBeenCalledWith({
@@ -79,24 +79,23 @@ describe("RateQuestion", () => {
       solvedClue: null,
       wrongGuesses: ["pepper"],
     });
-    expect(face("Good question").getAttribute("aria-pressed")).toBe("true");
-    expect(screen.getByText("Thanks!")).toBeTruthy();
+    expect(face("Fun").getAttribute("aria-pressed")).toBe("true");
   });
 
   it("revises the rating already sent instead of adding a second one", async () => {
     show();
-    await click("Bad question");
-    await click("Good question");
+    await click("Not fun");
+    await click("Fun");
 
     expect(rate).toHaveBeenCalledTimes(2);
     expect(rate.mock.calls[1][0]).toMatchObject({ rating: "good", ratingId: "rating-1" });
-    expect(face("Bad question").getAttribute("aria-pressed")).toBe("false");
+    expect(face("Not fun").getAttribute("aria-pressed")).toBe("false");
   });
 
   it("ignores a tap on the face already chosen", async () => {
     show();
-    await click("Okay question");
-    await click("Okay question");
+    await click("It was okay");
+    await click("It was okay");
 
     expect(rate).toHaveBeenCalledTimes(1);
   });
@@ -106,7 +105,7 @@ describe("RateQuestion", () => {
     expect(screen.queryByRole("textbox")).toBeNull();
     expect(screen.queryByRole("button", { name: "Add a note" })).toBeNull();
 
-    await click("Bad question");
+    await click("Not fun");
     expect(screen.queryByRole("textbox")).toBeNull();
 
     await act(async () => {
@@ -117,7 +116,7 @@ describe("RateQuestion", () => {
 
   it("attaches a note to the rating already sent", async () => {
     show();
-    await click("Bad question");
+    await click("Not fun");
     await act(async () => {
       fireEvent.click(screen.getByRole("button", { name: "Add a note" }));
     });
@@ -133,56 +132,82 @@ describe("RateQuestion", () => {
 
   it("shows your earlier verdict when a rated question comes back", async () => {
     show();
-    await click("Good question");
+    await click("Fun");
     cleanup();
 
     show();
-    await waitFor(() => expect(face("Good question").getAttribute("aria-pressed")).toBe("true"));
+    await waitFor(() => expect(face("Fun").getAttribute("aria-pressed")).toBe("true"));
     expect(rate).toHaveBeenCalledTimes(1); // re-rendering is not a re-rating
   });
 
   it("does not confuse one question's rating for another's", async () => {
     show();
-    await click("Bad question");
+    await click("Not fun");
     cleanup();
 
     show({ questionId: "octopus" });
     await act(async () => {});
-    expect(face("Bad question").getAttribute("aria-pressed")).toBe("false");
-    expect(screen.getByText("How was this question?")).toBeTruthy();
+    expect(face("Not fun").getAttribute("aria-pressed")).toBe("false");
+    expect(screen.queryByText("How hard was it?")).toBeNull();
   });
 
   it("says so when the rating could not be stored", async () => {
     rate.mockResolvedValue({ ratingId: null });
     show();
-    await click("Bad question");
+    await click("Not fun");
 
     expect(screen.getByText(/Couldn’t save that/)).toBeTruthy();
     // No note prompt — there is no stored rating to attach one to.
     expect(screen.queryByRole("button", { name: "Add a note" })).toBeNull();
   });
 
-  it("asks for no reasons until a face is picked", async () => {
+  it("asks only whether it was fun until a face is picked", async () => {
     show();
-    expect(screen.queryByRole("button", { name: "Too easy" })).toBeNull();
+    expect(screen.getByText("Was it fun?")).toBeTruthy();
+    expect(screen.queryByRole("button", { name: "Easy" })).toBeNull();
+    expect(screen.queryByRole("button", { name: "Boring clue" })).toBeNull();
 
-    await click("Bad question");
-    expect(screen.getByRole("button", { name: "Too easy" })).toBeTruthy();
+    await click("Not fun");
+    expect(screen.getByRole("button", { name: "Boring clue" })).toBeTruthy();
     expect(screen.queryByRole("button", { name: "Great clue" })).toBeNull();
+  });
+
+  it("asks how hard it was after any face", async () => {
+    show();
+    for (const label of ["Not fun", "It was okay", "Fun"]) {
+      await click(label);
+      const answers = within(screen.getByRole("group", { name: "How hard was it?" }));
+      expect(answers.getAllByRole("button").map((b) => b.textContent)).toEqual([
+        "Easy",
+        "Medium",
+        "Hard",
+      ]);
+    }
+  });
+
+  it("saves one difficulty, replacing the last one picked", async () => {
+    show();
+    await click("Fun");
+    await click("Easy");
+    expect(rate.mock.lastCall![0]).toMatchObject({ rating: "good", tags: { easy: [] } });
+
+    await click("Hard");
+    expect(pressed("Easy")).toBe(false);
+    expect(rate.mock.lastCall![0].tags).toEqual({ hard: [] });
   });
 
   it("saves several options on the one rating, as they are picked", async () => {
     show();
-    await click("Bad question");
-    await click("Too easy");
+    await click("Not fun");
+    await click("Easy");
     await click("Wrong fact");
 
-    expect(pressed("Too easy")).toBe(true);
+    expect(pressed("Easy")).toBe(true);
     expect(pressed("Wrong fact")).toBe(true);
     expect(rate).toHaveBeenLastCalledWith(
       expect.objectContaining({
         rating: "bad",
-        tags: { "too-easy": [], "wrong-fact": [] },
+        tags: { easy: [], "wrong-fact": [] },
         solvedClue: 3,
         ratingId: "rating-1",
       }),
@@ -191,32 +216,32 @@ describe("RateQuestion", () => {
 
   it("asks which clue, offering only the ones the player saw", async () => {
     show({ round: solvedOn(2) });
-    await click("Okay question");
-    expect(screen.queryByText("Which clue gave it away?")).toBeNull();
+    await click("It was okay");
+    expect(screen.queryByText("Which clue was boring?")).toBeNull();
 
-    await click("Too easy");
-    expect(screen.getByText("Which clue gave it away?")).toBeTruthy();
+    await click("Boring clue");
+    expect(screen.getByText("Which clue was boring?")).toBeTruthy();
     expect(screen.queryByRole("button", { name: "Clue 3" })).toBeNull();
 
     await click("Clue 1");
-    expect(rate.mock.lastCall![0].tags).toEqual({ "too-easy": [1] });
+    expect(rate.mock.lastCall![0].tags).toEqual({ "dull-clue": [1] });
   });
 
   it("does not ask which clue when only one was seen", async () => {
     show({ round: solvedOn(1) });
-    await click("Bad question");
-    await click("Too easy");
+    await click("Not fun");
+    await click("Boring clue");
 
-    expect(screen.queryByText("Which clue gave it away?")).toBeNull();
-    expect(rate.mock.lastCall![0].tags).toEqual({ "too-easy": [1] });
+    expect(screen.queryByText("Which clue was boring?")).toBeNull();
+    expect(rate.mock.lastCall![0].tags).toEqual({ "dull-clue": [1] });
   });
 
   it("keeps quick taps made while the first save is still in flight", async () => {
     let finishFirst!: (r: { ratingId: string }) => void;
     rate.mockReturnValueOnce(new Promise((resolve) => (finishFirst = resolve)));
     show();
-    await click("Bad question");
-    await click("Too easy");
+    await click("Not fun");
+    await click("Easy");
     await click("Confusing wording");
     // Sending these now would create more ratings: there is no id to revise yet.
     expect(rate).toHaveBeenCalledTimes(1);
@@ -226,28 +251,32 @@ describe("RateQuestion", () => {
     expect(rate).toHaveBeenCalledTimes(2);
     expect(rate.mock.lastCall![0]).toMatchObject({
       ratingId: "rating-1",
-      tags: { "too-easy": [], confusing: [] },
+      tags: { easy: [], confusing: [] },
     });
   });
 
-  it("drops the complaints when bad becomes good", async () => {
+  it("drops the complaints but keeps the difficulty when bad becomes good", async () => {
     show();
-    await click("Bad question");
-    await click("Too easy");
-    await click("Good question");
+    await click("Not fun");
+    await click("Easy");
+    await click("Boring clue");
+    await click("Fun");
 
-    expect(rate.mock.lastCall![0]).toMatchObject({ rating: "good", tags: {} });
+    expect(rate.mock.lastCall![0]).toMatchObject({ rating: "good" });
+    expect(rate.mock.lastCall![0].tags).toEqual({ easy: [] });
   });
 
   it("shows the options you picked when a rated question comes back", async () => {
     show();
-    await click("Bad question");
-    await click("Too easy");
+    await click("Not fun");
+    await click("Medium");
+    await click("Boring clue");
     await click("Clue 2");
     cleanup();
 
     show();
-    expect(pressed("Too easy")).toBe(true);
+    expect(pressed("Medium")).toBe(true);
+    expect(pressed("Boring clue")).toBe(true);
     expect(pressed("Clue 2")).toBe(true);
   });
 
@@ -257,21 +286,33 @@ describe("RateQuestion", () => {
       JSON.stringify({ salt: { ratingId: "old", rating: "bad", noted: true } }),
     );
     show();
-    expect(pressed("Bad question")).toBe(true);
-    await click("Too hard");
+    expect(pressed("Not fun")).toBe(true);
+    await click("Hard");
 
-    expect(rate.mock.lastCall![0]).toMatchObject({ ratingId: "old", tags: { "too-hard": [] } });
+    expect(rate.mock.lastCall![0]).toMatchObject({ ratingId: "old", tags: { hard: [] } });
     expect(screen.getByText("Note saved")).toBeTruthy();
+  });
+
+  it("understands an option the browser remembers by its old name", async () => {
+    localStorage.setItem(
+      "triveal:ratings",
+      JSON.stringify({ salt: { ratingId: "old", rating: "bad", tags: { "too-easy": [1] } } }),
+    );
+    show();
+    expect(pressed("Easy")).toBe(true);
+    await click("Fun");
+
+    expect(rate.mock.lastCall![0].tags).toEqual({ easy: [] });
   });
 
   it("sends everything again on the next tap after a failed save", async () => {
     rate.mockRejectedValueOnce(new Error("offline"));
     show();
-    await click("Bad question");
+    await click("Not fun");
     expect(screen.getByText(/Couldn’t save that/)).toBeTruthy();
 
-    await click("Too easy");
+    await click("Easy");
     expect(screen.queryByText(/Couldn’t save that/)).toBeNull();
-    expect(rate.mock.lastCall![0]).toMatchObject({ rating: "bad", tags: { "too-easy": [] } });
+    expect(rate.mock.lastCall![0]).toMatchObject({ rating: "bad", tags: { easy: [] } });
   });
 });
