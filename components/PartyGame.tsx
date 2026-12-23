@@ -8,6 +8,10 @@ import { PartyResults } from "./PartyResults";
 import { PartyRound } from "./PartyRound";
 import { usePartyState } from "./usePartyState";
 import { StageLoading } from "./chrome";
+import { drawing } from "@/lib/cast/cast";
+import { Drawing } from "./comic/Drawing";
+import { BOX, ComicButton } from "./comic/ui";
+import { PartyShell } from "./PartyShell";
 
 // Exported so stories can put a player in a room, as a refresh would.
 export const IDENTITY_KEY = "triveal:party";
@@ -55,32 +59,30 @@ export function PartyGame({ onExit }: { onExit: () => void }) {
     setIdentity(id);
   }, []);
 
-  const leave = useCallback(() => {
+  const forgetRoom = useCallback(() => {
     try {
       localStorage.removeItem(IDENTITY_KEY);
     } catch {
       // ignore
     }
     setIdentity(null);
+  }, []);
+
+  const leave = useCallback(() => {
+    forgetRoom();
     onExit();
-  }, [onExit]);
+  }, [forgetRoom, onExit]);
 
   const { state, error } = usePartyState(identity?.gameId ?? null, identity?.playerId ?? null);
 
-  if (!ready) return <StageLoading />;
+  if (!ready) return <StageLoading label="Setting up the party…" />;
 
   if (!partyRealtimeConfigured()) {
     return (
-      <div className="mx-auto flex w-full max-w-sm flex-1 flex-col items-center justify-center gap-4 px-6 text-center">
-        <p className="text-lg font-semibold text-gold">Party mode isn&apos;t set up yet</p>
-        <p className="text-sm text-lav">
-          This deployment has no Supabase project configured, so multiplayer rooms are unavailable.
-          Daily and practice modes work without it.
-        </p>
-        <button type="button" className="btn-gold rounded-full px-6 py-2.5 font-bold" onClick={onExit}>
-          Back to daily
-        </button>
-      </div>
+      <Trouble title="Party mode isn’t set up yet" button="Back to today’s comic" onClick={onExit}>
+        This copy of the game has no Supabase project, so there are no party rooms. The daily and
+        practice work without it.
+      </Trouble>
     );
   }
 
@@ -88,25 +90,66 @@ export function PartyGame({ onExit }: { onExit: () => void }) {
 
   if (error) {
     return (
-      <div className="mx-auto flex w-full max-w-sm flex-1 flex-col items-center justify-center gap-4 px-6 text-center">
-        <p className="toast-miss rounded-lg px-3 py-2 text-sm">{error}</p>
-        <button type="button" className="btn-gold rounded-full px-6 py-2.5 font-bold" onClick={leave}>
-          Leave game
-        </button>
-      </div>
+      <Trouble title="Something went wrong" button="Leave game" onClick={leave}>
+        {error}
+      </Trouble>
     );
   }
 
-  if (!state) return <StageLoading />;
+  if (!state) return <StageLoading label="Finding the room…" />;
 
   if (state.status === "lobby") {
     return <PartyLobby state={state} playerId={identity.playerId} onLeave={leave} />;
   }
   if (state.status === "finished") {
-    return <PartyResults state={state} onLeave={leave} />;
+    return (
+      <PartyResults
+        state={state}
+        playerId={identity.playerId}
+        onNewParty={forgetRoom}
+        onLeave={leave}
+      />
+    );
   }
   if (state.round) {
     return <PartyRound state={state} playerId={identity.playerId} onLeave={leave} />;
   }
-  return <StageLoading />;
+  return <StageLoading label="Finding the room…" />;
+}
+
+/** A party screen that can't go on, with one way out. */
+function Trouble({
+  title,
+  button,
+  onClick,
+  children,
+}: {
+  title: string;
+  button: string;
+  onClick: () => void;
+  children: React.ReactNode;
+}) {
+  return (
+    <PartyShell
+      title="Party"
+      footer={
+        <ComicButton onTang onClick={onClick} className="min-h-[58px] text-[19px]">
+          {button}
+        </ComicButton>
+      }
+    >
+      <main
+        className={`${BOX} dots-ash relative mx-4 mt-2.5 mb-3 flex min-h-0 flex-1 flex-col overflow-hidden lg:mx-auto lg:w-full lg:max-w-2xl`}
+      >
+        <div className="relative z-10 m-2.5 rounded-3xl border-4 border-ink bg-paper px-[15px] pt-3 pb-[13px]">
+          <h2 className="text-[24px] font-extrabold leading-[1.15]">{title}</h2>
+          <p className="mt-1 text-[16.5px] font-bold leading-[1.35]">{children}</p>
+        </div>
+        <Drawing
+          src={drawing("sheep", "lost")}
+          className="absolute -bottom-1 left-1/2 -ml-[165px] h-[274px] w-[330px]"
+        />
+      </main>
+    </PartyShell>
+  );
 }

@@ -7,6 +7,7 @@ import isChromatic from "chromatic/isChromatic";
 import "../app/globals.css";
 import "./storybook.css";
 import { resetHistoryCache } from "../components/historyStore";
+import { HOST_KEY } from "../components/hostStore";
 import { resetActionMocks } from "./mocks/actions";
 import { resetBrowserClientMocks } from "./mocks/browserClient";
 import { resetPartyActionMocks } from "./mocks/party-actions";
@@ -35,7 +36,7 @@ const preview: Preview = {
         phone: { viewport: PHONE },
         desktop: { viewport: DESKTOP },
       },
-      // The app wraps every animation (clues sliding in, twinkling stars) in
+      // The app wraps every animation (clues sliding in, the characters moving) in
       // prefers-reduced-motion: no-preference, so this captures the settled
       // screen instead of a random frame of an animation.
       prefersReducedMotion: "reduce",
@@ -47,8 +48,8 @@ const preview: Preview = {
     },
   },
   decorators: [
-    // Components are designed to sit on the starlit background, so every
-    // story that isn't a whole screen gets a strip of it. Screen stories set
+    // Every story that isn't a whole screen gets the page background and some
+    // space around it. Screen stories set
     // `screen: true` and bring their own full-window frame.
     (Story, { parameters }) =>
       parameters.screen ? (
@@ -65,6 +66,8 @@ const preview: Preview = {
     resetBrowserClientMocks();
     try {
       localStorage.clear();
+      // The character is random for a new visit. Stories always get the goose.
+      localStorage.setItem(HOST_KEY, JSON.stringify({ who: "goose", at: Date.now() }));
       resetHistoryCache();
     } catch {
       // storage blocked; stories that need it will seed and fail loudly

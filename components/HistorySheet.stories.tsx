@@ -33,6 +33,7 @@ const ENTRIES: HistoryEntry[] = [
     score: 7,
     solvedClueIndex: 1,
     clueCount: 4,
+    host: "pig",
     cluesSeen: [
       "In 1974 an artist spray-painted 'KILL LIES ALL' across this painting.",
       "A tapestry copy hangs at the UN.",
@@ -49,12 +50,13 @@ const ENTRIES: HistoryEntry[] = [
     score: 0,
     solvedClueIndex: null,
     clueCount: 4,
+    host: "pig",
     cluesSeen: ["It has three hearts.", "Its blood is blue."],
     wrongGuesses: [{ clueIndex: 1, guess: "Squid" }],
   },
 ];
 
-/** Review of past answers: totals, then each round grouped by session. */
+/** Back issues: totals, then each past round as a cover, grouped by session. */
 const meta = {
   title: "Screens/History",
   component: HistorySheet,
@@ -65,18 +67,26 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-export const WithRounds: Story = {
+export const OneIssue: Story = {
   beforeEach() {
     localStorage.setItem(HISTORY_KEY, JSON.stringify(ENTRIES));
     resetHistoryCache();
   },
   play: async ({ canvas, userEvent }) => {
-    await expect(canvas.getByRole("dialog", { name: "Your answers" })).toBeVisible();
+    await expect(canvas.getByRole("dialog", { name: "Back issues" })).toBeVisible();
     await expect(canvas.getByText("Guernica")).toBeVisible();
     await expect(canvas.getByText("Eiffel Tower")).toBeVisible();
-    // Opening a round shows the clues reached and the wrong guess.
+    // Opening a cover shows the clues reached and the wrong guess.
     await userEvent.click(canvas.getByText("Guernica"));
-    await expect(await canvas.findByText("✕ You guessed: Mona Lisa")).toBeVisible();
+    await expect(await canvas.findByText("Mona Lisa")).toBeVisible();
+  },
+};
+
+/** The covers. The oldest round was saved before there were characters. */
+export const Covers: Story = {
+  beforeEach: OneIssue.beforeEach,
+  play: async ({ canvas }) => {
+    await expect(canvas.getByRole("button", { name: /Eiffel Tower/ })).toBeVisible();
   },
 };
 

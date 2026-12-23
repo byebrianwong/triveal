@@ -20,6 +20,7 @@ import {
   normalizeRoomCode,
   rankStandings,
   DEFAULT_PARTY_ROUNDS,
+  MAX_PLAYERS,
   type PartyStanding,
 } from "@/lib/game/party";
 import type { Question } from "@/lib/game/types";
@@ -28,7 +29,6 @@ import { getServerSupabase } from "@/lib/supabase/questions";
 
 const MAX_NAME = 24;
 const MAX_GUESS = 120;
-const MAX_PLAYERS = 12;
 
 function assertPartyEnabled(): void {
   if (!process.env.NEXT_PUBLIC_SUPABASE_URL || !process.env.SUPABASE_SERVICE_ROLE_KEY) {

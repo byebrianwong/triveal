@@ -1,83 +1,13 @@
 "use client";
 
-import { StarHost } from "./StarHost";
-
-/** Loading state shown while a puzzle is being fetched. */
-export function StageLoading() {
+/** Shown while a puzzle is being fetched. */
+export function StageLoading({ label = "Sharpening the pencils…" }: { label?: string }) {
   return (
-    <div className="flex flex-1 flex-col items-center justify-center gap-3 text-lav">
-      <StarHost expression="curious" size={64} />
-      <p className="text-sm lg:text-base">Setting the stage…</p>
-    </div>
-  );
-}
-
-/**
- * Scroll area for a screen that can be taller than the window.
- *
- * The page frame never scrolls: it is exactly the window's height and hides
- * overflow. So a screen whose content can grow must scroll itself, or the
- * bottom of it is cut off with no way to reach it. The scroll area spans the
- * full width, so on desktop the scrollbar sits at the window edge.
- * `className` styles the centred column inside it.
- *
- * With `center`, a column shorter than the window is centred vertically. A
- * taller one starts at the top and scrolls. (Centring with justify-center
- * instead would push the top of a tall column above the scroll area, out of
- * reach.)
- */
-export function ScrollScreen({
-  className,
-  center = false,
-  children,
-}: {
-  className: string;
-  center?: boolean;
-  children: React.ReactNode;
-}) {
-  return (
-    <div className="scroll-thin flex min-h-0 flex-1 flex-col overflow-y-auto">
-      <div className={`mx-auto w-full flex-none ${center ? "my-auto" : ""} ${className}`}>
-        {children}
+    <div className="flex min-h-0 flex-1 flex-col p-4">
+      <div className="dots-sky flex flex-1 items-center justify-center rounded-md border-4 border-ink lg:mx-auto lg:w-full lg:max-w-[1280px]">
+        <p className="rounded-3xl border-4 border-ink bg-paper px-5 pt-2.5 pb-3 text-[18px] font-bold">{label}</p>
       </div>
     </div>
-  );
-}
-
-/** Daily badge: current streak. */
-export function StreakChip({ streak }: { streak: number }) {
-  return (
-    <div className="pill-gold flex items-center gap-1 rounded-full px-3 py-1 text-[13px] font-semibold lg:px-3.5 lg:py-1.5 lg:text-[15px]">
-      <span aria-hidden>🔥</span>
-      <span aria-label={`${streak} day streak`}>{streak}</span>
-    </div>
-  );
-}
-
-/**
- * Practice badge: points banked this session. With `onClick` it is a button
- * that opens the review of this session's answers.
- */
-export function ScoreChip({ score, onClick }: { score: number; onClick?: () => void }) {
-  const className =
-    "pill-gold flex items-center gap-1 rounded-full px-3 py-1 text-[13px] font-semibold lg:px-3.5 lg:py-1.5 lg:text-[15px]";
-  const content = (
-    <>
-      <span aria-hidden>★</span>
-      <span aria-label={`${score} points this session`}>{score}</span>
-    </>
-  );
-  if (!onClick) return <div className={className}>{content}</div>;
-  return (
-    <button
-      type="button"
-      onClick={onClick}
-      title="Review your answers"
-      className={`${className} hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold`}
-    >
-      {content}
-      <span className="sr-only-live">, review your answers</span>
-    </button>
   );
 }
 
@@ -91,9 +21,9 @@ const GITHUB_URL = "https://github.com/byebrianwong";
  */
 export function SiteLinks({ className = "" }: { className?: string }) {
   const link =
-    "flex items-center gap-1.5 rounded px-1 text-lav hover:text-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold";
+    "press flex min-h-9 items-center gap-1.5 rounded px-1 text-ink underline-offset-4 hover:underline";
   return (
-    <nav aria-label="More from Brian Wong" className={`text-[12.5px] lg:text-[13px] ${className}`}>
+    <nav aria-label="More from Brian Wong" className={`text-[12.5px] font-bold whitespace-nowrap lg:text-[13.5px] ${className}`}>
       <a href={ARCADE_URL} className={link}>
         More from Brian&rsquo;s App Arcade
       </a>

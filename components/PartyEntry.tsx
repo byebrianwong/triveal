@@ -3,7 +3,11 @@
 import { useEffect, useRef, useState } from "react";
 import { createPartyRoom, joinPartyRoom } from "@/app/party-actions";
 import { ROOM_CODE_LENGTH } from "@/lib/game/party";
+import { CAST_IDS, drawing } from "@/lib/cast/cast";
+import { Drawing } from "./comic/Drawing";
+import { BOX, ComicButton, TextButton } from "./comic/ui";
 import { focusForTyping } from "./keyboard";
+import { PartyError, PartyShell } from "./PartyShell";
 
 export interface PartyIdentity {
   gameId: string;
@@ -67,75 +71,89 @@ export function PartyEntry({
     else void join();
   }
 
+  const field = "field field-on-pale h-14 w-full rounded-lg px-3.5 text-[19px] font-bold text-ink";
+
   return (
-    <form
-      onSubmit={onSubmit}
-      className="mx-auto flex w-full max-w-sm flex-1 flex-col justify-center gap-5 px-6 py-8"
-    >
-      <h1 className="text-center text-2xl font-bold text-gold">Party mode</h1>
-
-      <div className="flex rounded-full bg-[#181433] p-1 text-sm font-semibold">
-        {(["create", "join"] as const).map((t) => (
-          <button
-            key={t}
-            type="button"
-            onClick={() => {
-              setTab(t);
-              setError(null);
-            }}
-            className={`flex-1 rounded-full py-2 capitalize transition ${
-              tab === t ? "pill-gold" : "text-lav"
-            }`}
-          >
-            {t === "create" ? "Create room" : "Join room"}
-          </button>
-        ))}
-      </div>
-
-      <label className="flex flex-col gap-1 text-sm text-lav">
-        Your name
-        <input
-          ref={nameRef}
-          className="field-dark rounded-lg px-3 py-2 text-base text-cream"
-          value={name}
-          maxLength={24}
-          placeholder="e.g. Ada"
-          onChange={(e) => setName(e.target.value)}
-        />
-      </label>
-
-      {tab === "join" && (
-        <label className="flex flex-col gap-1 text-sm text-lav">
-          Room code
-          <input
-            ref={codeRef}
-            className="field-dark rounded-lg px-3 py-2 text-lg uppercase tracking-[0.3em] text-cream"
-            value={code}
-            maxLength={ROOM_CODE_LENGTH}
-            placeholder="ABCD"
-            autoCapitalize="characters"
-            onChange={(e) => setCode(e.target.value.toUpperCase())}
-          />
-        </label>
-      )}
-
-      {error && (
-        <p className="toast-miss rounded-lg px-3 py-2 text-sm" role="alert">
-          {error}
-        </p>
-      )}
-
-      <button
-        type="submit"
-        className="btn-gold rounded-full py-3 text-base font-bold disabled:cursor-not-allowed"
-        disabled={busy || !canSubmit}
+    <form onSubmit={onSubmit} className="flex min-h-0 flex-1 flex-col">
+      <PartyShell
+        title="Party"
+        aside="Up to 12 players, one room"
+        footer={
+          <>
+            {error && <PartyError>{error}</PartyError>}
+            <ComicButton
+              type="submit"
+              onTang
+              disabled={busy || !canSubmit}
+              className="min-h-[58px] text-[19px]"
+            >
+              {tab === "create" ? "Open the room" : "Go in"}
+            </ComicButton>
+            <TextButton onTang onClick={onCancel} className="self-center keyboard-up:hidden">
+              Back to today&rsquo;s comic
+            </TextButton>
+          </>
+        }
       >
-        {busy ? "…" : tab === "create" ? "Create room" : "Join room"}
-      </button>
+        <main
+          className={`${BOX} dots-sky scroll-thin mx-4 mt-2.5 mb-3 flex min-h-0 flex-1 flex-col overflow-x-hidden overflow-y-auto lg:mx-auto lg:w-full lg:max-w-2xl`}
+        >
+          <div className="mx-auto flex w-full max-w-md flex-none flex-col gap-3.5 p-3.5 lg:pt-6">
+            <div role="group" aria-label="Create or join" className="flex gap-2.5">
+              {(["create", "join"] as const).map((t) => (
+                <ComicButton
+                  key={t}
+                  tone={tab === t ? "sun" : "paper"}
+                  aria-pressed={tab === t}
+                  onClick={() => {
+                    setTab(t);
+                    setError(null);
+                  }}
+                  className="flex-1 !px-1.5"
+                >
+                  {t === "create" ? "Create room" : "Join room"}
+                </ComicButton>
+              ))}
+            </div>
 
-      <button type="button" className="text-center text-sm text-lav underline" onClick={onCancel}>
-        ← Back to daily
-      </button>
+            <label className="flex flex-col gap-1 text-[16px] font-bold">
+              Your name
+              <input
+                ref={nameRef}
+                className={field}
+                value={name}
+                maxLength={24}
+                autoComplete="off"
+                onChange={(e) => setName(e.target.value)}
+              />
+            </label>
+
+            {tab === "join" && (
+              <label className="flex flex-col gap-1 text-[16px] font-bold">
+                Room code
+                <input
+                  ref={codeRef}
+                  className={`${field} !text-[26px] !font-extrabold uppercase tracking-[0.3em]`}
+                  value={code}
+                  maxLength={ROOM_CODE_LENGTH}
+                  autoCapitalize="characters"
+                  autoComplete="off"
+                  spellCheck={false}
+                  onChange={(e) => setCode(e.target.value.toUpperCase())}
+                />
+              </label>
+            )}
+          </div>
+          <div
+            aria-hidden
+            className="mx-auto mt-auto flex w-full max-w-md flex-none flex-wrap justify-center px-2 pb-1 keyboard-up:hidden"
+          >
+            {CAST_IDS.map((who) => (
+              <Drawing key={who} src={drawing(who, "f2")} className="h-[78px] w-[78px] stage-short:h-14 stage-short:w-14" />
+            ))}
+          </div>
+        </main>
+      </PartyShell>
     </form>
   );
 }

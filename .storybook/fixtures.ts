@@ -45,7 +45,7 @@ export const ANSWERS: Record<string, string> = {
   octopus: "Octopus",
 };
 
-/** Guesses the real bank lists as decoys, so the "fair trap" message shows. */
+/** Guesses the real bank lists as decoys, so the "Wrong, but good" caption shows. */
 export const DECOYS: Record<string, string[]> = {
   asteroid: ["comet", "meteorite"],
   octopus: ["squid", "cuttlefish"],
@@ -143,7 +143,7 @@ const PLAYERS: PartyPlayerDto[] = [
 ];
 
 // A full room: 12 is the most players a room takes (MAX_PLAYERS in
-// app/party-actions.ts). The lists are then taller than a phone screen.
+// lib/game/party.ts). The lists are then taller than a phone screen.
 const FULL_ROOM: PartyPlayerDto[] = [
   ...PLAYERS,
   ...["Alan", "Barbara", "Dennis", "Edsger", "Frances", "Hedy", "Ken", "Radia"].map((name, i) => ({

@@ -1,13 +1,13 @@
 /*
- * In the app, Fredoka comes from next/font, which defines --font-fredoka on
+ * In the app, Shantell Sans comes from next/font, which defines --font-shantell on
  * <html> in app/layout.tsx. Stories don't render that layout, so load the same
  * face from Google Fonts and point the same variable at it. The tokens in
  * app/globals.css then resolve as they do in the app.
  */
-@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@300..800&display=swap");
 
 :root {
-  --font-fredoka: "Fredoka", system-ui, sans-serif;
+  --font-shantell: "Shantell Sans";
 }
 
 /*

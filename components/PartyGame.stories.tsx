@@ -62,13 +62,13 @@ export const NotSetUp: Story = {
     mocked(partyRealtimeConfigured).mockReturnValue(false);
   },
   play: async ({ canvas }) => {
-    await canvas.findByText("Party mode isn't set up yet");
+    await canvas.findByText("Party mode isn’t set up yet");
   },
 };
 
 export const CreateRoom: Story = {
   play: async ({ canvas }) => {
-    await canvas.findByRole("heading", { name: "Party mode" });
+    await canvas.findByRole("heading", { name: "Party" });
     const name = canvas.getByRole("textbox", { name: "Your name" });
     await waitFor(() => expect(name).toHaveFocus());
   },
@@ -99,7 +99,7 @@ export const LobbyFullRoom: Story = {
     inRoom(PARTY_IDENTITY_HOST, PARTY_LOBBY_FULL);
   },
   play: async ({ canvas, canvasElement }) => {
-    await canvas.findByText("Players (12)");
+    await canvas.findByText("12 players");
     await expectNothingCutOff(canvasElement);
   },
 };
@@ -113,14 +113,14 @@ export const LobbyAsGuest: Story = {
   },
 };
 
-/** The host's view mid-round: guess box, reveal button, live scores. */
+/** The host's view mid-round: guess box, next-clue button, live scores. */
 export const RoundInPlay: Story = {
   beforeEach() {
     inRoom(PARTY_IDENTITY_HOST, PARTY_ROUND_IN_PLAY);
   },
   play: async ({ canvas }) => {
     await canvas.findByText(PRACTICE_PUZZLE.clues[1]);
-    await expect(canvas.getByRole("button", { name: "Reveal next clue" })).toBeVisible();
+    await expect(canvas.getByRole("button", { name: "Next clue for everyone, worth 6" })).toBeVisible();
   },
 };
 
@@ -134,7 +134,7 @@ export const LockedOut: Story = {
     });
   },
   play: async ({ canvas }) => {
-    const box = await canvas.findByPlaceholderText("Locked out — wait for the next clue");
+    const box = await canvas.findByPlaceholderText("Locked out until the next clue");
     await expect(box).toBeDisabled();
   },
 };
@@ -145,7 +145,7 @@ export const RoundResolved: Story = {
     inRoom(PARTY_IDENTITY_HOST, PARTY_ROUND_RESOLVED);
   },
   play: async ({ canvas, canvasElement }) => {
-    await canvas.findByText("won this round!", { exact: false });
+    await canvas.findByRole("heading", { name: "Grace got it first!" });
     await canvas.findByRole("img", { name: ANSWER_INFO.octopus.image.alt });
     await expect(canvas.getByRole("button", { name: /Next round/ })).toBeVisible();
     // Three clues, the picture and the scores are taller than both sizes
@@ -159,17 +159,17 @@ export const FinalResults: Story = {
     inRoom(PARTY_IDENTITY_HOST, PARTY_FINISHED);
   },
   play: async ({ canvas }) => {
-    await canvas.findByText("🥇 Grace wins!");
+    await canvas.findByRole("heading", { name: "Grace wins!" });
   },
 };
 
-/** Twelve players' standings. On a phone they scroll instead of centring. */
+/** Twelve players' standings. The top three stand on the podium. */
 export const FinalResultsFullRoom: Story = {
   beforeEach() {
     inRoom(PARTY_IDENTITY_HOST, PARTY_FINISHED_FULL);
   },
   play: async ({ canvas, canvasElement }) => {
-    await canvas.findByText("🥇 Grace wins!");
+    await canvas.findByRole("heading", { name: "Grace wins!" });
     await expectNothingCutOff(canvasElement);
   },
 };
