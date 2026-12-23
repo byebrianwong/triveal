@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { DAILY_PUZZLE, ROUND_LOST, ROUND_WON } from "../.storybook/fixtures";
 import { ClueRecap } from "./ClueRecap";
 
-/** The clues a player saw, kept on screen after the round ends. */
+/** The clues, kept on screen after the round ends. */
 const meta = {
   title: "Components/Clue recap",
   component: ClueRecap,
@@ -21,7 +21,12 @@ type Story = StoryObj<typeof meta>;
 
 export const EveryClue: Story = {};
 
-/** Solved early: unseen clues stay hidden, and the heading says "2 of 4". */
+/** Solved on clue 2: the other two clues follow under their own heading. */
 export const SolvedEarly: Story = {
+  args: { lastClueIndex: 1, wrongGuesses: ROUND_WON.wrongGuesses, showUnseen: true },
+};
+
+/** Gave up on clue 2: unseen clues stay hidden, and the heading says "2 of 4". */
+export const GaveUpEarly: Story = {
   args: { lastClueIndex: 1, wrongGuesses: ROUND_WON.wrongGuesses },
 };

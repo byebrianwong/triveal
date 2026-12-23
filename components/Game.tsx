@@ -244,6 +244,7 @@ export function Game({ puzzle, config }: { puzzle: PuzzleDto; config: GameConfig
                       clues={puzzle.clues}
                       lastClueIndex={round.clueIndex}
                       wrongGuesses={round.wrongGuesses}
+                      showUnseen={round.status === "won"}
                     />
                   </div>
                 </div>

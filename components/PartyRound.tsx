@@ -33,6 +33,16 @@ function Scoreboard({ state, playerId }: { state: PartyStateDto; playerId: strin
   );
 }
 
+/** One clue in a party round, led by the points it is worth. */
+function PartyClue({ index, text, live = false }: { index: number; text: string; live?: boolean }) {
+  return (
+    <li className={`rounded-lg px-4 py-3 text-cream ${live ? "clue-live" : "clue-past"}`}>
+      <span className="mr-2 text-xs font-bold text-gold-lt">{clueValue(index)}</span>
+      {text}
+    </li>
+  );
+}
+
 interface PartyRoundProps {
   state: PartyStateDto;
   playerId: string;
@@ -139,18 +149,10 @@ function RoundView({ state, playerId, onLeave }: PartyRoundProps) {
         </span>
       </div>
 
-      {/* Clue ladder — only revealed clues are ever sent to the client. */}
+      {/* Clue ladder. The server withholds later clues until the round ends. */}
       <ol className="flex flex-col gap-2">
         {round.revealedClues.map((text, i) => (
-          <li
-            key={i}
-            className={`rounded-lg px-4 py-3 text-cream ${
-              i === round.clueIndex && !resolved ? "clue-live" : "clue-past"
-            }`}
-          >
-            <span className="mr-2 text-xs font-bold text-gold-lt">{clueValue(i)}</span>
-            {text}
-          </li>
+          <PartyClue key={i} index={i} text={text} live={i === round.clueIndex && !resolved} />
         ))}
       </ol>
 
@@ -241,6 +243,20 @@ function RoundView({ state, playerId, onLeave }: PartyRoundProps) {
       )}
       {!state.youAreHost && resolved && (
         <p className="text-center text-sm text-lav">Waiting for the host to continue…</p>
+      )}
+
+      {/* Below the host's button, so "Next round" stays next to the answer. */}
+      {resolved && round.unseenClues.length > 0 && (
+        <section>
+          <h3 className="mb-2 text-xs font-semibold uppercase tracking-wide text-lav-dim">
+            Clues you didn&rsquo;t get to
+          </h3>
+          <ol className="flex flex-col gap-2">
+            {round.unseenClues.map((text, i) => (
+              <PartyClue key={i} index={round.revealedClues.length + i} text={text} />
+            ))}
+          </ol>
+        </section>
       )}
 
       <div className="mt-2 border-t border-[#362f63] pt-3">

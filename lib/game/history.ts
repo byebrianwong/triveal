@@ -28,8 +28,8 @@ export interface HistoryEntry {
   solvedClueIndex: number | null;
   clueCount: number;
   /**
-   * Only the clues the player reached. Unreached clues are left out so the
-   * review never spoils them (the same rule as the post-round recap).
+   * Only the clues the player reached before the round ended. The result
+   * screen also shows the rest after a solve, but they are not stored here.
    */
   cluesSeen: string[];
   wrongGuesses: WrongGuess[];

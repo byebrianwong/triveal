@@ -5,6 +5,8 @@
  * moment a question opens and again after every new clue, and Enter moves on
  * from the practice result. Touchscreens keep the old behaviour, because
  * focusing the field there would pop the on-screen keyboard over the clues.
+ *
+ * Also covers which clues show once the round is over.
  */
 
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -133,6 +135,35 @@ describe("Game keyboard play", () => {
     });
     expect(screen.getByText("Answer: Salt")).toBeTruthy();
     expect(screen.queryByRole("textbox", { name: "Your answer" })).toBeNull();
+  });
+});
+
+describe("Game clues after the round", () => {
+  it("shows the clues the player didn't get to after a correct answer", async () => {
+    stubPointer("fine");
+    vi.mocked(checkGuess).mockResolvedValue({ correct: true, kind: "exact", close: false });
+    render(<Game puzzle={PUZZLE} config={CONFIG} />);
+    expect(screen.queryByText("Clue two")).toBeNull();
+
+    fireEvent.change(answerBox(), { target: { value: "Salt" } });
+    await act(async () => {
+      fireEvent.click(screen.getByRole("button", { name: /Lock in your guess/ }));
+    });
+
+    expect(screen.getByText("Answer: Salt")).toBeTruthy();
+    for (const clue of PUZZLE.clues) expect(screen.getByText(clue)).toBeTruthy();
+  });
+
+  it("keeps them hidden when the player gives up", async () => {
+    stubPointer("fine");
+    render(<Game puzzle={PUZZLE} config={CONFIG} />);
+    await act(async () => {
+      fireEvent.click(screen.getByRole("button", { name: "Give up" }));
+    });
+
+    expect(screen.getByText("Answer: Salt")).toBeTruthy();
+    expect(screen.getByText("Clue one")).toBeTruthy();
+    expect(screen.queryByText("Clue two")).toBeNull();
   });
 });
 

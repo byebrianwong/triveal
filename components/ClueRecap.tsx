@@ -8,41 +8,61 @@ interface ClueRecapProps {
   /** 0-based index of the last clue the player actually reached. */
   lastClueIndex: number;
   wrongGuesses: WrongGuess[];
+  /**
+   * Also list the clues the player never reached. Set it when they solved the
+   * question. Leave it off when they gave up, so the question still has unseen
+   * clues if it comes up again in practice.
+   */
+  showUnseen?: boolean;
 }
 
+const HEADING = "mb-2 text-[10.5px] uppercase tracking-[2px] text-lav lg:mb-3 lg:text-[12.5px]";
+
 /**
- * The clue history, kept on screen once the round is over — the reveal used to
- * replace the ladder outright, so the clues you were shown vanished the moment
- * you needed them to make sense of the answer.
- *
- * Only the clues the player reached: ones they never unlocked stay unspoiled,
- * so a question met again in practice still has something left to give.
+ * The clues, kept on screen once the round is over so the player can check
+ * them against the answer. The clues they saw come first, with any wrong
+ * guesses. After a solve, the rest of the clues follow under their own heading.
  */
-export function ClueRecap({ clues, lastClueIndex, wrongGuesses }: ClueRecapProps) {
-  const shown = clues.slice(0, lastClueIndex + 1);
-  if (shown.length === 0) return null;
+export function ClueRecap({ clues, lastClueIndex, wrongGuesses, showUnseen = false }: ClueRecapProps) {
+  const seenCount = lastClueIndex + 1;
+  const seen = clues.slice(0, seenCount);
+  const unseen = clues.slice(seenCount);
+  if (seen.length === 0) return null;
 
   return (
-    <section className="mt-7 w-full text-left lg:mt-8">
-      <h3 className="mb-2 text-[10.5px] uppercase tracking-[2px] text-lav lg:mb-3 lg:text-[12.5px]">
-        Clues you saw
-        {shown.length < clues.length && (
-          <span className="normal-case tracking-normal text-lav-lt">
-            {" "}
-            · {shown.length} of {clues.length}
-          </span>
-        )}
-      </h3>
-      <div className="flex flex-col gap-2.5 lg:gap-3">
-        {shown.map((text, i) => (
-          <PastClue
-            key={i}
-            index={i}
-            text={text}
-            miss={wrongGuesses.find((g) => g.clueIndex === i)}
-          />
-        ))}
-      </div>
-    </section>
+    <>
+      <section className="mt-7 w-full text-left lg:mt-8">
+        <h3 className={HEADING}>
+          Clues you saw
+          {unseen.length > 0 && (
+            <span className="normal-case tracking-normal text-lav-lt">
+              {" "}
+              · {seen.length} of {clues.length}
+            </span>
+          )}
+        </h3>
+        <div className="flex flex-col gap-2.5 lg:gap-3">
+          {seen.map((text, i) => (
+            <PastClue
+              key={i}
+              index={i}
+              text={text}
+              miss={wrongGuesses.find((g) => g.clueIndex === i)}
+            />
+          ))}
+        </div>
+      </section>
+
+      {showUnseen && unseen.length > 0 && (
+        <section className="mt-6 w-full text-left lg:mt-7">
+          <h3 className={HEADING}>Clues you didn&rsquo;t get to</h3>
+          <div className="flex flex-col gap-2.5 lg:gap-3">
+            {unseen.map((text, i) => (
+              <PastClue key={i} index={seenCount + i} text={text} />
+            ))}
+          </div>
+        </section>
+      )}
+    </>
   );
 }
