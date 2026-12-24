@@ -106,7 +106,7 @@ describe("DailyGame's character", () => {
     );
     await openDaily();
     await act(async () => {});
-    fireEvent.click(screen.getByRole("button", { name: "Good question" }));
+    fireEvent.click(screen.getByRole("button", { name: "Fun" }));
     expect(screen.getByText("The reindeer has been told.")).toBeTruthy();
     // Looking at an old result is not a new visit.
     expect(saved(HOST_KEY).who).toBe("pig");

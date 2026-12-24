@@ -5,7 +5,9 @@ import { commentOnRating, rateQuestion } from "@/app/actions";
 import { drawing, type CastId } from "@/lib/cast/cast";
 import type { RoundState } from "@/lib/game/roundState";
 import {
+  DIFFICULTY_TAGS,
   TAG_INFO,
+  parseTags,
   tagsForRating,
   tagsToOffer,
   toggleClue,
@@ -19,13 +21,15 @@ import { Drawing } from "./comic/Drawing";
 import { BOX, ComicButton } from "./comic/ui";
 
 /**
- * The character's three faces under a finished round: was that question bad,
- * okay or good?
+ * Two questions under a finished round: was it fun, and how hard was it? They
+ * are separate because an easy question can be fun and a hard one can be dull.
+ * The character's three faces answer the first.
  *
- * One tap on a face is a complete rating. After it, quick options ask why
- * ("Too easy", "Wrong fact"), and an option about a clue asks which clue. The
- * player can pick several. Every tap saves on its own, so there is no submit
- * button and leaving at any point loses nothing.
+ * One tap on a face is a complete rating. The difficulty question appears after
+ * it, along with quick options ("Boring clue", "Wrong fact"). The player can
+ * pick several options, and one about a clue asks which clue. Every tap saves
+ * on its own, so there is no submit button and leaving at any point loses
+ * nothing.
  *
  * Changing your mind revises the rating you already sent rather than adding
  * another. What you chose is remembered locally, so re-opening a finished daily
@@ -51,7 +55,9 @@ function readRemembered(questionId: string): RememberedRating | null {
     const raw = localStorage.getItem(STORE_KEY);
     if (!raw) return null;
     const all = JSON.parse(raw) as Record<string, RememberedRating>;
-    return all[questionId] ?? null;
+    const found = all[questionId];
+    // Parsed because the browser may remember options that were since renamed.
+    return found ? { ...found, tags: parseTags(found.tags) } : null;
   } catch {
     return null;
   }
@@ -72,21 +78,20 @@ function remember(questionId: string, value: RememberedRating) {
   }
 }
 
-const OPTIONS_PROMPT: Record<RatingValue, string> = {
-  bad: "What was wrong? Pick any that fit.",
-  okay: "What would make it better? Pick any that fit.",
-  good: "What did you like? Pick any that fit.",
-};
+const FUN_QUESTION = "Was it fun?";
+const DIFFICULTY_QUESTION = "How hard was it?";
+const OPTIONS_PROMPT = "Anything else? Pick any that fit.";
 
 /** The character's face for each rating, and the word under it. */
 const FACE = {
-  bad: ["f0", "Bad"],
+  bad: ["f0", "Not fun"],
   okay: ["f1", "Okay"],
-  good: ["f2", "Good"],
+  good: ["f2", "Fun"],
 } as const satisfies Record<RatingValue, readonly [string, string]>;
 
 const CHIP = "press min-h-[38px] rounded-lg border-[3px] border-ink px-2.5 text-[15px] font-bold leading-[1.1]";
 const chipTone = (on: boolean) => (on ? "bg-tang" : "bg-paper");
+const PROMPT = "text-center text-[15.5px] font-bold leading-[1.25]";
 
 export function RateQuestion({
   who,
@@ -206,9 +211,9 @@ export function RateQuestion({
   return (
     <section className={`${BOX} dots-sun px-3 pt-3 pb-3.5`}>
       <h3 className="text-center text-[19px] font-extrabold leading-[1.2]">
-        {choice ? `The ${who} has been told.` : "How was this question?"}
+        {choice ? `The ${who} has been told.` : FUN_QUESTION}
       </h3>
-      <div className="mt-2 flex justify-center gap-3.5" role="group" aria-label="Rate this question">
+      <div className="mt-2 flex justify-center gap-3.5" role="group" aria-label={FUN_QUESTION}>
         {RATING_VALUES.map((value) => {
           const [face, word] = FACE[value];
           return (
@@ -229,11 +234,28 @@ export function RateQuestion({
 
       {choice && (
         <div className="mt-3 flex flex-col items-center gap-2.5">
-          <p className="text-center text-[15.5px] font-bold leading-[1.25]">{OPTIONS_PROMPT[choice]}</p>
+          <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2">
+            <span className={PROMPT}>{DIFFICULTY_QUESTION}</span>
+            <div className="flex gap-2" role="group" aria-label={DIFFICULTY_QUESTION}>
+              {DIFFICULTY_TAGS.map((tag) => (
+                <button
+                  key={tag}
+                  type="button"
+                  onClick={() => changeTags(toggleTag(tags, tag, cluesSeen))}
+                  aria-pressed={Boolean(tags[tag])}
+                  className={`${CHIP} ${chipTone(Boolean(tags[tag]))}`}
+                >
+                  {TAG_INFO[tag].label}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <p className={`mt-1 ${PROMPT}`}>{OPTIONS_PROMPT}</p>
           <div
             className="flex flex-wrap justify-center gap-2"
             role="group"
-            aria-label={OPTIONS_PROMPT[choice]}
+            aria-label={OPTIONS_PROMPT}
           >
             {offered.map((tag) => (
               <button
@@ -303,7 +325,7 @@ export function RateQuestion({
   );
 }
 
-/** "Which clue gave it away? 1 2 3". Lists only the clues the player saw. */
+/** "Which clue was boring? 1 2 3". Lists only the clues the player saw. */
 function CluePicker({
   tag,
   cluesSeen,

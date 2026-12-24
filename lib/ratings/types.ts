@@ -1,8 +1,9 @@
 /**
- * Post-round question feedback: three faces (bad / okay / good), then quick
- * options that say why (tags.ts) and an optional note. A rating also records
- * how the round went: the mode, whether and on which clue the player solved
- * it, and what they guessed wrong. The player does nothing extra for those.
+ * Post-round question feedback: three faces for how fun it was (stored as
+ * bad / okay / good), then how hard it was, quick options (both in tags.ts) and
+ * an optional note. A rating also records how the round went: the mode, whether
+ * and on which clue the player solved it, and what they guessed wrong. The
+ * player does nothing extra for those.
  *
  * Pure types and helpers only — no React, no Supabase, same rule as lib/game.
  */
@@ -44,7 +45,7 @@ export interface RatingRecord {
   mode: RatingMode;
   /** Whether the rater solved the round they are rating. */
   solved: boolean;
-  /** The quick options picked, with the clues each one is about. */
+  /** The difficulty and quick options picked, with the clues each one is about. */
   tags: RatingTags;
   /** 1-based clue the rater solved on. Null if unsolved, or if the rating predates this field. */
   solvedClue: number | null;

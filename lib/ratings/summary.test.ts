@@ -94,15 +94,41 @@ describe("summarize", () => {
 describe("quick options", () => {
   it("counts each option and the clues it was about, most common first", () => {
     const [salt] = summarize([
-      rating("salt", "bad", { tags: { "wrong-fact": [3] } }),
-      rating("salt", "bad", { tags: { "too-easy": [1] } }),
-      rating("salt", "okay", { tags: { "too-easy": [1, 2] } }),
-      rating("salt", "okay", { tags: { "too-easy": [] } }),
+      rating("salt", "good", { tags: { "wrong-fact": [3] } }),
+      rating("salt", "bad", { tags: { "dull-clue": [1] } }),
+      rating("salt", "okay", { tags: { "dull-clue": [1, 2] } }),
+      rating("salt", "okay", { tags: { "dull-clue": [] } }),
     ]);
 
     expect(salt.tags).toEqual([
-      { tag: "too-easy", count: 3, clues: { 1: 2, 2: 1 } },
-      { tag: "wrong-fact", count: 1, clues: { 3: 1 } },
+      { tag: "dull-clue", count: 3, notGood: 3, clues: { 1: 2, 2: 1 } },
+      { tag: "wrong-fact", count: 1, notGood: 0, clues: { 3: 1 } },
+    ]);
+  });
+
+  it("tells an easy question people enjoyed from one they didn't", () => {
+    const [salt] = summarize([
+      rating("salt", "good", { tags: { easy: [] } }),
+      rating("salt", "bad", { tags: { easy: [] } }),
+      rating("salt", "good", { tags: { medium: [] } }),
+    ]);
+
+    expect(salt.tags.map((t) => [t.tag, t.count, t.notGood])).toEqual([
+      ["easy", 2, 1],
+      ["medium", 1, 0],
+    ]);
+  });
+
+  it("blames an easy question on the clue it was solved on, and does so only for easy", () => {
+    const [salt] = summarize([
+      rating("salt", "bad", { tags: { easy: [] }, solvedClue: 1 }),
+      rating("salt", "bad", { tags: { easy: [] }, solved: false }),
+      rating("salt", "bad", { tags: { hard: [] }, solvedClue: 4 }),
+    ]);
+
+    expect(salt.tags.map((t) => [t.tag, t.clues])).toEqual([
+      ["easy", { 1: 1 }],
+      ["hard", {}],
     ]);
   });
 
@@ -129,11 +155,11 @@ describe("quick options", () => {
 
   it("narrows to the questions given one option", () => {
     const summaries = summarize([
-      rating("salt", "bad", { tags: { "too-easy": [] } }),
-      rating("octopus", "bad", { tags: { "too-hard": [] } }),
+      rating("salt", "bad", { tags: { easy: [] } }),
+      rating("octopus", "bad", { tags: { hard: [] } }),
     ]);
 
-    expect(withTag(summaries, "too-easy").map((s) => s.questionId)).toEqual(["salt"]);
+    expect(withTag(summaries, "easy").map((s) => s.questionId)).toEqual(["salt"]);
   });
 });
 
@@ -179,14 +205,14 @@ describe("overallTotals", () => {
     const totals = overallTotals(
       summarize([
         rating("salt", "good", { comment: "nice one" }),
-        rating("salt", "bad", { tags: { "too-easy": [1] } }),
-        rating("octopus", "okay", { tags: { "too-easy": [], confusing: [2] } }),
+        rating("salt", "bad", { tags: { easy: [] } }),
+        rating("octopus", "okay", { tags: { easy: [], confusing: [2] } }),
       ]),
     );
 
     expect(totals).toEqual({
       counts: { bad: 1, okay: 1, good: 1 },
-      tags: { "too-easy": 2, confusing: 1 },
+      tags: { easy: 2, confusing: 1 },
       comments: 1,
       questions: 2,
       ratings: 3,

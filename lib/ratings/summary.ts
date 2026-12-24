@@ -17,11 +17,17 @@ export interface RatingComment {
   createdAt: string;
 }
 
-/** How often one quick option was picked for a question. */
+/** How often one difficulty or quick option was picked for a question. */
 export interface TagCount {
   tag: RatingTag;
   count: number;
-  /** Clue number (1-based) → how many raters said the option is about that clue. */
+  /** How many of those raters gave a bad or okay face. */
+  notGood: number;
+  /**
+   * Clue number (1-based) → how many raters said the option is about that clue.
+   * For "easy" it is the clue they solved on, which is probably the one that
+   * gave the answer away. Players aren't asked.
+   */
   clues: Record<number, number>;
 }
 
@@ -35,7 +41,7 @@ export interface QuestionRatingSummary {
   solved: number;
   /** Clue number (1-based) → how many raters solved on it. Older ratings don't say. */
   solvedOnClue: Record<number, number>;
-  /** Quick options picked, most common first. */
+  /** Difficulties and quick options picked, most common first. */
   tags: TagCount[];
   /** Wrong guesses by raters who said their answer should count, without repeats. */
   disputedGuesses: string[];
@@ -56,11 +62,13 @@ function addTags(s: QuestionRatingSummary, r: RatingRecord) {
     if (!clues) continue;
     let entry = s.tags.find((t) => t.tag === tag);
     if (!entry) {
-      entry = { tag, count: 0, clues: {} };
+      entry = { tag, count: 0, notGood: 0, clues: {} };
       s.tags.push(entry);
     }
     entry.count += 1;
+    if (r.rating !== "good") entry.notGood += 1;
     for (const clue of clues) increment(entry.clues, clue);
+    if (tag === "easy" && r.solvedClue !== null) increment(entry.clues, r.solvedClue);
   }
   if (r.tags["answer-rejected"]) {
     s.disputedGuesses = [...new Set([...s.disputedGuesses, ...r.wrongGuesses])];
