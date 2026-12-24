@@ -36,16 +36,16 @@ export interface GameConfig {
   who: CastId;
   /** Said on the first clue when a new character takes over. */
   greeting?: string;
-  /** Which question this is, e.g. "No. 32" or "Practice". */
-  issue: string;
-  /** Top right: the streak on the daily, points in practice. */
+  /** The daily's number, e.g. "No. 32". Other questions show only their category. */
+  issue?: string;
+  /** Top right: the streak on the daily, points in endless play. */
   badge?: string;
   /** Restored in-progress or finished round (daily resume). */
   restoredRound?: RoundState | null;
   onRoundChange?: (round: RoundState) => void;
   /** Called once when a round finishes (not for a restored finished round). */
   onResolved?: (round: RoundState, answer: string) => void;
-  /** The other single-player mode: practice on the daily, the daily in practice. */
+  /** The other single-player mode: endless play on the daily, the daily in endless play. */
   otherMode: GameLink;
   /** Links to the party and the past answers. */
   links: GameLink[];
@@ -172,9 +172,13 @@ export function Game({ puzzle, config }: { puzzle: PuzzleDto; config: GameConfig
       <header className="flex flex-none items-center gap-3 px-4 pt-[9px] lg:mx-auto lg:w-full lg:max-w-[1344px] lg:gap-5 lg:px-8 lg:pt-3.5 lg:pb-2.5 keyboard-up:hidden">
         <h1 className="text-[34px] font-extrabold leading-[1.15] lg:text-[46px] lg:leading-[1.1]">Triveal</h1>
         <p className="text-[14px] font-bold leading-[1.2] lg:text-[18px]">
-          {config.issue}
-          <br className="lg:hidden" />
-          <span className="hidden lg:inline">, </span>
+          {config.issue && (
+            <>
+              {config.issue}
+              <br className="lg:hidden" />
+              <span className="hidden lg:inline">, </span>
+            </>
+          )}
           {puzzle.category}
         </p>
         {wide && (

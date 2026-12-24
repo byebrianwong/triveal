@@ -130,7 +130,7 @@ export const Sharing: Story = {
     seedToday(ROUND_WON);
   },
   play: async ({ canvas, userEvent }) => {
-    await userEvent.click(await canvas.findByRole("button", { name: /Share your comic/ }));
+    await userEvent.click(await canvas.findByRole("button", { name: "Share" }));
     // The browser draws the picture itself, which can take over a second.
     const picture = await canvas.findByRole(
       "img",

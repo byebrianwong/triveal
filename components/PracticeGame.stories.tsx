@@ -4,7 +4,7 @@ import { ANSWER_INFO, PRACTICE_PUZZLE } from "../.storybook/fixtures";
 import { PracticeGame } from "./PracticeGame";
 import { StageFrame } from "./StageFrame";
 
-/** Endless practice: a round, then the result with the running session score. */
+/** Endless play, after "Play more questions": a round, then the result with the running session score. */
 const meta = {
   title: "Screens/Practice",
   component: PracticeGame,

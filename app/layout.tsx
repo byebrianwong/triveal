@@ -11,7 +11,7 @@ const shantell = Shantell_Sans({
 export const metadata: Metadata = {
   title: "Triveal",
   description:
-    "A daily trivia game of counting-down clues. Guess early for glory, or wait for the giveaway.",
+    "A trivia game of counting-down clues. Guess early for glory, or wait for the giveaway.",
 };
 
 export const viewport: Viewport = {

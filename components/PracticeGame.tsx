@@ -14,7 +14,7 @@ import { greeting, hostForQuestion } from "./hostStore";
 import { ResultActions } from "./ResultActions";
 
 /**
- * Endless solo practice: random verified questions, one after another.
+ * Endless solo play, reached from "Play more questions": random verified questions, one after another.
  * No streak. Every finished round goes into the play history, and the
  * session score comes from there, so it survives a reload.
  */
@@ -85,7 +85,6 @@ export function PracticeGame({
     mode: "practice",
     who: question.visit.who,
     greeting: greeting(question.visit),
-    issue: "Practice",
     badge: plural(sessionScore, "point"),
     onResolved,
     otherMode: { label: "Today’s comic", onClick: onExit },
@@ -97,7 +96,6 @@ export function PracticeGame({
       <ResultActions
         main={{ label: "Next question", onClick: loadNext }}
         other={{ label: "Today’s comic", onClick: onExit }}
-        enter="main"
       />
     ),
     resultTotals: () => (

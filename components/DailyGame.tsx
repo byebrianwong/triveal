@@ -146,16 +146,15 @@ export function DailyGame({
     restoredRound: restored,
     onRoundChange,
     onResolved,
-    otherMode: { label: "Practice", onClick: onEnterPractice },
+    otherMode: { label: "More questions", onClick: onEnterPractice },
     links: [
       { label: "Party", onClick: onEnterParty },
       { label: "Back issues", onClick: onOpenHistory },
     ],
     resultActions: (round) => (
       <ResultActions
-        main={{ label: "Share your comic", onClick: () => setSharing(round) }}
-        other={{ label: "Practice", onClick: onEnterPractice }}
-        enter="other"
+        main={{ label: "Play more questions", onClick: onEnterPractice }}
+        other={{ label: "Share", onClick: () => setSharing(round) }}
       />
     ),
     resultTotals: (round) => (

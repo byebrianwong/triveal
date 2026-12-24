@@ -4,8 +4,10 @@
 
 A trivia game of counting-down clues. One hidden answer, four clues revealed
 one at a time — hardest first, giveaway last. Guess early for more points,
-but wrong guesses cost you. Two modes share one verified question bank:
-a Wordle-style **daily** and a Jackbox-style **party** mode (rooms + realtime).
+but wrong guesses cost you. Three modes share one verified question bank: a
+Wordle-style **daily**, **more questions** one after another for as long as
+you like (called `practice` in the code), and a Jackbox-style **party** mode
+(rooms + realtime).
 
 ## Scoring
 
@@ -29,8 +31,8 @@ every new clue, so you can start typing straight away.
 |---|---|---|
 | Question | Enter | Guess |
 | Question | Tab to *Next clue* or *Give up*, then Enter | Skip a clue, or give up |
-| Daily result | Enter | Practice more questions |
-| Practice result | Enter | Next question |
+| Daily result | Enter | Play more questions |
+| Result after any other question | Enter | Next question |
 | Party entry | Enter | Create or join the room |
 | Party lobby (host) | Enter | Start the game |
 | Party round over (host) | Enter | Next round |
