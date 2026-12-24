@@ -157,7 +157,7 @@ const FULL_ROOM: PartyPlayerDto[] = [
 function standings(scores: Record<string, number>, players = PLAYERS): PartyStanding[] {
   return players.map((p) => ({ playerId: p.id, name: p.name, score: scores[p.id] ?? 0 }))
     .sort((a, b) => b.score - a.score)
-    .map((s, i) => ({ ...s, rank: i + 1 }));
+    .map((s, _, all) => ({ ...s, rank: all.findIndex((o) => o.score === s.score) + 1 }));
 }
 
 const MID_GAME_SCORES = { p1: 8, p2: 14, p3: 6, p4: 10 };
@@ -222,6 +222,11 @@ export const PARTY_FINISHED: PartyStateDto = {
   players: PLAYERS.map((p) => ({ ...p, score: FINAL_SCORES[p.id as keyof typeof FINAL_SCORES] })),
   round: null,
   standings: standings(FINAL_SCORES),
+};
+
+export const PARTY_FINISHED_TIE: PartyStateDto = {
+  ...PARTY_FINISHED,
+  standings: standings({ p1: 20, p2: 20, p3: 8, p4: 0 }),
 };
 
 export const PARTY_LOBBY_FULL: PartyStateDto = {

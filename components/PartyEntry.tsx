@@ -42,24 +42,26 @@ export function PartyEntry({
     setBusy(true);
     setError(null);
     try {
-      const { gameId, playerId } = await createPartyRoom(name);
-      onEntered({ gameId, playerId });
-    } catch (e) {
-      setError(e instanceof Error ? e.message : "Could not create the room.");
-      setBusy(false);
+      const room = await createPartyRoom(name);
+      if (room.ok) return onEntered({ gameId: room.gameId, playerId: room.playerId });
+      setError(room.error);
+    } catch {
+      setError("Could not create the room. Check your connection and try again.");
     }
+    setBusy(false);
   }
 
   async function join() {
     setBusy(true);
     setError(null);
     try {
-      const { gameId, playerId } = await joinPartyRoom(code, name);
-      onEntered({ gameId, playerId });
-    } catch (e) {
-      setError(e instanceof Error ? e.message : "Could not join the room.");
-      setBusy(false);
+      const room = await joinPartyRoom(code, name);
+      if (room.ok) return onEntered({ gameId: room.gameId, playerId: room.playerId });
+      setError(room.error);
+    } catch {
+      setError("Could not join the room. Check your connection and try again.");
     }
+    setBusy(false);
   }
 
   const canSubmit = name.trim().length > 0 && (tab === "create" || code.trim().length === ROOM_CODE_LENGTH);

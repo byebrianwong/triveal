@@ -7,6 +7,7 @@ import {
   ANSWER_INFO,
   PARTY_FINISHED,
   PARTY_FINISHED_FULL,
+  PARTY_FINISHED_TIE,
   PARTY_IDENTITY_GUEST,
   PARTY_IDENTITY_HOST,
   PARTY_LOBBY,
@@ -160,6 +161,16 @@ export const FinalResults: Story = {
   },
   play: async ({ canvas }) => {
     await canvas.findByRole("heading", { name: "Grace wins!" });
+  },
+};
+
+/** Two players level on points share the top step. */
+export const FinalResultsTie: Story = {
+  beforeEach() {
+    inRoom(PARTY_IDENTITY_HOST, PARTY_FINISHED_TIE);
+  },
+  play: async ({ canvas }) => {
+    await canvas.findByRole("heading", { name: "It’s a tie!" });
   },
 };
 
