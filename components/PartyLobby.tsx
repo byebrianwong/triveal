@@ -26,11 +26,14 @@ export function PartyLobby({
     setBusy(true);
     setError(null);
     try {
-      await startPartyGame(state.gameId, playerId);
-    } catch (e) {
-      setError(e instanceof Error ? e.message : "Could not start.");
-      setBusy(false);
+      const started = await startPartyGame(state.gameId, playerId);
+      // Stays busy on success, until the room's state brings in round one.
+      if (started.ok) return;
+      setError(started.error);
+    } catch {
+      setError("Could not start the game. Check your connection and try again.");
     }
+    setBusy(false);
   }
 
   const canStart = state.youAreHost && !busy && state.players.length >= 1;

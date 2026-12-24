@@ -13,6 +13,8 @@ import { getPartyState, type PartyStateDto } from "@/app/party-actions";
 export function usePartyState(gameId: string | null, playerId: string | null) {
   const [state, setState] = useState<PartyStateDto | null>(null);
   const [error, setError] = useState<string | null>(null);
+  /** The last refresh didn't get through. The next poll tries again. */
+  const [lostConnection, setLostConnection] = useState(false);
   const inFlight = useRef(false);
 
   const refresh = useCallback(async () => {
@@ -20,10 +22,15 @@ export function usePartyState(gameId: string | null, playerId: string | null) {
     inFlight.current = true;
     try {
       const next = await getPartyState(gameId, playerId);
-      setState(next);
-      setError(null);
-    } catch (e) {
-      setError(e instanceof Error ? e.message : "Lost connection to the game.");
+      if ("error" in next) {
+        setError(next.error);
+      } else {
+        setState(next);
+        setLostConnection(false);
+        setError(null);
+      }
+    } catch {
+      setLostConnection(true);
     } finally {
       inFlight.current = false;
     }
@@ -72,5 +79,9 @@ export function usePartyState(gameId: string | null, playerId: string | null) {
     };
   }, [gameId, playerId, refresh]);
 
-  return { state, error, refresh };
+  // Someone already in a game stays on it through a dropped connection.
+  // The last room's state is dropped as soon as the player is in another one.
+  const current = state?.gameId === gameId ? state : null;
+  const unreachable = lostConnection && !current ? "Lost connection to the game." : null;
+  return { state: current, error: error ?? unreachable, refresh };
 }

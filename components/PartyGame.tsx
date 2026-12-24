@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import { leavePartyRoom } from "@/app/party-actions";
 import { partyRealtimeConfigured } from "@/lib/supabase/browserClient";
 import { PartyEntry, type PartyIdentity } from "./PartyEntry";
 import { PartyLobby } from "./PartyLobby";
@@ -69,9 +70,11 @@ export function PartyGame({ onExit }: { onExit: () => void }) {
   }, []);
 
   const leave = useCallback(() => {
+    // Not waited for: the player is on their way out whether or not it works.
+    if (identity) void leavePartyRoom(identity.gameId, identity.playerId).catch(() => {});
     forgetRoom();
     onExit();
-  }, [forgetRoom, onExit]);
+  }, [identity, forgetRoom, onExit]);
 
   const { state, error } = usePartyState(identity?.gameId ?? null, identity?.playerId ?? null);
 

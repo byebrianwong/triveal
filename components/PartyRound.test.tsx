@@ -26,7 +26,7 @@ vi.mock("@/app/actions", () => ({
   fetchAnswerInfo: vi.fn().mockResolvedValue(null),
 }));
 
-import { startNextPartyRound, submitPartyGuess } from "@/app/party-actions";
+import { revealNextPartyClue, startNextPartyRound, submitPartyGuess } from "@/app/party-actions";
 
 const guessAction = vi.mocked(submitPartyGuess);
 
@@ -256,6 +256,30 @@ describe("PartyRound keyboard play", () => {
     fireEvent.keyDown(document.body, { key: "Enter" });
 
     expect(next).toHaveBeenCalledWith("game-1", "p2");
+  });
+
+  it("ignores the second tap of a double tap on the host's button", async () => {
+    vi.useFakeTimers();
+    const reveal = vi.mocked(revealNextPartyClue).mockReset().mockResolvedValue(undefined);
+    const hostView = (round: Partial<PartyRoundDto>) => (
+      <PartyRound state={{ ...partyState(round), youAreHost: true }} playerId="p2" onLeave={() => {}} />
+    );
+    const tap = () =>
+      act(async () => {
+        fireEvent.click(screen.getByRole("button", { name: /Next clue for everyone/ }));
+      });
+    const { rerender } = render(hostView({}));
+    vi.advanceTimersByTime(ENTER_ARM_DELAY_MS);
+    await tap();
+    expect(reveal).toHaveBeenLastCalledWith("game-1", "p2", 1, 0);
+
+    rerender(hostView({ clueIndex: 1, revealedClues: ["One", "Two"] }));
+    await tap();
+    expect(reveal).toHaveBeenCalledTimes(1);
+
+    vi.advanceTimersByTime(ENTER_ARM_DELAY_MS);
+    await tap();
+    expect(reveal).toHaveBeenLastCalledWith("game-1", "p2", 1, 1);
   });
 
   it("gives other players no Enter shortcut on a finished round", () => {

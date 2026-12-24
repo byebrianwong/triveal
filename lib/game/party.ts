@@ -162,14 +162,14 @@ export interface PartyStanding {
   playerId: string;
   name: string;
   score: number;
-  /** 1-based rank; players tied on score share... no — ranks are dense and
-   *  unique, broken by earlier join time so the leaderboard is deterministic. */
+  /** 1-based. Players tied on score share a rank, and the next rank skips
+   *  past them: 1, 1, 3. */
   rank: number;
 }
 
 /**
- * Rank players by score (desc), breaking ties by who joined first so the
- * board never flickers between equal scores.
+ * Rank players by score (desc). Equal scores share a rank and are listed in
+ * joining order, so the board never flickers between them.
  */
 export function rankStandings(players: PartyPlayer[]): PartyStanding[] {
   const sorted = [...players].sort((a, b) => {
@@ -179,11 +179,11 @@ export function rankStandings(players: PartyPlayer[]): PartyStanding[] {
     if (at !== bt) return at - bt;
     return a.id < b.id ? -1 : a.id > b.id ? 1 : 0;
   });
-  return sorted.map((p, i) => ({
+  return sorted.map((p) => ({
     playerId: p.id,
     name: p.name,
     score: p.score,
-    rank: i + 1,
+    rank: sorted.findIndex((other) => other.score === p.score) + 1,
   }));
 }
 

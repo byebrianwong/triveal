@@ -15,7 +15,7 @@ import { ClueStrip } from "./comic/ClueStrip";
 import { Drawing } from "./comic/Drawing";
 import { SCROLLER, ComicButton, TextButton } from "./comic/ui";
 import { useAnswerInfo } from "./comic/useAnswerInfo";
-import { EnterHint, focusForTyping, useEnterKey } from "./keyboard";
+import { ENTER_ARM_DELAY_MS, EnterHint, focusForTyping, useEnterKey } from "./keyboard";
 import { partyCast } from "./partyCast";
 import { PartyReveal } from "./PartyReveal";
 import { PartyShell } from "./PartyShell";
@@ -140,10 +140,21 @@ function RoundView({ state, playerId, onLeave }: PartyRoundProps) {
     }
   }
 
+  // The host's button changes meaning in place: next clue, end the round, next
+  // round. The second tap of a double tap would land on the new one, so taps
+  // are ignored for a moment after each change.
+  const changedAt = useRef(0);
+  useEffect(() => {
+    changedAt.current = performance.now();
+  }, [round.clueIndex, resolved]);
+  const settled = (action: () => Promise<void>) => () => {
+    if (performance.now() - changedAt.current >= ENTER_ARM_DELAY_MS) void action();
+  };
+
   async function hostReveal() {
     setBusy(true);
     try {
-      await revealNextPartyClue(state.gameId, playerId);
+      await revealNextPartyClue(state.gameId, playerId, round.roundNumber, round.clueIndex);
     } finally {
       setBusy(false);
     }
@@ -225,7 +236,7 @@ function RoundView({ state, playerId, onLeave }: PartyRoundProps) {
           )}
 
           {state.youAreHost && !resolved && (
-            <ComicButton tone="sun" onTang disabled={busy} onClick={hostReveal} className="keyboard-up:hidden">
+            <ComicButton tone="sun" onTang disabled={busy} onClick={settled(hostReveal)} className="keyboard-up:hidden">
               {lastClue
                 ? "End the round"
                 : `Next clue for everyone, worth ${clueValue(round.clueIndex + 1)}`}
@@ -235,7 +246,7 @@ function RoundView({ state, playerId, onLeave }: PartyRoundProps) {
             <ComicButton
               onTang
               disabled={busy}
-              onClick={hostNext}
+              onClick={settled(hostNext)}
               aria-keyshortcuts="Enter"
               className="min-h-[58px] text-[19px]"
             >

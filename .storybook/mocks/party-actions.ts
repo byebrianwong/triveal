@@ -9,9 +9,10 @@ import { PARTY_LOBBY } from "../fixtures";
 type PartyActions = typeof real;
 
 const defaults: PartyActions = {
-  createPartyRoom: async () => ({ gameId: "game-1", playerId: "p1", roomCode: "QZRT" }),
-  joinPartyRoom: async () => ({ gameId: "game-1", playerId: "p2", roomCode: "QZRT" }),
-  startPartyGame: async () => {},
+  createPartyRoom: async () => ({ ok: true, gameId: "game-1", playerId: "p1", roomCode: "QZRT" }),
+  joinPartyRoom: async () => ({ ok: true, gameId: "game-1", playerId: "p2" }),
+  leavePartyRoom: async () => {},
+  startPartyGame: async () => ({ ok: true }),
   submitPartyGuess: async () => ({ accepted: true, correct: false, wonRound: false, tooLate: false }),
   revealNextPartyClue: async () => {},
   startNextPartyRound: async () => {},
@@ -20,6 +21,7 @@ const defaults: PartyActions = {
 
 export const createPartyRoom = fn(defaults.createPartyRoom).mockName("createPartyRoom");
 export const joinPartyRoom = fn(defaults.joinPartyRoom).mockName("joinPartyRoom");
+export const leavePartyRoom = fn(defaults.leavePartyRoom).mockName("leavePartyRoom");
 export const startPartyGame = fn(defaults.startPartyGame).mockName("startPartyGame");
 export const submitPartyGuess = fn(defaults.submitPartyGuess).mockName("submitPartyGuess");
 export const revealNextPartyClue = fn(defaults.revealNextPartyClue).mockName("revealNextPartyClue");
@@ -35,6 +37,7 @@ function restore<T extends (...args: never[]) => unknown>(mock: Mock<T>, impl: T
 export function resetPartyActionMocks() {
   restore(createPartyRoom, defaults.createPartyRoom);
   restore(joinPartyRoom, defaults.joinPartyRoom);
+  restore(leavePartyRoom, defaults.leavePartyRoom);
   restore(startPartyGame, defaults.startPartyGame);
   restore(submitPartyGuess, defaults.submitPartyGuess);
   restore(revealNextPartyClue, defaults.revealNextPartyClue);

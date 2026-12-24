@@ -44,9 +44,9 @@ async function pressEnterIn(input: HTMLInputElement) {
 
 beforeEach(() => {
   stubFinePointer();
-  vi.mocked(createPartyRoom).mockReset().mockResolvedValue({ gameId: "g", playerId: "p", roomCode: "QRTP" });
-  vi.mocked(joinPartyRoom).mockReset().mockResolvedValue({ gameId: "g", playerId: "p" });
-  vi.mocked(startPartyGame).mockReset().mockResolvedValue(undefined);
+  vi.mocked(createPartyRoom).mockReset().mockResolvedValue({ ok: true, gameId: "g", playerId: "p", roomCode: "QRTP" });
+  vi.mocked(joinPartyRoom).mockReset().mockResolvedValue({ ok: true, gameId: "g", playerId: "p" });
+  vi.mocked(startPartyGame).mockReset().mockResolvedValue({ ok: true });
 });
 
 afterEach(() => {
@@ -85,6 +85,22 @@ describe("PartyEntry", () => {
     fireEvent.change(field("Room code"), { target: { value: "qrtp" } });
     await pressEnterIn(field("Room code"));
     expect(joinPartyRoom).toHaveBeenCalledWith("QRTP", "Ada");
+  });
+});
+
+describe("PartyEntry errors", () => {
+  it("shows why a room can't be joined and lets you try again", async () => {
+    vi.mocked(joinPartyRoom).mockResolvedValue({ ok: false, error: "No room with that code." });
+    const onEntered = vi.fn();
+    render(<PartyEntry onEntered={onEntered} onCancel={() => {}} />);
+    fireEvent.change(field("Your name"), { target: { value: "Ada" } });
+    fireEvent.click(screen.getByRole("button", { name: "Join room" }));
+    fireEvent.change(field("Room code"), { target: { value: "QRTP" } });
+    await pressEnterIn(field("Room code"));
+
+    expect(screen.getByText("No room with that code.")).toBeTruthy();
+    expect(onEntered).not.toHaveBeenCalled();
+    expect((screen.getByRole("button", { name: "Go in" }) as HTMLButtonElement).disabled).toBe(false);
   });
 });
 

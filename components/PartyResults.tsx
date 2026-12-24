@@ -32,7 +32,7 @@ export function PartyResults({
 }) {
   const { faceOf } = partyCast(state);
   const [first, second, third, ...rest] = state.standings;
-  // The winner stands in the middle.
+  // The leader stands in the middle.
   const podium = [second, first, third].filter((s): s is Standing => s !== undefined);
 
   const headline = !first
@@ -69,7 +69,7 @@ export function PartyResults({
             <ol aria-label="Top three" className="mt-auto flex items-end justify-center gap-1.5 px-3.5">
               {podium.map((s) => {
                 const step = STEPS[Math.min(s.rank, 3) - 1];
-                const top = s === first;
+                const top = s.rank === 1;
                 return (
                   <li key={s.playerId} className={`min-w-0 max-w-[200px] text-center ${top ? "flex-[1.2]" : "flex-1"}`}>
                     <Drawing

@@ -129,10 +129,15 @@ describe("standings", () => {
     { id: "c", name: "Cid", score: 12, joinedAt: 50 }, // ties Ada, joined earlier
   ];
 
-  it("ranks by score desc, breaking ties by earliest join", () => {
+  it("ranks by score desc, with ties sharing a rank in joining order", () => {
     const board = rankStandings(players);
     expect(board.map((s) => s.playerId)).toEqual(["b", "c", "a"]);
-    expect(board.map((s) => s.rank)).toEqual([1, 2, 3]);
+    expect(board.map((s) => s.rank)).toEqual([1, 2, 2]);
+  });
+
+  it("skips the ranks a tie takes up", () => {
+    const board = rankStandings([...players, { id: "d", name: "Dee", score: 20, joinedAt: 300 }]);
+    expect(board.map((s) => s.rank)).toEqual([1, 1, 3, 3]);
   });
 
   it("does not mutate the input array", () => {
