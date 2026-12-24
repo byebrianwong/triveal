@@ -39,7 +39,6 @@ const PUZZLE: PuzzleDto = {
 const CONFIG: GameConfig = {
   mode: "practice",
   who: "goose",
-  issue: "Practice",
   otherMode: { label: "Today’s comic", onClick: () => {} },
   links: [],
   resultActions: () => null,
@@ -169,7 +168,7 @@ describe("Game clues after the round", () => {
 });
 
 describe("Enter on a result", () => {
-  function showButtons(enter: "main" | "other") {
+  function showButtons() {
     vi.useFakeTimers();
     const main = vi.fn();
     const other = vi.fn();
@@ -177,14 +176,13 @@ describe("Enter on a result", () => {
       <ResultActions
         main={{ label: "Main", onClick: main }}
         other={{ label: "Other", onClick: other }}
-        enter={enter}
       />,
     );
     return { main, other };
   }
 
-  it("goes to the next question", () => {
-    const { main } = showButtons("main");
+  it("keeps playing", () => {
+    const { main, other } = showButtons();
 
     // Straight away it is ignored: that is the guess's own Enter, pressed twice.
     fireEvent.keyDown(document.body, { key: "Enter" });
@@ -193,14 +191,6 @@ describe("Enter on a result", () => {
     vi.advanceTimersByTime(ENTER_ARM_DELAY_MS);
     fireEvent.keyDown(document.body, { key: "Enter" });
     expect(main).toHaveBeenCalledTimes(1);
-  });
-
-  it("goes to practice from the daily, not to the share screen", () => {
-    const { main, other } = showButtons("other");
-
-    vi.advanceTimersByTime(ENTER_ARM_DELAY_MS);
-    fireEvent.keyDown(document.body, { key: "Enter" });
-    expect(other).toHaveBeenCalledTimes(1);
-    expect(main).not.toHaveBeenCalled();
+    expect(other).not.toHaveBeenCalled();
   });
 });

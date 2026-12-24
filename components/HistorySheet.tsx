@@ -173,8 +173,11 @@ function coverStar(e: HistoryEntry): CastId {
   return e.host ?? CAST_IDS[hashString(e.questionId) % CAST_IDS.length];
 }
 
-const issueLabel = (e: HistoryEntry) =>
-  e.mode === "daily" && e.dailyNumber != null ? `No. ${e.dailyNumber}` : e.mode === "daily" ? "Daily" : "Practice";
+/** Only the daily has a number. Any other question goes by its category. */
+function issueLabel(e: HistoryEntry): string | null {
+  if (e.mode !== "daily") return null;
+  return e.dailyNumber != null ? `No. ${e.dailyNumber}` : "Daily";
+}
 
 function Cover({
   entry: e,
@@ -194,7 +197,7 @@ function Cover({
       className={`press ${BOX} flex h-full w-full flex-col overflow-hidden bg-paper text-left`}
     >
       <span className="flex justify-between gap-2 self-stretch bg-ink px-2 pt-1 pb-[5px] text-[14px] font-bold leading-[1.2] text-paper">
-        <span className="whitespace-nowrap">{issueLabel(e)}</span>
+        {issueLabel(e) && <span className="whitespace-nowrap">{issueLabel(e)}</span>}
         <span className="truncate">{e.category}</span>
       </span>
       <span
@@ -226,7 +229,7 @@ function OneIssue({ entry: e, onBack }: { entry: HistoryEntry; onBack: () => voi
       <header className="mx-auto flex w-full max-w-2xl flex-none items-center justify-between gap-3 px-4 pt-[9px] pb-2 lg:px-8 lg:pt-6 lg:pb-4">
         <div className="min-w-0">
           <p className="text-[15px] font-bold leading-[1.2]">
-            {issueLabel(e)}, {e.category}
+            {[issueLabel(e), e.category].filter(Boolean).join(", ")}
           </p>
           <h2 id="issue-title" className="text-[27px] font-extrabold leading-[1.15] [overflow-wrap:anywhere]">
             {e.answer}

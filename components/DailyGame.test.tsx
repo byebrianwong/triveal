@@ -31,9 +31,9 @@ const saved = (key: string) => JSON.parse(localStorage.getItem(key) ?? "null");
 const hostedBy = (who: string, ago = 0) =>
   localStorage.setItem(HOST_KEY, JSON.stringify({ who, at: Date.now() - ago }));
 
-async function openDaily() {
+async function openDaily(onEnterPractice = () => {}) {
   await act(async () => {
-    render(<DailyGame onEnterPractice={() => {}} onEnterParty={() => {}} onOpenHistory={() => {}} />);
+    render(<DailyGame onEnterPractice={onEnterPractice} onEnterParty={() => {}} onOpenHistory={() => {}} />);
   });
 }
 
@@ -110,5 +110,21 @@ describe("DailyGame's character", () => {
     expect(screen.getByText("The reindeer has been told.")).toBeTruthy();
     // Looking at an old result is not a new visit.
     expect(saved(HOST_KEY).who).toBe("pig");
+  });
+});
+
+describe("after the daily", () => {
+  it("offers more questions first, then sharing", async () => {
+    const playMore = vi.fn();
+    await openDaily(playMore);
+    vi.mocked(checkGuess).mockResolvedValue({ correct: true, kind: "exact", close: false });
+    await guess("Salt");
+
+    const more = screen.getByRole("button", { name: /^Play more questions/ });
+    const share = screen.getByRole("button", { name: "Share" });
+    expect(more.compareDocumentPosition(share) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+
+    fireEvent.click(more);
+    expect(playMore).toHaveBeenCalledTimes(1);
   });
 });
