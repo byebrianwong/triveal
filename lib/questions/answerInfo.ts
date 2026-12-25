@@ -158,6 +158,15 @@ export const ANSWER_PAGE_TITLES: Record<string, string | null> = {
   ceres: "Ceres (dwarf planet)",
   "king kong": "King Kong (1933 film)",
   rugby: "Rugby union",
+  // Bare names that are disambiguation pages or a different subject (the
+  // folklore being, the garden feature)
+  io: "Io (moon)",
+  opportunity: "Opportunity (rover)",
+  shining: "The Shining (film)",
+  elf: "Elf (film)",
+  fountain: "Fountain (Duchamp)",
+  popsicle: "Ice pop", // the brand's own article is about the company
+  kindle: "Amazon Kindle",
 };
 
 type AnswerLike = Pick<Question, "answer" | "answerCanonical" | "answerAliases" | "category"> &
