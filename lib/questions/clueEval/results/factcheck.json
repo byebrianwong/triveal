@@ -347,6 +347,70 @@
     }
    ]
   },
+  "air-jordan": {
+   "id": "air-jordan",
+   "answer": "Air Jordan",
+   "checks": [
+    {
+     "position": 1,
+     "text": "Nike hoped this product would earn $3 million in its first few years, and it made $126 million in the first year alone.",
+     "verdict": "ok",
+     "evidence": "Agent David Falk: Nike hoped to sell $3 million by the end of year four; \"In year one we sold $126 million.\" https://www.cbssports.com/nba/news/the-last-dance-story-behind-michael-jordan-nearly-choosing-adidas-over-nike-explained-in-doc/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "An early ad for this product boasted that the NBA had banned it.",
+     "verdict": "ok",
+     "evidence": "The early commercial said the league \"threw them out of the game\" but can't stop you from wearing them. Whether the shoe was truly banned is disputed, but the clue only says the ad boasted of it. https://www.nike.com/a/air-jordan-banned-history",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The star behind this product wanted to sign with Adidas, and his mother had to talk him into meeting with Nike.",
+     "verdict": "ok",
+     "evidence": "Jordan had his sights set on Adidas and would not fly to Nike until his mother told him to hear them out: \"She made me get on that plane and go listen.\" https://www.cbssports.com/nba/news/the-last-dance-story-behind-michael-jordan-nearly-choosing-adidas-over-nike-explained-in-doc/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This line of basketball sneakers is marked with the outline of a leaping Chicago Bulls star.",
+     "verdict": "ok",
+     "evidence": "The Jumpman logo is a silhouette of Jordan stretched out toward the basket; it became the line's primary logo with the third shoe. https://www.espn.com/nba/story/_/id/24721980",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "The company behind this product hoped it would earn $3 million in its first few years, and it made $126 million in the first year alone.",
+     "verdict": "loose",
+     "evidence": "Quotes Falk: 'Nike's expectation was for us to sell $3,000,000 worth of shoes in 4 years.. in the first year we sold $126,000,000'. Wikipedia's Air Jordan article tags the $126 million as disputed (https://en.wikipedia.org/wiki/Air_Jordan). https://www.sportscasting.com/michael-jordan-proved-nike-wrong-by-4100/",
+     "problem": "The $126 million first-year figure comes from the star's agent, David Falk, in The Last Dance, and Wikipedia tags it as disputed; the clue states it as plain fact. The forecast is given as $3 million over four years (Falk) or three years (Wikipedia).",
+     "fix": "The star's agent said that the company behind this product expected to sell $3 million worth in four years, and it sold $126 million worth in the first year.",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The star behind this product had wanted to sign with Adidas, and his mother had to talk him into meeting with a rival company.",
+     "verdict": "ok",
+     "evidence": "Jordan had his sights set on Adidas and resisted visiting Nike; his mother told him 'You're going to go listen', and he says she made him get on the plane. https://www.cbssports.com/nba/news/the-last-dance-story-behind-michael-jordan-nearly-choosing-adidas-over-nike-explained-in-doc/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "This product's maker hoped to sell $3 million worth in four years, but it sold $126 million worth in the first year, according to the star's agent.",
+     "verdict": "ok",
+     "evidence": "Agent David Falk in The Last Dance: 'Nike's expectation was at the end of year four they hoped to sell $3 million... In year one we sold $126 million.' The clue attributes the figures to the agent. https://www.cbssports.com/nba/news/the-last-dance-story-behind-michael-jordan-nearly-choosing-adidas-over-nike-explained-in-doc/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "airbnb": {
    "id": "airbnb",
    "answer": "Airbnb",
@@ -381,6 +445,60 @@
      "verdict": "ok",
      "evidence": "Wikipedia: Airbnb runs an online marketplace for short- and long-term homestays in many countries. https://en.wikipedia.org/wiki/Airbnb",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "al-capone": {
+   "id": "al-capone",
+   "answer": "Al Capone",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This criminal's business card is said to have described him as a used furniture dealer.",
+     "verdict": "ok",
+     "evidence": "His business card reportedly described him as a used furniture dealer; the clue hedges with 'is said to'. https://newworldencyclopedia.org/entry/Al_Capone",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This criminal played the banjo in a prison band at Alcatraz.",
+     "verdict": "ok",
+     "evidence": "Played banjo in the Alcatraz band the Rock Islanders. https://www.smithsonianmag.com/smart-news/letter-tells-what-al-capone-was-alcatraz-180960578/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This criminal opened a soup kitchen during the Great Depression that fed thousands of unemployed people in Chicago.",
+     "verdict": "ok",
+     "evidence": "Chicago soup kitchen opened November 1930, aimed at the unemployed, fed about 2,200 people a day. https://www.history.com/articles/al-capone-great-depression-soup-kitchen",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This gangster made a fortune from bootleg liquor during Prohibition, but he was finally sent to prison for not paying his taxes.",
+     "verdict": "ok",
+     "evidence": "Bootlegging fortune in Prohibition; convicted of tax evasion and sentenced to eleven years in federal prison. https://newworldencyclopedia.org/entry/Al_Capone",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This criminal's older brother changed his name and worked as a Prohibition agent in Nebraska.",
+     "verdict": "ok",
+     "evidence": "Richard James Hart, born 1892, was the elder brother of Al Capone, legally changed his name, and was a federal Prohibition agent living in Homer, Nebraska. https://en.wikipedia.org/wiki/Richard_James_Hart",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This criminal opened a soup kitchen during the Great Depression that fed thousands of unemployed people a day.",
+     "verdict": "ok",
+     "evidence": "The soup kitchen served an average of 2,200 Chicagoans every day; Capone was the benefactor, though the press never saw him there. https://www.history.com/articles/al-capone-great-depression-soup-kitchen",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
@@ -5799,6 +5917,46 @@
     }
    ]
   },
+  "candy-land": {
+   "id": "candy-land",
+   "answer": "Candy Land",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The maker of this board game went to court in 1996 to take its web address back from an adult website.",
+     "verdict": "loose",
+     "evidence": "Hasbro sued in 1996 and won an injunction; the adult company Internet Entertainment Group had bought candyland.com in 1995, and nothing says Hasbro held it before. https://gizmodo.com/5-domain-name-battles-of-the-early-web-1660616980",
+     "problem": "\"Take its web address back\" implies that Hasbro had owned the address. The adult company registered it, and the court ordered that company to stop using it.",
+     "fix": "The maker of this board game went to court in 1996 to stop an adult website from using the game's name as its web address.",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "A schoolteacher invented this board game in a polio ward in the 1940s, to cheer up the children around her.",
+     "verdict": "ok",
+     "evidence": "Eleanor Abbott, a retired schoolteacher with polio, invented it in a San Diego hospital in 1948 to entertain the children with polio around her. https://www.pbs.org/wgbh/americanexperience/features/candy-land",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Players of this board game make no decisions at all, because the winner is settled as soon as the deck is shuffled.",
+     "verdict": "ok",
+     "evidence": "Once the deck is shuffled and player order chosen, the outcome is already decided, and nothing a player does can affect it. https://tvtropes.org/pmwiki/pmwiki.php/TabletopGame/CandyLand",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Children race along a rainbow path in this board game, past places such as Gumdrop Mountain and characters such as Queen Frostine.",
+     "verdict": "ok",
+     "evidence": "Wikipedia names Gumdrop Mountain and Queen Frostine (https://en.wikipedia.org/wiki/Candy_Land); the track is described as rainbow-colored, with players racing along it. https://dicetower.com/board-game/5048",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "captain-america": {
    "id": "captain-america",
    "answer": "Captain America",
@@ -5991,6 +6149,44 @@
     }
    ]
   },
+  "cards-against-humanity": {
+   "id": "cards-against-humanity",
+   "answer": "Cards Against Humanity",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The makers of this game sued SpaceX in 2024, saying that it had dumped gravel on land they owned near the Mexican border.",
+     "verdict": "ok",
+     "evidence": "The September 2024 suit says SpaceX dumped gravel and other debris on its Cameron County plot near the U.S.-Mexico border. https://www.kut.org/energy-environment/2024-09-23/cards-against-humanity-sues-elon-musks-spacex-for-using-its-land-along-the-border",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The makers of this game let anyone download it for free and print it at home.",
+     "verdict": "ok",
+     "evidence": "The full game can be printed from a free PDF on the publisher's website (https://blogs.tuni.fi/playlab/game-reviews/cards-against-humanity/); the official site says it has been a free download since day one. https://www.cardsagainsthumanity.com/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "For Black Friday in 2014, the makers of this game sold 30,000 boxes of bull poop.",
+     "verdict": "ok",
+     "evidence": "30,000 people got a $6 box of real bull manure in the 2014 Black Friday sale. https://time.com/3634443/cards-against-humanity-poop-black-friday/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This fill-in-the-blank game describes itself as \"a party game for horrible people.\"",
+     "verdict": "ok",
+     "evidence": "The official site says that it \"is a party game for horrible people.\" https://www.cardsagainsthumanity.com/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "carl-sagan": {
    "id": "carl-sagan",
    "answer": "Carl Sagan",
@@ -6071,6 +6267,44 @@
      "verdict": "ok",
      "evidence": "Wikipedia covers the letters of transit, Rick and Renault walking 'away into the fog' at the airport, and the line 'Louis, I think this is the beginning of a beautiful friendship.' https://en.wikipedia.org/wiki/Casablanca_(film)",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "catnip": {
+   "id": "catnip",
+   "answer": "Catnip",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The oil of this plant repels mosquitoes, and in one lab study it worked about ten times better than DEET.",
+     "verdict": "ok",
+     "evidence": "2001 lab study: nepetalactone, the compound in the plant's oil, is \"about ten times more effective at repelling mosquitoes than DEET\", since about a tenth as much has the same effect. https://www.sciencedaily.com/releases/2001/08/010828075659.htm",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Trappers and wildlife researchers use the oil of this plant to attract bobcats and mountain lions.",
+     "verdict": "ok",
+     "evidence": "A wildlife research methods chapter lists it (oil, dried or fresh) as a recommended scent lure for Lynx species and Puma concolor. Government trapping leaflets also recommend the oil for bobcats (https://gutenberg.org/cache/epub/48710/pg48710-images.html) and mountain lions (https://gutenberg.org/cache/epub/48711/pg48711-images.html). https://www.gwern.net/doc/cat/biology/2008-schlexer.pdf",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Whether an animal reacts to this plant is inherited, and about one in three does not respond to it at all.",
+     "verdict": "ok",
+     "evidence": "The response is hereditary and about 70 percent of cats show it, so roughly 30 percent do not. https://www.scientificamerican.com/article/why-do-cats-love-catnip/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This herb from the mint family is stuffed into toy mice, and it sends many house pets rolling on the floor.",
+     "verdict": "ok",
+     "evidence": "A member of the mint family; responding cats jump, roll around and vocalize. The toy-mouse detail is common knowledge and was not separately sourced. https://www.scientificamerican.com/article/why-do-cats-love-catnip/",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
@@ -6779,6 +7013,56 @@
     }
    ]
   },
+  "chia-pet": {
+   "id": "chia-pet",
+   "answer": "Chia Pet",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The businessman behind this product also gave the world the Clapper, which turns lamps on and off when you clap.",
+     "verdict": "ok",
+     "evidence": "Joseph Pedott marketed the product and also acquired and named the Clapper, which switches appliances on and off by clapping. https://jweekly.com/?p=91804",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Walgreens pulled a version of this product that honored Barack Obama from some of its stores in 2009.",
+     "verdict": "ok",
+     "evidence": "April 2009: the Obama version was stocked in Tampa and Chicago Walgreens stores as a test, then pulled within a week. https://www.foxnews.com/politics/chia-pet-creator-shocked-after-walgreens-pulls-obama-model-from-shelves",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The seeds that come with this product are also sold as a health food, because they are rich in fiber and omega-3 fats.",
+     "verdict": "loose",
+     "evidence": "\"Those seeds aren't grown, packed, stored or quality checked for human consumption... People should not eat the seeds sold in the pets\"; edible seeds are packed with omega-3 and fiber. https://ajc.com/entertainment/dining/chia-seeds-eat/st8slfBDnufo0sx2wci8MP",
+     "problem": "The seeds are the same species, but the ones packed with the product are not sold as food: they are not grown, packed or quality checked for people to eat, and an expert says not to eat them. The clue could suggest they are safe to eat.",
+     "fix": "The same kind of seeds that sprout on this product are also sold in food-grade form as a health food, because they are rich in fiber and omega-3 fats.",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This clay figurine grows a coat of green sprouts, and its TV jingle stutters its name.",
+     "verdict": "ok",
+     "evidence": "Terracotta figurine whose sprouts resemble fur or hair; the TV commercial's sung catchphrase came from someone pretending to stutter the product name. https://en.wikipedia.org/wiki/Chia_Pet",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "The first animal version of this product was a ram, which went on sale in 1982.",
+     "verdict": "loose",
+     "evidence": "Wikipedia: popularity followed 'the 1982 release of a ram, the first widely distributed' one. Mental Floss also dates the ram to 1982, after a 1977 man's head. HowStuffWorks: the first were a bull and a ram, though there was technically a 'Guy' too (https://people.howstuffworks.com/chia-pet.htm). Pedott's 'original bull and ram' quote: https://www.smithsonianmag.com/arts-culture/chia-pet-180308610/ Main source for the fix: https://en.wikipedia.org/wiki/Chia_Pet",
+     "problem": "The 1982 ram is well supported as the first widely distributed version, but not as the sole first animal: HowStuffWorks says the first ones were a bull and a ram, and the product's own seller, Joseph Pedott, told Smithsonian magazine about 'the original bull and ram'.",
+     "fix": "The first widely sold version of this product was a ram, which was released in 1982.",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "chicago": {
    "id": "chicago",
    "answer": "Chicago",
@@ -6893,6 +7177,52 @@
      "verdict": "ok",
      "evidence": "The chimpanzee lives in equatorial Africa, is 'less robust than the gorilla' and shows 'numerous signs of intelligence'. Apes have no tails. https://en.wikipedia.org/wiki/Chimpanzee",
      "checkedOn": "2026-10-12",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "chin": {
+   "id": "chin",
+   "answer": "Chin",
+   "checks": [
+    {
+     "position": 1,
+     "text": "Humans are the only animals with a true version of this body part, and even Neanderthals did not have one.",
+     "verdict": "ok",
+     "evidence": "Humans are the only species with one (https://www.livescience.com/archaeology/human-evolution/why-are-humans-the-only-species-with-a-chin); Neanderthals and Denisovans lacked them. Another Smithsonian piece makes a passing exception for elephants, which \"true version\" covers. https://www.smithsonianmag.com/smart-news/why-do-humans-have-chins-they-might-be-an-evolutionary-accident-new-research-suggests-180988205/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Scientists still argue about why this body part exists, and some think that it is only a side effect of our faces getting smaller.",
+     "verdict": "ok",
+     "evidence": "Biologists disagree, and one view is that it was a byproduct of a shrinking face. https://www.smithsonianmag.com/science-nature/why-do-humans-have-chins-1-180955299/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Jay Leno put this body part in the title of his 1996 memoir, as a joke about his own.",
+     "verdict": "ok",
+     "evidence": "Leading with My Chin, a memoir by Jay Leno, HarperCollins, 1996. https://openlibrary.org/books/OL996245M/Leading_with_my_chin",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This body part sits below your mouth, and some people have a dimple in it.",
+     "verdict": "ok",
+     "evidence": "It is the forward-pointed part of the lower jaw below the lower lip, and some people have a cleft or dimple in it. https://en.wikipedia.org/wiki/Chin",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Boxers who can take hard punches without going down are praised for having a good version of this body part.",
+     "verdict": "ok",
+     "evidence": "In combat sports, a fighter with a strong chin can absorb blows to the head without being knocked out. https://en.wikipedia.org/wiki/Chin_(combat_sports)",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
@@ -8322,6 +8652,44 @@
     }
    ]
   },
+  "daffodil": {
+   "id": "daffodil",
+   "answer": "Daffodil",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This flower can shorten the life of other flowers in the same vase, because its cut stem leaks a harmful sap.",
+     "verdict": "ok",
+     "evidence": "Mucilage from the stem causes premature wilting and death in flowers such as roses and tulips in the same vase. https://www.compoundchem.com/2018/03/23/daffodils-kill",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Farmers grow this flower for galantamine, a chemical in it that is used to treat Alzheimer's disease.",
+     "verdict": "ok",
+     "evidence": "A Powys company co-founded by a former sheep farmer grows them for galantamine, a compound known to slow the progression of Alzheimer's symptoms. https://www.gov.uk/government/news/welsh-grown-daffodils-help-tackle-alzheimers",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "William Wordsworth wrote one of the best-known English poems about this flower, after walking past a long belt of them by a lake.",
+     "verdict": "ok",
+     "evidence": "Dorothy Wordsworth's journal of 15 April 1802 records \"a long belt of them along the shore\" of Ullswater; the poem came fifth in a 1995 BBC poll of the UK's favourites. https://en.wikipedia.org/wiki/I_wandered_lonely_as_a_cloud",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This yellow spring flower has a trumpet-shaped center, and people in Wales wear it on St. David's Day.",
+     "verdict": "ok",
+     "evidence": "Many Welsh people wear this flower or a leek on the day. The color and trumpet shape are common knowledge. https://en.wikipedia.org/wiki/St_David's_Day",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "daft-punk": {
    "id": "daft-punk",
    "answer": "Daft Punk",
@@ -8440,6 +8808,44 @@
      "verdict": "ok",
      "evidence": "Vader is a Sith Lord who reveals in The Empire Strikes Back that he is Luke's father. Britannica returned 403, so this rests on Wikipedia. https://en.wikipedia.org/wiki/Darth_Vader",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "darts": {
+   "id": "darts",
+   "answer": "Darts",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The best equipment for this sport is made from sisal, a fiber from an agave plant that is also used to make rope.",
+     "verdict": "ok",
+     "evidence": "Boards are made of sisal, from Agave sisalana, long used in rope-making; it is the standard for good boards, with cork in cheaper ones. https://gizmodo.com/what-are-the-guts-of-a-dartboard-made-of-1783192922",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "A player won £102,000 in 1984 for the first perfect game of this sport on television, which took him nine throws.",
+     "verdict": "ok",
+     "evidence": "John Lowe received £102,000 for the first televised nine-dart perfect leg on October 13, 1984. https://en.wikipedia.org/wiki/Nine-dart_finish",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Luke Littler became world champion of this sport in January 2025, when he was 17.",
+     "verdict": "ok",
+     "evidence": "Littler, 17, became the youngest world champion; report dated January 4, 2025. https://www.skysports.com/darts/news/12288/13283242/littler-crushes-mvg-to-become-youngest-world-darts-champion",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "In this pub game, players throw small pointed missiles at a round board and hope to hit the bullseye.",
+     "verdict": "ok",
+     "evidence": "A throwing sport and traditional pub game with a bullseye at the center of the board. https://en.wikipedia.org/wiki/Darts",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
@@ -8948,6 +9354,52 @@
      "verdict": "ok",
      "evidence": "The meme uses 'the intentionally misspelled word \"Doge\"' and grew from a 2010 photo of Kabosu 'that became popular in late 2013.' https://en.wikipedia.org/wiki/Doge_(meme)",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "dogs-playing-poker": {
+   "id": "dogs-playing-poker",
+   "answer": "Dogs Playing Poker",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The artist behind these paintings is also credited with inventing the carnival cutouts that people stick their heads through for photos.",
+     "verdict": "ok",
+     "evidence": "Coolidge is credited as the father of Comic Foregrounds, the carnival attractions where people pose with their heads atop a cartoon figure. https://www.mentalfloss.com/art/15-things-you-should-know-about-dogs-playing-poker",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Two of these paintings sold together for $590,400 in New York in 2005.",
+     "verdict": "ok",
+     "evidence": "A Bold Bluff and Waterloo sold as a pair for $590,400 on February 15, 2005 (https://en.wikipedia.org/wiki/Dogs_Playing_Poker), at Doyle New York. https://www.mentalfloss.com/art/15-things-you-should-know-about-dogs-playing-poker",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Most of these paintings were made for a calendar company in the early 1900s, and they were used to advertise cigars.",
+     "verdict": "ok",
+     "evidence": "Sixteen of the eighteen paintings were commissioned by Brown & Bigelow to advertise cigars, starting in 1903 (https://en.wikipedia.org/wiki/Dogs_Playing_Poker); the firm was then primarily a producer of advertising calendars. https://en.wikipedia.org/wiki/Cassius_Marcellus_Coolidge",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "These paintings show bulldogs, collies and St. Bernards smoking and cheating around a card table.",
+     "verdict": "ok",
+     "evidence": "Breeds include collies and St. Bernards, and in A Friend in Need a bulldog slips an ace under the table. https://en.wikipedia.org/wiki/Dogs_Playing_Poker",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Two of these paintings sold together for $590,400 in 2005, even though critics have long mocked the series as the height of bad taste.",
+     "verdict": "ok",
+     "evidence": "A Bold Bluff and Waterloo sold together for $590,400 in 2005; says critics have long sneered at the works, and quotes a writer that for some they are 'the epitome of kitsch or lowbrow culture, a poor-taste parody'. https://www.mentalfloss.com/art/15-things-you-should-know-about-dogs-playing-poker",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
@@ -9730,6 +10182,44 @@
     }
    ]
   },
+  "dynamite": {
+   "id": "dynamite",
+   "answer": "Dynamite",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The active ingredient in this invention is also a heart medicine, and doctors prescribed it to the inventor himself near the end of his life.",
+     "verdict": "ok",
+     "evidence": "Nobel wrote on October 25, 1896, weeks before his death, of the irony that he had been prescribed nitroglycerin. https://www.nobelprize.org/alfred-nobel/alfred-nobels-health-and-his-interest-in-medicine/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This invention became safe to handle when its inventor soaked its dangerous ingredient into a powder made of fossilized algae.",
+     "verdict": "ok",
+     "evidence": "Nitroglycerin absorbed in kieselguhr (diatomaceous earth) became safer to handle. https://en.wikipedia.org/wiki/Alfred_Nobel",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "About 90 percent of the rock removed to carve Mount Rushmore was taken off with this invention.",
+     "verdict": "ok",
+     "evidence": "National Park Service: '90% of the mountain was carved using dynamite.' https://www.nps.gov/moru/learn/historyculture/carving-history.htm",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Alfred Nobel patented this explosive in 1867, and it is best known in the form of sticks with a fuse.",
+     "verdict": "ok",
+     "evidence": "Nobel patented the mixture in 1867. The stick-and-fuse form is common knowledge and was not separately looked up. https://en.wikipedia.org/wiki/Alfred_Nobel",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "earthquake": {
    "id": "earthquake",
    "answer": "Earthquake",
@@ -10326,6 +10816,94 @@
      "verdict": "ok",
      "evidence": "Common description of African and Asian elephants with ivory tusks; Nature News describes Asian elephants at the Bronx Zoo. https://www.nature.com/news/2006/061030/full/news061030-2.html",
      "checkedOn": "2026-10-12",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "elevator": {
+   "id": "elevator",
+   "answer": "Elevator",
+   "checks": [
+    {
+     "position": 1,
+     "text": "A New York college building finished in 1859 included a round shaft for this machine, before a safe one for passengers was on the market.",
+     "verdict": "loose",
+     "evidence": "The round Cooper Union shaft was begun in 1853, and the first Otis passenger machine was installed in a New York store on March 23, 1857 (https://www.smithsonianmag.com/smart-news/first-passenger-elevator-was-built-four-years-after-first-elevator-shaft-180962598/); the building was completed in 1859. https://www.amusingplanet.com/2020/04/the-elevator-shaft-that-came-before.html",
+     "problem": "A safe passenger model was already in use by 1857, two years before the building was finished. It was the shaft, begun in 1853, that came first.",
+     "fix": "A New York college building begun in 1853 was given a round shaft for this machine, four years before the first safe passenger model was installed in a store.",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "King Louis XV had a hand-powered version of this machine built at Versailles in 1743, so that his mistress could visit him in private.",
+     "verdict": "ok",
+     "evidence": "Louis XV had the \"flying chair\" installed in 1743; the rider pulled a rope, helped by counterweights, and his mistress used it to visit him in secret. https://thisisversaillesmadame.blogspot.com/2013/04/the-flying-chair.html",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "An inventor proved this machine was safe in 1854 by standing on one while his assistant cut the rope.",
+     "verdict": "loose",
+     "evidence": "ASME says Otis, standing on the hoist in 1854, ordered the rope cut with an axe (https://www.asme.org/topics-resources/content/elisha-graves-otis), but PBS says he slashed the ropes himself with a saber. https://www.pbs.org/wgbh/theymadeamerica/whomade/otis_hi.html",
+     "problem": "Sources disagree on who cut the rope: some say an assistant, others say Otis himself.",
+     "fix": "An inventor proved this machine was safe in 1854 by standing on one, high above a crowd, while its rope was cut.",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This machine carries people between floors at the push of a button, and many of them bear the name Otis.",
+     "verdict": "ok",
+     "evidence": "Passenger models move people between a building's floors using call buttons, and Otis introduced the safety version and is a major maker. https://en.wikipedia.org/wiki/Elevator",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "A New York college building begun in 1853 was designed with a space for this machine, years before a safe version for passengers was on sale.",
+     "verdict": "ok",
+     "evidence": "Smithsonian: the Cooper Union building's shaft was included in construction that started in 1853, four years before Otis's first passenger installation in a New York store in 1857. https://www.smithsonianmag.com/smart-news/first-passenger-elevator-was-built-four-years-after-first-elevator-shaft-180962598/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "elf": {
+   "id": "elf",
+   "answer": "Elf",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The star of this film says he turned down $29 million to make a sequel.",
+     "verdict": "ok",
+     "evidence": "Will Ferrell said he turned down a $29 million offer for a sequel. https://www.rollingstone.com/movies/movie-news/will-ferrell-elf-sequel-turned-down-1249976/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "A voice actor best known as the Brain from Pinky and the Brain supplied the 12-second burp in this film.",
+     "verdict": "ok",
+     "evidence": "The 12-second burp was performed by Maurice LaMarche, the voice of the Brain. https://www.ladbible.com/entertainment/film/elf-christmas-film-burp-scene-036414-20231129",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The star of this film got headaches and had trouble sleeping, because he had to eat so much sugar on camera.",
+     "verdict": "ok",
+     "evidence": "Reports headaches and insomnia during filming; Ferrell: \"I ingested a lot of sugar in this movie and I didn't get a lot of sleep.\" https://mashed.com/591161/why-the-elf-movie-diet-was-so-difficult-for-will-ferrell",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "In this film, Will Ferrell plays a human raised at the North Pole who goes to New York to find his father.",
+     "verdict": "ok",
+     "evidence": "Buddy, raised at the North Pole, travels to New York City to meet his biological father. https://m.imdb.com/title/tt0319343/plotsummary",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
@@ -11602,6 +12180,54 @@
     }
    ]
   },
+  "fog": {
+   "id": "fog",
+   "answer": "Fog",
+   "checks": [
+    {
+     "position": 1,
+     "text": "Villages in the dry north of Chile catch this with big nets, and a brewery there has made beer with the water.",
+     "verdict": "ok",
+     "evidence": "Nets on hillsides in northern Chile supply communities such as Peña Blanca, and the Atrapaniebla brewery in Ovalle makes beer with the water. https://www.atlasobscura.com/foods/fog-beer-atrapaniebla-chile",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "During World War II, British airfields burned huge amounts of gasoline along their runways to clear this away.",
+     "verdict": "ok",
+     "evidence": "The wartime FIDO system burned petrol from pipelines along both sides of RAF runways, up to 100,000 imperial gallons an hour. https://en.wikipedia.org/wiki/Fog_Investigation_and_Dispersal_Operation",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "San Francisco's version of this has its own name, Karl, and a large following on social media.",
+     "verdict": "ok",
+     "evidence": "The Karl account peaked at around 350,000 Twitter followers, plus about 250,000 on Instagram. https://www.inyourpocket.com/san-francisco/san-franciscos-fog-why-karl-has-a-social-media_81417f",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This is a cloud that sits on the ground, and the thickest kind is called a pea-souper.",
+     "verdict": "loose",
+     "evidence": "Pea souper: very thick and often greenish-yellow, caused by air pollution containing soot and sulphur dioxide. National Geographic confirms the cloud touching the ground (https://education.nationalgeographic.org/resource/Fog/). https://en.wikipedia.org/wiki/Pea_soup_fog",
+     "problem": "A pea-souper is not just the thickest kind; it is a thick, often greenish-yellow kind caused by soot and sulphur dioxide pollution.",
+     "fix": "This is a cloud that sits on the ground, and a thick, smoky kind caused by pollution is called a pea-souper.",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In a famous short poem, Carl Sandburg wrote that this comes \"on little cat feet.\"",
+     "verdict": "ok",
+     "evidence": "Carl Sandburg's poem opens 'The fog comes on little cat feet.' https://poets.org/poem/fog/print",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "forbidden-city": {
    "id": "forbidden-city",
    "answer": "Forbidden City",
@@ -11830,6 +12456,44 @@
      "verdict": "ok",
      "evidence": "Wikipedia: fossils include 'objects preserved in amber', and tracks left by living organisms are trace fossils (ichnofossils). https://en.wikipedia.org/wiki/Fossil",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "fountain": {
+   "id": "fountain",
+   "answer": "Fountain",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The original of this artwork disappeared soon after it was made in 1917, so the ones in museums are copies that the artist approved.",
+     "verdict": "ok",
+     "evidence": "The original has been lost; replicas were commissioned in the 1950s and 1960s and made to Duchamp's approval. https://en.wikipedia.org/wiki/Fountain_(Duchamp)",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "A French performance artist damaged a copy of this artwork with a hammer in 1993, and he did it again in 2006.",
+     "verdict": "ok",
+     "evidence": "French performance artist Pierre Pinoncelli damaged two of the eight copies with a hammer, in Nîmes in 1993 and at the Centre Pompidou in 2006. https://en.wikipedia.org/wiki/Pierre_Pinoncelli",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This artwork was signed \"R. Mutt,\" and it was turned away from a show that had promised to accept everything.",
+     "verdict": "ok",
+     "evidence": "Signed 'R. Mutt 1917'; the Independents' board refused it (https://cabinetmagazine.org/issues/27/durantaye.php), although the Society's rules accepted all works from paying artists. https://en.wikipedia.org/wiki/Fountain_(Duchamp)",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This artwork by Marcel Duchamp is an ordinary urinal turned on its back.",
+     "verdict": "ok",
+     "evidence": "A urinal turned 90 degrees from its normal position of use. https://en.wikipedia.org/wiki/Fountain_(Duchamp)",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
@@ -13907,6 +14571,46 @@
     }
    ]
   },
+  "great-british-bake-off": {
+   "id": "great-british-bake-off",
+   "answer": "The Great British Bake Off",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The colorful drawings on this show have all come from one illustrator, who started out on its crew as a junior video editor.",
+     "verdict": "loose",
+     "evidence": "He draws the pencil roughs while other illustrators in his studio do the line work and color; he created all the artwork himself for the first six series, after starting in the edit and pitching illustration ideas: https://creativelivesinprogress.com/article/tom-hovey . Hired for an 'entry-level editing job' and now has a team: https://news.artnet.com/art-world/tom-hovey-great-british-bake-off-illustrator-2194625",
+     "problem": "Tom Hovey made all the artwork himself only for the first six series; since then a studio team traces and colors the drawings from his pencil roughs. Sources describe his first job as entry-level editing work, and none opened gives the title 'junior video editor'.",
+     "fix": "The colorful drawings on this show were the idea of an illustrator who had joined its crew in an entry-level editing job.",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Three of this show's four stars quit when it moved from the BBC to a rival channel.",
+     "verdict": "ok",
+     "evidence": "Mary Berry, Mel Giedroyc and Sue Perkins left after Channel 4 outbid the BBC, while Paul Hollywood stayed. https://uk.news.yahoo.com/mary-berry-quits-the-great-british-bake-off-091851843.html",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The BBC received hundreds of complaints in 2014 after a contestant on this show threw his melted dessert in the trash.",
+     "verdict": "ok",
+     "evidence": "The BBC received 811 complaints directly after Iain Watters binned his melted Baked Alaska. https://www.irishexaminer.com/lifestyle/arid-30640556.html",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Amateurs on this show compete in a big white tent and hope for a handshake from Paul Hollywood.",
+     "verdict": "ok",
+     "evidence": "Amateur bakers compete in a specially constructed marquee (https://en.wikipedia.org/wiki/The_Great_British_Bake_Off); Hollywood gives handshakes to contestants whose baking impresses him. https://www.mashed.com/1495956/paul-hollywood-handshakes-explained/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "great-fire-of-london": {
    "id": "great-fire-of-london",
    "answer": "Great Fire of London",
@@ -14355,6 +15059,44 @@
      "verdict": "ok",
      "evidence": "Wikipedia: keep the mogwai away from light, 'do not let it come in contact with water', and 'never let it eat after midnight.' https://en.wikipedia.org/wiki/Gremlins",
      "checkedOn": "2026-10-23",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "greys-anatomy": {
+   "id": "greys-anatomy",
+   "answer": "Grey's Anatomy",
+   "checks": [
+    {
+     "position": 1,
+     "text": "Almost every episode of this drama is named after a song.",
+     "verdict": "ok",
+     "evidence": "Every episode title is a song reference except season 14's '1-800-799-7233'. https://screenrant.com/greys-anatomy-episodes-song-titles-domestic-violence-number/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The creator of this drama had earlier written Britney Spears's movie Crossroads.",
+     "verdict": "ok",
+     "evidence": "Crossroads, the Britney Spears film, was written by Shonda Rhimes, creator of this show. https://ca.news.yahoo.com/watch-shonda-rhimes-recalls-meeting-140803120.html",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This drama passed ER in 2019 to become the longest-running medical drama in American prime time.",
+     "verdict": "ok",
+     "evidence": "It passed ER's 331 episodes with its 332nd on February 28, 2019. https://www.cinemablend.com/television/2467421/greys-anatomy-becomes-the-longest-running-medical-show-on-tv-this-week",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This drama follows Meredith and her fellow surgeons in Seattle, including a neurosurgeon nicknamed McDreamy.",
+     "verdict": "ok",
+     "evidence": "Derek Shepherd, a neurosurgeon at a Seattle hospital and Meredith's partner, is nicknamed McDreamy. https://en.wikipedia.org/wiki/McDreamy",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
@@ -15156,6 +15898,52 @@
     }
    ]
   },
+  "harmonica": {
+   "id": "harmonica",
+   "answer": "Harmonica",
+   "checks": [
+    {
+     "position": 1,
+     "text": "Astronauts smuggled this instrument aboard Gemini 6 in 1965 and played a Christmas song on it in orbit.",
+     "verdict": "ok",
+     "evidence": "Wally Schirra discreetly brought it aboard Gemini 6 in December 1965 and played \"Jingle Bells\". https://en.wikipedia.org/wiki/List_of_items_smuggled_into_space",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Some hospitals have patients with lung disease play this instrument, because it makes them breathe in as well as out.",
+     "verdict": "ok",
+     "evidence": "Methodist Hospital ran a COPD program in which patients \"worked on using different muscles to inhale or exhale\" as they practiced; West Penn Hospital has a similar one (https://hcplive.com/view/the-benefits-of-harmonica-therapy-for-patients-with-copd-in-pulmonary-rehab). https://www.healthpartners.com/blog/methodist-hospital-harmonica-therapy-for-copd/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Bob Dylan often wore this instrument on a rack around his neck, so that his hands were free to play guitar.",
+     "verdict": "ok",
+     "evidence": "Describes the wire rack around the neck that holds the instrument, \"like the one Dylan uses\", for players who combine it with guitar or piano. https://blog.strazcenter.org/2026/04/15/small-instrument-big-sound/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This pocket-sized instrument is slid along the lips, and it is a favorite of blues musicians.",
+     "verdict": "ok",
+     "evidence": "The sort of instrument you keep in a pocket, and by the 1920s an essential part of the blues. https://www.smithsonianmag.com/history/industrial-espionage-and-cutthroat-competition-fueled-rise-humble-harmonica-180952733/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Stevie Wonder played this instrument on his first number-one hit, which topped the American chart when he was 13.",
+     "verdict": "ok",
+     "evidence": "'Fingertips - Part 2', showcasing his harmonica, topped the Billboard Hot 100 on August 10, 1963, when he was 13 years 189 days old; it was his breakthrough after three singles flopped. https://www.guinnessworldrecords.com/news/2015/8/60/1963-youngest-solo-artist-at-no-1-392993",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "harriet-tubman": {
    "id": "harriet-tubman",
    "answer": "Harriet Tubman",
@@ -15190,6 +15978,44 @@
      "verdict": "ok",
      "evidence": "Biography.com: she 'escaped to freedom in the North in 1849' from Maryland, made 'approximately 13 trips to Maryland', led around 70 people to freedom, and was nicknamed 'Moses'. https://www.biography.com/activists/harriet-tubman",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "harry-houdini": {
+   "id": "harry-houdini",
+   "answer": "Harry Houdini",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This performer made one of the first airplane flights in Australia, in 1910.",
+     "verdict": "ok",
+     "evidence": "PBS credits him with the first 'real' flight on the Australian continent, in 1910; 'one of the first' is safely hedged. https://www.pbs.org/wgbh/americanexperience/features/houdini-timeline/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This performer made an elephant vanish on a New York stage in 1918.",
+     "verdict": "ok",
+     "evidence": "Vanishing elephant featured in 'Cheer Up' at the New York Hippodrome in 1918. https://www.pbs.org/wgbh/americanexperience/features/houdini-timeline/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This performer fell out with his friend Arthur Conan Doyle because he spent years exposing fake psychics.",
+     "verdict": "ok",
+     "evidence": "His campaign against fraudulent mediums made enemies including his former friend Doyle; PBS dates the start of the break to a 1922 seance with Lady Doyle. https://www.nationalgeographic.com/history/article/harry-houdini-skeptic-spirits-mediums-fraud",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This Hungarian-born escape artist freed himself from handcuffs, straitjackets and a locked tank of water.",
+     "verdict": "ok",
+     "evidence": "Born in Budapest; debuted the Water Torture Cell escape in 1912. Handcuffs and straitjackets are his standard acts and were not separately looked up. https://www.pbs.org/wgbh/americanexperience/features/houdini-timeline/",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
@@ -16056,6 +16882,44 @@
     }
    ]
   },
+  "hula-hoop": {
+   "id": "hula-hoop",
+   "answer": "Hula Hoop",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The makers of this toy got the idea from Australia, where children used a bamboo version in gym class.",
+     "verdict": "ok",
+     "evidence": "In 1957 an Australian visitor told Wham-O's founders that children there twirled bamboo hoops in gym class. https://en.wikipedia.org/wiki/Richard_Knerr",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This toy sold about 25 million in its first four months in 1958.",
+     "verdict": "ok",
+     "evidence": "Twenty-five million sold in less than four months from July 1958 (the Strong museum says two months). https://en.wikipedia.org/wiki/Hula_hoop",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "A Chicago woman kept this toy moving for 100 hours in a row in 2019 to set a world record.",
+     "verdict": "ok",
+     "evidence": "Jenny Doan, 100 hours, Chicago, November 19-23, 2019. https://www.guinnessworldrecords.com/world-records/longest-marathon-hula-hooping",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This plastic ring is spun around the waist, and it is named after a Hawaiian dance.",
+     "verdict": "ok",
+     "evidence": "Plastic hoop named after the Hawaiian hula dance. https://en.wikipedia.org/wiki/Hula_hoop",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "hummingbird": {
    "id": "hummingbird",
    "answer": "Hummingbird",
@@ -16622,6 +17486,46 @@
     }
    ]
   },
+  "insulin": {
+   "id": "insulin",
+   "answer": "Insulin",
+   "checks": [
+    {
+     "position": 1,
+     "text": "Dorothy Hodgkin worked for more than 30 years to map the structure of this hormone, and she finally did it in 1969.",
+     "verdict": "ok",
+     "evidence": "Hodgkin's work on it took 34 years and her map was completed in 1969. https://www.nobelprize.org/stories/women-who-changed-science/dorothy-hodgkin/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "It once took about two tons of pig parts to make eight ounces of this hormone for patients.",
+     "verdict": "ok",
+     "evidence": "Quoting Diabetes Forecast: it took nearly two tons of pig parts to produce 8 ounces of the purified hormone. https://www.sciencehistory.org/stories/magazine/sickening-sweet/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The scientists who discovered this hormone in Toronto sold the patent for one dollar each.",
+     "verdict": "loose",
+     "evidence": "The University of Toronto's archive describes the assignment by Banting, Best and Collip as \"for the sum of one dollar\"; the Nobel Prize site instead says $1 each (https://nobelprize.org/the-miracle-discovery-that-reversed-the-diabetes-death-sentence). https://fisherdigitus.library.utoronto.ca/document/7143",
+     "problem": "Sources conflict on \"one dollar each\": the archive holding the assignment gives a single sum of one dollar.",
+     "fix": "The scientists who discovered this hormone in Toronto sold the patent to their university for just one dollar.",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This hormone controls blood sugar, and people with type 1 diabetes have to take it every day.",
+     "verdict": "ok",
+     "evidence": "The page says diabetes is a disease of high blood sugar, that this hormone is still the treatment of choice, and that it gives people with type 1 near-normal life expectancy; the daily dosing is standard medical knowledge the page does not spell out. https://nobelprize.org/the-miracle-discovery-that-reversed-the-diabetes-death-sentence",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "international-space-station": {
    "id": "international-space-station",
    "answer": "International Space Station",
@@ -16656,6 +17560,46 @@
      "verdict": "ok",
      "evidence": "NASA: the 1998 Zarya-Unity mating began what became the 'largest manmade item in space'. https://www.nasa.gov/image-article/december-1998-first-two-pieces-of-space-station-mated/",
      "checkedOn": "2026-10-12",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "io": {
+   "id": "io",
+   "answer": "Io",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The solid ground on this moon bulges up and down by as much as 330 feet, because its planet's gravity keeps squeezing it.",
+     "verdict": "ok",
+     "evidence": "Surface bulges up and down by as much as 330 feet (100 m) from tidal forces: Jupiter's gravity on an orbit kept irregular by Europa and Ganymede. https://science.nasa.gov/jupiter/moons/io/facts",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "A NASA engineer checking a navigation photo in 1979 noticed a strange plume on this moon, which turned out to be the first active volcano seen beyond Earth.",
+     "verdict": "ok",
+     "evidence": "Navigation engineer Linda Morabito spotted it in 1979 while checking a Voyager 1 image; first active volcano found beyond Earth. https://www.guinnessworldrecords.com/world-records/first-discovery-of-extraterrestrial-volcanism",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This moon is so blotched with yellow, orange and black sulfur that it is often compared to a pizza.",
+     "verdict": "loose",
+     "evidence": "Yellows, oranges and reds come mostly from sulfur; the moon 'resembles a pizza'. https://www.astronomy.com/science/weird-object-jupiters-moon-io/",
+     "problem": "The pizza comparison and sulfur colors are right, but the black areas are attributed to silicate volcanic material, not sulfur (https://en.wikipedia.org/wiki/Volcanism_on_Io). Sources give the sulfur colors as yellow, orange and red.",
+     "fix": "This moon is so blotched with yellow, orange and red sulfur that it is often compared to a pizza.",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This moon of Jupiter is the most volcanically active world in the Solar System, and its name is only two letters long.",
+     "verdict": "ok",
+     "evidence": "NASA calls this moon of Jupiter the most volcanically active world in the solar system. https://science.nasa.gov/jupiter/moons/io/facts",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
@@ -17635,6 +18579,46 @@
     }
    ]
   },
+  "johann-sebastian-bach": {
+   "id": "johann-sebastian-bach",
+   "answer": "Johann Sebastian Bach",
+   "checks": [
+    {
+     "position": 1,
+     "text": "As a young man, this composer walked about 250 miles to hear a famous organist play.",
+     "verdict": "loose",
+     "evidence": "The trip to Lübeck to hear Buxtehude was 450 km (280 miles) each way, reportedly on foot; Mental Floss also says 280 miles, in 1705 at age 20 (https://www.mentalfloss.com/entertainment/music/facts-about-johann-sebastian-bach). https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+     "problem": "The distance is understated: the sources opened give 280 miles (450 km) each way, not about 250.",
+     "fix": "As a young man, this composer walked about 280 miles to hear a famous organist play.",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This composer was locked up for nearly a month in 1717, because he pushed too hard to be let out of his job.",
+     "verdict": "ok",
+     "evidence": "Confined from 6 November to 2 December 1717 for \"too stubbornly forcing the issue of his dismissal\". https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This composer had 20 children, and four of his sons became well-known composers themselves.",
+     "verdict": "ok",
+     "evidence": "20 children; Wilhelm Friedemann, Carl Philipp Emanuel, Johann Christoph Friedrich and Johann Christian became composers. https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This German Baroque composer wrote the Brandenburg Concertos and is credited with the spooky organ piece Toccata and Fugue in D minor.",
+     "verdict": "ok",
+     "evidence": "Composer of the Brandenburg Concertos; the attribution of the Toccata and Fugue in D minor has been questioned, which \"is credited with\" allows for. https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "johannes-gutenberg": {
    "id": "johannes-gutenberg",
    "answer": "Johannes Gutenberg",
@@ -18301,6 +19285,62 @@
      "verdict": "ok",
      "evidence": "Wikipedia: a 'spicy fermented cabbage dish', most often made with napa cabbage, that 'is eaten as a side dish with almost every Korean meal.' https://en.wikipedia.org/wiki/Kimchi",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "kindle": {
+   "id": "kindle",
+   "answer": "Kindle",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This device was code-named Fiona, after a girl in a science fiction novel who owns a magical book.",
+     "verdict": "loose",
+     "evidence": "Codenamed Fiona after Fiona Hackworth, who owns a copy of the Primer, an interactive book built with nanotechnology. https://en.wikipedia.org/wiki/The_Diamond_Age",
+     "problem": "The book in the novel is a high-tech interactive one, not a magical one.",
+     "fix": "This device was code-named Fiona, after a girl in a science fiction novel who owns a high-tech interactive book.",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The first model of this device sold out in five and a half hours in 2007.",
+     "verdict": "ok",
+     "evidence": "It sold out in just five and a half hours in November 2007. https://www.engadget.com/2007/11/21/kindle-sells-out-in-two-days/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In 2009, the maker of this device reached into its customers' copies and deleted George Orwell's 1984 without asking.",
+     "verdict": "ok",
+     "evidence": "On July 17, 2009, Amazon remotely deleted Orwell's Nineteen Eighty-Four and Animal Farm from buyers' devices (https://en.wikipedia.org/wiki/Amazon_Kindle); customers sued, saying it never disclosed that it could. https://www.npr.org/sections/thetwo-way/2009/07/amazon_kindles_lawsuit_for_del.html",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This e-reader from Amazon has a name that suggests lighting a fire.",
+     "verdict": "ok",
+     "evidence": "The name was suggested by branding consultants and means to light a fire; it is Amazon's e-reader line. https://en.wikipedia.org/wiki/Amazon_Kindle",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In 2009, the maker of this device remotely deleted copies of George Orwell's 1984 that customers had already bought.",
+     "verdict": "ok",
+     "evidence": "NPR, July 2009: after learning it had no right to sell 1984, Amazon deleted the novel and others from the devices of people who had bought them. https://npr.org/2009/07/24/106989048/amazons-1984-deletion-from-kindle-examined",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "When early models of this device went to sleep, their screens showed portraits of writers such as Emily Dickinson and Mark Twain.",
+     "verdict": "ok",
+     "evidence": "A 2011 owner's account describes the sleep-mode screensavers: 23 images in rotation, 11 of them captioned portraits of writers, including Emily Dickinson and Mark Twain. A forum list of the screensavers also names both (https://boards.straightdope.com/t/kindle-screensavers/569580). https://kulturindustrie.blogspot.com/2011/07/kindle-canon.html",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
@@ -19905,6 +20945,52 @@
      "verdict": "ok",
      "evidence": "Wikipedia: Big Ben is the nickname for the Great Bell of the clock at Westminster, in the tower renamed Elizabeth Tower in 2012. https://en.wikipedia.org/wiki/Big_Ben",
      "checkedOn": "2026-10-12",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "lord-of-the-flies": {
+   "id": "lord-of-the-flies",
+   "answer": "Lord of the Flies",
+   "checks": [
+    {
+     "position": 1,
+     "text": "A publisher's reader dismissed this novel as \"rubbish and dull\" before it was accepted and published in 1954.",
+     "verdict": "ok",
+     "evidence": "A Faber reader wrote \"Rubbish and dull. Pointless.\" Faber published the novel on 17 September 1954. https://bbctodays.pages.dev/culture/article/20240913-how-lord-of-the-flies-was-rescued-from-the-reject-pile",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Stephen King took the name of his fictional town of Castle Rock from this novel.",
+     "verdict": "ok",
+     "evidence": "King named his fictional town after Jack's mountain camp in the novel. https://en.wikipedia.org/wiki/Lord_of_the_Flies",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Six boys from Tonga were stranded for 15 months in the 1960s and got along well, and newspapers called it the real-life version of this novel.",
+     "verdict": "ok",
+     "evidence": "Six Tongan boys spent about 15 months on 'Ata in 1965-66 in good order; the Guardian headline was \"The real Lord of the Flies.\" https://en.wikipedia.org/wiki/Tongan_castaways",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "In this novel, British schoolboys on a desert island use a conch shell to call meetings, and then turn on one another.",
+     "verdict": "ok",
+     "evidence": "British boys stranded on an island are summoned with a conch and descend into savagery. https://en.wikipedia.org/wiki/Lord_of_the_Flies",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The author of this novel was a schoolteacher, who is said to have split his pupils into rival groups to see how they would behave.",
+     "verdict": "ok",
+     "evidence": "Golding's private papers, reviewed by biographer John Carey, say that as a teacher he experimented with pitting students against each other by dividing them into gangs. https://www.thedailybeast.com/lord-of-the-flies-author-attempted-rape",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
@@ -22008,6 +23094,44 @@
     }
    ]
   },
+  "mortal-kombat": {
+   "id": "mortal-kombat",
+   "answer": "Mortal Kombat",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This video game was first planned as a vehicle for Jean-Claude Van Damme, and one of its characters still has his initials.",
+     "verdict": "ok",
+     "evidence": "Midway hoped to license Van Damme for a Bloodsport-style fighting game; after that failed, the Van Damme spoof character became Johnny Cage (initials J.C.). https://en.wikipedia.org/wiki/Johnny_Cage",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This video game series has a character called Noob Saibot, whose name is its two creators' last names spelled backward.",
+     "verdict": "ok",
+     "evidence": "Noob Saibot was named after Tobias's and Boon's reversed surnames. https://en.wikipedia.org/wiki/John_Tobias",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Gore in this video game helped set off hearings in the United States Senate in 1993, which led to age ratings for games.",
+     "verdict": "ok",
+     "evidence": "The game's violence was a main trigger for the hearings, first held December 9, 1993, which led to the ESRB ratings. https://en.wikipedia.org/wiki/1993%E2%80%9394_United_States_Senate_hearings_on_video_games",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "In this fighting game, a voice orders the winner to \"Finish him!\"",
+     "verdict": "ok",
+     "evidence": "The announcer's \"Finish Him\" or \"Finish Her\" is the cue for the winner to perform a Fatality. https://en.wikipedia.org/wiki/Fatality_(Mortal_Kombat)",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "moscow": {
    "id": "moscow",
    "answer": "Moscow",
@@ -22586,6 +23710,52 @@
     }
    ]
   },
+  "nachos": {
+   "id": "nachos",
+   "answer": "Nachos",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This snack was invented in 1943 for a group of American military wives who had crossed the border for lunch in Mexico.",
+     "verdict": "ok",
+     "evidence": "Ignacio Anaya created it in 1943 in Piedras Negras for a group of women whose husbands were US officers stationed at nearby Fort Duncan and who had crossed the border to eat. https://en.wikipedia.org/wiki/Nachos",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This snack caught on at sports stadiums after a Texas businessman created a cheese sauce in 1976 that could be pumped and needed no refrigeration.",
+     "verdict": "ok",
+     "evidence": "In 1976 Frank Liberto brought the dish to Arlington Stadium in Texas with a pumpable cheese sauce that needed no refrigeration. https://www.smithsonianmag.com/arts-culture/the-history-of-baseball-stadium-nachos-53046650/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This snack is named after the man who threw it together, Ignacio Anaya, who went by a common nickname for Ignacio.",
+     "verdict": "ok",
+     "evidence": "Created by Ignacio 'Nacho' Anaya; Nacho is a common nickname for Ignacio. https://en.wikipedia.org/wiki/Nachos",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This snack is a pile of tortilla chips covered with melted cheese and often jalapeños.",
+     "verdict": "ok",
+     "evidence": "Tortilla chips covered with cheese; Anaya's original had cheese and jalapeños. https://www.smithsonianmag.com/arts-culture/the-history-of-baseball-stadium-nachos-53046650/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "Sportscaster Howard Cosell helped make this snack famous in the 1970s by working its name into his Monday Night Football commentary.",
+     "verdict": "ok",
+     "evidence": "Says Cosell 'would put nachos on the map': served them in the Monday Night Football booth after they reached the Dallas Cowboys' stadium by 1978, he used the word in his play descriptions and kept using it for weeks. https://www.smithsonianmag.com/arts-culture/the-history-of-baseball-stadium-nachos-53046650/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "nadia-comaneci": {
    "id": "nadia-comaneci",
    "answer": "Nadia Comăneci",
@@ -22620,6 +23790,44 @@
      "verdict": "ok",
      "evidence": "Wikipedia: at age 14 she received the first perfect 10 at the Olympics on 18 July 1976 in Montreal; the Omega scoreboard could not show 10 and displayed 1.00. https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci",
      "checkedOn": "2026-10-23",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "nancy-drew": {
+   "id": "nancy-drew",
+   "answer": "Nancy Drew",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The writer who first brought this character to life was paid $125 a book and had to keep her part a secret.",
+     "verdict": "ok",
+     "evidence": "Mildred Benson had signed a secrecy contract and was paid $125 per book. https://www.cbsnews.com/news/the-writing-life",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Sandra Day O'Connor, Ruth Bader Ginsburg and Sonia Sotomayor have all said that they loved this character's books as girls.",
+     "verdict": "ok",
+     "evidence": "All three justices are listed among the women who cite the character as an early formative influence. https://en.wikipedia.org/wiki/Nancy_Drew",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This character's books are credited to Carolyn Keene, who never existed.",
+     "verdict": "ok",
+     "evidence": "Carolyn Keene is a collective pseudonym used by several ghostwriters. https://en.wikipedia.org/wiki/Nancy_Drew",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This teenage detective solves mysteries in books such as The Secret of the Old Clock.",
+     "verdict": "ok",
+     "evidence": "She is a teenage amateur detective, and The Secret of the Old Clock (1930) was the first book. https://en.wikipedia.org/wiki/Nancy_Drew",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
@@ -23890,6 +25098,44 @@
     }
    ]
   },
+  "opportunity": {
+   "id": "opportunity",
+   "answer": "Opportunity",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This robot completed a marathon in 2015, with a finishing time of about 11 years and two months.",
+     "verdict": "ok",
+     "evidence": "NASA, March 24, 2015: marathon distance with 'a finish time of roughly 11 years and two months'. https://www.nasa.gov/news-release/nasas-opportunity-mars-rover-finishes-marathon-clocks-in-at-just-over-11-years",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This robot's last signals were famously paraphrased as \"My battery is low and it's getting dark.\"",
+     "verdict": "ok",
+     "evidence": "The line is reporter Jacob Margolis's poetic paraphrase of the last transmission, which the clue presents as a paraphrase. https://snopes.com/fact-check/opportunity-rovers-final-words/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This robot was built to work for 90 days, but it kept going for more than 14 years.",
+     "verdict": "ok",
+     "evidence": "Planned for about 90 days; landed January 2004, last contact June 10, 2018, which is over 14 years. https://www.pbs.org/newshour/science/after-a-15-year-odyssey-nasa-loses-its-trailblazing-opportunity",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This Mars rover was the twin of Spirit, and its name is another word for a chance to do something.",
+     "verdict": "ok",
+     "evidence": "Spirit was its twin and landed about 20 days earlier on the opposite side of Mars. https://www.pbs.org/newshour/science/after-a-15-year-odyssey-nasa-loses-its-trailblazing-opportunity",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "orca": {
    "id": "orca",
    "answer": "Orca",
@@ -24375,6 +25621,54 @@
     }
    ]
   },
+  "pad-thai": {
+   "id": "pad-thai",
+   "answer": "Pad Thai",
+   "checks": [
+    {
+     "position": 1,
+     "text": "A prime minister promoted this dish around World War II, as part of a campaign to build a national identity.",
+     "verdict": "ok",
+     "evidence": "Prime minister Phibun's government distributed recipes for it as a new national dish in the 'Noodle is Your Lunch' campaign around WWII, as part of a program to build a strong national culture. (A historian quoted by Smithsonian dates the dish itself later, but Atlas Obscura and others support the promotion.) https://www.atlasobscura.com/articles/who-invented-pad-thai",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This dish is a point of national pride, but its noodles and the way it is cooked both came from China.",
+     "verdict": "ok",
+     "evidence": "Noodles and the stir-fry method came with Chinese immigrants; 'the stir-fry method is originally Chinese'. https://www.smithsonianmag.com/arts-culture/the-surprising-history-of-pad-thai-180984625/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The country this dish comes from was called Siam until 1939.",
+     "verdict": "loose",
+     "evidence": "Changed from Siam to Thailand on June 24, 1939, renamed Siam in 1945, and returned to Thailand on May 11, 1949. https://thailandjourney.bangkokpost.com/timeline/1949/siam-officially-renamed-thailand",
+     "problem": "The country was renamed in June 1939, but it went back to Siam from 1945 to 1949, so 'until 1939' is incomplete.",
+     "fix": "The country this dish comes from was called Siam until 1939, and again for a few years after World War II.",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This stir-fried noodle dish is flavored with tamarind and topped with crushed peanuts and lime.",
+     "verdict": "ok",
+     "evidence": "Stir-fried rice noodles with tamarind, peanuts and lime among the ingredients. https://en.wikipedia.org/wiki/Pad_thai",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "In the early 2000s, this dish's home government set out to open thousands of its restaurants around the world, as a kind of diplomacy through food.",
+     "verdict": "ok",
+     "evidence": "The Thai government launched the Global Thai Restaurant Company in 2001 with a goal of at least 3,000 Thai restaurants worldwide. https://vice.com/en/article/the-surprising-reason-that-there-are-so-many-thai-restaurants-in-america",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "paddington-bear": {
    "id": "paddington-bear",
    "answer": "Paddington Bear",
@@ -24681,6 +25975,54 @@
     }
    ]
   },
+  "paul-bunyan": {
+   "id": "paul-bunyan",
+   "answer": "Paul Bunyan",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This folk hero became famous across America through a lumber company's advertising booklets, which began in 1914.",
+     "verdict": "ok",
+     "evidence": "In 1914 the Red River Lumber Company commissioned William Laughead's pamphlets mixing ad copy with Bunyan tales. https://www.startribune.com/ad-man-turned-paul-bunyan-into-a-folklore-icon/601164742",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "A statue of this folk hero in Bangor, Maine, comes to life and attacks a boy in Stephen King's novel It.",
+     "verdict": "loose",
+     "evidence": "In the novel the statue stands in Derry, comes off its pedestal and attacks Richie with its axe (https://www.litcharts.com/lit/it/chapter-11-walking-tours); Derry is a fictional town based on Bangor, which has its own real statue. https://thedirect.com/article/it-welcome-to-derry-paul-bunyan-scene-pennywise",
+     "problem": "The statue that attacks in the novel is in the fictional town of Derry, not in Bangor.",
+     "fix": "In Stephen King's novel It, a statue of this folk hero, much like the real one in Bangor, Maine, comes to life and attacks a boy.",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "One tall tale says that the footprints of this folk hero and his animal companion made Minnesota's 10,000 lakes.",
+     "verdict": "ok",
+     "evidence": "He and Babe are said to have made Minnesota's 10,000 lakes with their footprints. https://en.wikipedia.org/wiki/Paul_Bunyan",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This giant lumberjack travels with Babe the Blue Ox.",
+     "verdict": "ok",
+     "evidence": "Babe the Blue Ox is his companion, named by Laughead. https://en.wikipedia.org/wiki/Paul_Bunyan",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "This folk hero became famous across America through one company's free advertising booklets, which began in 1914.",
+     "verdict": "ok",
+     "evidence": "Laughead says the Red River Lumber Company's first booklet came out in 1914 and that it distributed about 110,000 or 125,000 copies free of charge. The first one drew puzzled replies; Wikipedia credits his later 1916 campaign with launching Bunyan toward national fame (https://en.wikipedia.org/wiki/Paul_Bunyan), which fits 'began in 1914'. https://foresthistory.org/wp-content/uploads/2022/04/Birth-Paul-Bunyan-1972.pdf",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "pavlova": {
    "id": "pavlova",
    "answer": "Pavlova",
@@ -24715,6 +26057,48 @@
      "verdict": "ok",
      "evidence": "Wikipedia: a crisp crust and soft, light inside; named after the Russian ballerina Anna Pavlova; origin is a long-standing dispute between Australia and New Zealand. https://en.wikipedia.org/wiki/Pavlova_(dessert)",
      "checkedOn": "2026-10-23",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "paypal": {
+   "id": "paypal",
+   "answer": "PayPal",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This company accidentally credited a Pennsylvania man with more than $92 quadrillion in 2013.",
+     "verdict": "ok",
+     "evidence": "July 2013: Pennsylvania man Chris Reynolds's account was credited in error with $92,233,720,368,547,800; the balance was back to zero when he checked online. https://foxnews.com/tech/paypal-pays-pa-man-92-quadrillion-due-to-error.amp",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This company's first product let people beam money from one Palm Pilot to another.",
+     "verdict": "loose",
+     "evidence": "The company first offered security services for enterprise customers with handheld devices, then mobile wallets, and only then 'beaming money' through the infrared ports on Palm IIIs. https://commoncog.com/case/paypal-idea-maze/",
+     "problem": "Beaming money between Palm Pilots was an early product, not the company's first: it had already tried security services for handheld devices and then mobile wallets.",
+     "fix": "One of this company's earliest products let people beam money from one Palm Pilot to another.",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Former employees of this company went on to start YouTube, LinkedIn and Yelp.",
+     "verdict": "ok",
+     "evidence": "Former employees Chad Hurley, Steve Chen and Jawed Karim co-founded YouTube, Reid Hoffman founded LinkedIn, and Jeremy Stoppelman and Russel Simmons co-founded Yelp. https://www.wikiwand.com/en/PayPal_Mafia",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This service for sending money online was bought by eBay in 2002, and Elon Musk was one of its founders.",
+     "verdict": "loose",
+     "evidence": "Confinity, founded by Max Levchin, Peter Thiel, Luke Nosek, Ken Howery and Yu Pan, merged with X.com, founded by Elon Musk, in March 2000; eBay's purchase was announced on July 8, 2002. https://en.wikipedia.org/wiki/Confinity",
+     "problem": "The 2002 eBay purchase is right, but calling Elon Musk one of its founders is disputed: he founded X.com, which merged in March 2000 with Confinity, the company that had developed the service.",
+     "fix": "This service for sending money online merged with Elon Musk's startup X.com in 2000 and was bought by eBay in 2002.",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
@@ -26117,6 +27501,44 @@
     }
    ]
   },
+  "plutonium": {
+   "id": "plutonium",
+   "answer": "Plutonium",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The scientist who discovered this element gave it a chemical symbol that sounds like a child's word for a bad smell, as a joke.",
+     "verdict": "ok",
+     "evidence": "Seaborg suggested Pu facetiously, like a child's 'Pee-yoo!' https://www.nationalgeographic.com/science/article/an-80-year-old-prank-is-revealed-hiding-in-the-periodic-table",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Some heart pacemakers implanted in the 1970s ran on this element, so that their batteries would last for decades.",
+     "verdict": "ok",
+     "evidence": "Pu-238 pacemakers were implanted in patients, including one in 1975; some lasted over 30 years. https://www.ans.org/news/article-3591/the-case-of-the-pupowered-pacemaker",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Heat from this element still powers the two Voyager probes, nearly 50 years after they were launched.",
+     "verdict": "ok",
+     "evidence": "NASA, August 2026: both Voyagers run on generators converting heat from decaying plutonium, almost a half-century after launch. https://science.nasa.gov/blogs/voyager/2026/08/04/nasa-engineers-help-prolong-voyager-2s-science-mission/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This radioactive element was used in the atomic bomb dropped on Nagasaki, and it is named after a dwarf planet.",
+     "verdict": "ok",
+     "evidence": "Named after Pluto; used in the Fat Man bomb dropped on Nagasaki on August 9, 1945. https://periodic.lanl.gov/94.shtml",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "poinsettia": {
    "id": "poinsettia",
    "answer": "Poinsettia",
@@ -26453,6 +27875,44 @@
     }
    ]
   },
+  "pony-express": {
+   "id": "pony-express",
+   "answer": "Pony Express",
+   "checks": [
+    {
+     "position": 1,
+     "text": "Workers for this business had to swear an oath that they would not curse, get drunk or fight with one another.",
+     "verdict": "ok",
+     "evidence": "Riders swore not to use profane language, drink intoxicating liquor or fight with other employees. https://www.history.com/articles/10-things-you-may-not-know-about-the-pony-express",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This business rushed the text of Abraham Lincoln's first inaugural address to California in under eight days.",
+     "verdict": "ok",
+     "evidence": "Lincoln's inaugural address was carried from St. Joseph to Sacramento in 7 days 17 hours in March 1861. https://postalmuseum.si.edu/moving-the-mail-the-pony-express",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This famous business lasted only about 18 months, and it was put out of work by the telegraph in 1861.",
+     "verdict": "ok",
+     "evidence": "Ran about 18 months, April 1860 to October 1861, ending two days after the transcontinental telegraph was completed. https://postalmuseum.si.edu/moving-the-mail-the-pony-express",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This mail service used relays of young riders on horseback to cross the West from Missouri to California.",
+     "verdict": "ok",
+     "evidence": "Ran from St. Joseph, Missouri, to Sacramento, California, with relay stations 10 to 15 miles apart. https://postalmuseum.si.edu/moving-the-mail-the-pony-express",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "popcorn": {
    "id": "popcorn",
    "answer": "Popcorn",
@@ -26563,6 +28023,44 @@
      "verdict": "ok",
      "evidence": "McCrae's poem was written and published in 1915; Moina Michael read it in November 1918, two days before the armistice, vowed to wear a red poppy and bought fabric/silk poppies; the Poppy Factory made fabric and paper blooms https://www.history.com/articles/world-war-i-poppy-remembrance-symbol-veterans-day",
      "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "popsicle": {
+   "id": "popsicle",
+   "answer": "Popsicle",
+   "checks": [
+    {
+     "position": 1,
+     "text": "A double version of this treat was sold during the Great Depression, so that two children could share one for a nickel.",
+     "verdict": "ok",
+     "evidence": "During the Great Depression the company sold a two-in-one version for a nickel, which could be split to feed two kids. https://www.yahoo.com/lifestyle/how-the-great-depression-created-the-double-123458167549.html",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "An 11-year-old is said to have invented this treat by accident in 1905, when he left a drink outside overnight.",
+     "verdict": "ok",
+     "evidence": "Frank Epperson, 11, accidentally left a soda-powder drink outside on a cold night in 1905. https://www.npr.org/sections/thesalt/2015/07/22/425294957/how-an-11-year-old-boy-invented-the-popsicle",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The inventor of this treat named it after himself, but his children preferred a name based on what they called him.",
+     "verdict": "ok",
+     "evidence": "He called it the Epsicle (Epperson + icicle); his children called it 'Pop's Sicle' and that name stuck. https://www.saturdayeveningpost.com/2025/09/the-boy-who-accidentally-invented-the-popsicle/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This treat is flavored ice frozen onto a wooden stick.",
+     "verdict": "ok",
+     "evidence": "Described as frozen ice on a stick, made from a flavored drink. https://lemelson.mit.edu/resources/frank-epperson",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
@@ -27719,6 +29217,46 @@
     }
    ]
   },
+  "rene-magritte": {
+   "id": "rene-magritte",
+   "answer": "René Magritte",
+   "checks": [
+    {
+     "position": 1,
+     "text": "During World War II, this painter made money by selling fake Picassos and Renoirs.",
+     "verdict": "loose",
+     "evidence": "Mariën said he made fake Picassos, Braques and de Chiricos and sold them between 1942 and 1946, which is unproven: https://www.art-test.com/en/magritte-a-skillful-forger/ . Close friend Mariën revealed fakes of Titian, Picasso, Ernst and de Chirico made during the Nazi occupation; no Renoir: https://news.artnet.com/art-world/magritte-master-forger-2431391?amp=1",
+     "problem": "The forgery story rests on his friend Marcel Mariën's autobiography and is described as unproven, but the clue states it as fact. No source opened lists Renoir among the artists he faked; they name Picasso, Braque, de Chirico, Titian and Ernst. The Renoir link is probably a mix-up with his own 'Renoir period' style of 1943-44.",
+     "fix": "According to a close friend, this painter made money during World War II by selling fake Picassos and de Chiricos.",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The poster for The Exorcist was inspired by this painter's picture of a dark street under a bright daytime sky.",
+     "verdict": "ok",
+     "evidence": "The film's famous poster was inspired by L'Empire des Lumières (https://www.sothebys.com/en/articles/21-facts-about-rene-magritte), which shows a nocturnal landscape beneath a sunlit sky. https://en.wikipedia.org/wiki/The_Empire_of_Light",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Paul McCartney owned a painting of an apple by this artist, and it inspired the logo of the Beatles' record label.",
+     "verdict": "ok",
+     "evidence": "McCartney owned Le Jeu de Mourre, a green apple, and said it became the inspiration for the Apple logo. https://the-paulmccartney-project.com/1968/06/paul-mccartney-acquires-le-jeu-de-mourre-a-painting-by-magritte",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This Belgian surrealist painted a pipe labeled \"This is not a pipe\" and men in bowler hats.",
+     "verdict": "ok",
+     "evidence": "The Treachery of Images shows a pipe with 'Ceci n'est pas une pipe' (https://en.wikipedia.org/wiki/Magritte); The Son of Man and Man in the Bowler Hat show men in bowler hats. https://en.wikipedia.org/wiki/The_Son_of_Man",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "retina": {
    "id": "retina",
    "answer": "Retina",
@@ -28024,6 +29562,44 @@
      "evidence": "Standard bibliography. https://en.wikipedia.org/wiki/Roald_Dahl",
      "checkedOn": "2026-10-12",
      "checker": "claude-code-subagent (fact check for PR #58/#59)"
+    }
+   ]
+  },
+  "robin-hood": {
+   "id": "robin-hood",
+   "answer": "Robin Hood",
+   "checks": [
+    {
+     "position": 1,
+     "text": "In 1953, an official in Indiana wanted schoolbooks to drop this hero, because she said that he promoted communism.",
+     "verdict": "ok",
+     "evidence": "Mrs. Thomas J. White of the Indiana Textbook Commission called in November 1953 for references to him to be removed from schoolbooks, saying the story promoted communism. https://www.history.com/this-day-in-history/november-13/indiana-textbook-commission-member-charges-that-robin-hood-is-communistic",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "In the oldest ballads about this hero, he is a commoner instead of a nobleman, and his famous sweetheart never appears.",
+     "verdict": "ok",
+     "evidence": "In the earliest ballads he is a yeoman, a commoner, and Maid Marian is absent. https://en.wikipedia.org/wiki/Robin_Hood",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "An airport in South Yorkshire, England, was named after this hero when it opened in 2005.",
+     "verdict": "ok",
+     "evidence": "It opened in 2005 in South Yorkshire as Robin Hood Airport Doncaster Sheffield; the name was dropped in 2016. https://en.wikipedia.org/wiki/Doncaster_Sheffield_Airport",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This outlaw of Sherwood Forest robbed the rich to give to the poor.",
+     "verdict": "ok",
+     "evidence": "This is the standard legend, although no surviving early ballad shows him giving to the poor. https://en.wikipedia.org/wiki/Robin_Hood",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
     }
    ]
   },
@@ -28385,6 +29961,68 @@
      "problem": "PackBots were the first robots to enter the Fukushima reactor buildings (17 April 2011), but not the first robots to assess the plant. A Honeywell T-Hawk drone surveyed the reactor buildings of Units 1, 3 and 4 from the air on 15 April 2011, two days earlier, and PopSci notes reports of Japanese monitoring robots at the site before the PackBots. The World Trade Center search is supported.",
      "fix": "This gadget's maker built PackBot military robots, which searched the World Trade Center rubble and were the first robots inside the reactor buildings at Japan's wrecked Fukushima plant.",
      "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "rosa-parks": {
+   "id": "rosa-parks",
+   "answer": "Rosa Parks",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This woman sued the hip-hop duo OutKast in 1999 for using her name as a song title.",
+     "verdict": "ok",
+     "evidence": "Sued in 1999 over OutKast's song titled with her name, saying it was used without permission. https://en.wikipedia.org/wiki/Rosa_Parks",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This woman was the first woman to lie in honor in the United States Capitol, after her death in 2005.",
+     "verdict": "ok",
+     "evidence": "House history office: 'the first woman and the second black American to lie in honor in the Rotunda'. https://history.house.gov/Historical-Highlights/2000-/The-honoring-of-civil-rights-icon-Rosa-Parks/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "A driver ordered this woman off his bus in 1943, and 12 years later the same driver had her arrested.",
+     "verdict": "ok",
+     "evidence": "In 1943 driver James Blake told her to get off and re-enter by the back, then drove away; in December 1955 he had her removed and signed the arrest warrant. https://en.wikipedia.org/wiki/James_F._Blake",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This woman's refusal to give up her seat in Montgomery, Alabama, set off a year-long bus boycott.",
+     "verdict": "ok",
+     "evidence": "The boycott followed her December 1955 arrest and lasted 381 days. https://en.wikipedia.org/wiki/Rosa_Parks",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The NAACP sent this woman to Abbeville, Alabama, in 1944 to investigate an attack on a Black woman named Recy Taylor.",
+     "verdict": "ok",
+     "evidence": "News of the 1944 assault on Recy Taylor in Abbeville reached the NAACP's Montgomery office, which sent Parks as investigator in autumn 1944. https://www.history.com/articles/before-the-bus-rosa-parks-was-a-sexual-assault-investigator",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This woman refused to give up her seat on a Montgomery bus in 1955, to the same driver who had put her off his bus 12 years earlier.",
+     "verdict": "ok",
+     "evidence": "In 1943 James Blake ordered Parks off his bus to re-enter by the back door and drove away; he was also the driver on December 1, 1955. https://en.wikipedia.org/wiki/James_F._Blake",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "After her death in 2005, this activist became the first woman to lie in honor in the United States Capitol.",
+     "verdict": "ok",
+     "evidence": "The House historian says she became the first woman and the second Black American to lie in honor in the Rotunda of the U.S. Capitol; the Architect of the Capitol dates it to October 30-31, 2005. https://history.house.gov/Historical-Highlights/2000-/The-honoring-of-civil-rights-icon-Rosa-Parks/",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
@@ -29109,6 +30747,46 @@
      "verdict": "ok",
      "evidence": "Clinton played 'Heartbreak Hotel' on tenor saxophone on The Arsenio Hall Show on June 3, 1992. The alto and tenor are among the most widely used sizes, per Wikipedia's Saxophone article. https://www.history.com/this-day-in-history/june-3/bill-clinton-saxophone-arsenio-hall",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "schrodingers-cat": {
+   "id": "schrodingers-cat",
+   "answer": "Schrödinger's Cat",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The physicist who came up with this scenario meant it as mockery, and he called it \"quite ridiculous.\"",
+     "verdict": "ok",
+     "evidence": "Schrödinger offered it as a 'quite ridiculous case' to show the wave function cannot represent reality. https://en.wikipedia.org/wiki/Schr%C3%B6dinger%27s_cat",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "Einstein praised this scenario in a 1950 letter, but he remembered it as using gunpowder instead of poison.",
+     "verdict": "ok",
+     "evidence": "Einstein's 1950 letter praises the setup and mentions gunpowder, though the original used hydrocyanic poison. https://en.wikipedia.org/wiki/Schr%C3%B6dinger%27s_cat",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Stephen Hawking liked to joke that whenever he heard about this scenario, he reached for his gun.",
+     "verdict": "loose",
+     "evidence": "Matt Leifer quotes the line but attributes it to Hawking only tentatively, having found no source; a Physics Forums thread cites it to the book The Whole Shebang. https://mattleifer.info/2006/10/03/28/",
+     "problem": "The remark is widely attributed to Hawking, but the pages opened show a single quoted remark, not a joke he habitually made, and one physicist who quotes it could not find the source.",
+     "fix": "Stephen Hawking is said to have joked that whenever he heard about this scenario, he reached for his gun.",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "In this scenario from quantum physics, a pet sealed in a box counts as both alive and dead until someone looks inside.",
+     "verdict": "ok",
+     "evidence": "'The cat remains both alive and dead until the state has been observed.' https://en.wikipedia.org/wiki/Schr%C3%B6dinger%27s_cat",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
@@ -30079,6 +31757,46 @@
     }
    ]
   },
+  "skylab": {
+   "id": "skylab",
+   "answer": "Skylab",
+   "checks": [
+    {
+     "position": 1,
+     "text": "Two spiders named Arabella and Anita spun webs aboard this spacecraft in 1973, in an experiment suggested by a high school student.",
+     "verdict": "ok",
+     "evidence": "Arabella and Anita both spun webs on the 1973 mission; suggested by Judith Miles, a 17-year-old high school student. https://www.iflscience.com/in-1973-nasa-sent-two-spiders-into-space-to-see-if-they-can-spin-webs-and-they-learnt-a-lot-80054",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "A town in Australia jokingly fined NASA $400 for littering after pieces of this spacecraft came down nearby in 1979.",
+     "verdict": "ok",
+     "evidence": "The Shire of Esperance, Western Australia, issued NASA a $400 littering ticket as a gag after the 1979 re-entry. https://www.mentalfloss.com/science/space/nasas-unpaid-400-littering-ticket-skylab-debris-australia",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Astronauts had to put up a makeshift parasol to cool this spacecraft, because its heat shield was torn off during launch.",
+     "verdict": "loose",
+     "evidence": "The lost shield was the micrometeoroid shield, which doubled as thermal protection; the crew deployed a parasol-like sunshade to cool the station. https://www.nasa.gov/feature/50-years-ago-skylab-2-the-we-fix-anything-crew",
+     "problem": "What tore off was the micrometeoroid shield, which also served as thermal protection/sunshade. Calling it a 'heat shield' suggests a re-entry shield, which this station did not have.",
+     "fix": "Astronauts had to put up a makeshift parasol to cool this spacecraft, because the shield that kept off the sun's heat was torn away during launch.",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This was the first space station the United States ever put into orbit.",
+     "verdict": "ok",
+     "evidence": "Described as the United States' first space station (second in the world after Salyut 1). https://en.wikipedia.org/wiki/Skylab",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "skype": {
    "id": "skype",
    "answer": "Skype",
@@ -30169,6 +31887,44 @@
      "verdict": "ok",
      "evidence": "Hadwin is from North Wales, sketches and paints in his sleep, and is described as 'lousy at drawing when awake'. https://theweek.com/articles/482161/man-who-draws-sleep",
      "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "slender-man": {
+   "id": "slender-man",
+   "answer": "Slender Man",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This character was invented in 2009 for a contest to make fake paranormal photos on the forum Something Awful.",
+     "verdict": "ok",
+     "evidence": "Created on 10 June 2009 by Eric Knudsen ('Victor Surge') in a Something Awful forum thread that was a contest to make paranormal images; he added the figure to two photos of children. https://en.wikipedia.org/wiki/Slender_Man",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This character inspired the Enderman, a tall black creature in Minecraft.",
+     "verdict": "ok",
+     "evidence": "On 26 July 2011 Notch wrote on Reddit that he would name the new Minecraft mobs 'Endermen' as a '(subtle) reference to this', meaning this character. The documented link is the name; Wikipedia says Google+ users had pointed out the resemblance. https://knowyourmeme.com/memes/enderman",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In a free 2012 computer game, players hunt for eight pages in the woods while this character follows them.",
+     "verdict": "ok",
+     "evidence": "Released 26 June 2012 as a free beta for Windows and Mac OS X; players collect eight pages scattered through a dark forest while the character pursues them throughout the game. https://www.wikiwand.com/en/articles/Parsec_Productions",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This horror figure is unnaturally tall, wears a black suit and has no face.",
+     "verdict": "ok",
+     "evidence": "Described as a thin, unnaturally tall humanoid with a featureless face, wearing a black suit. https://en.wikipedia.org/wiki/Slender_Man",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
@@ -30567,6 +32323,44 @@
     }
    ]
   },
+  "snowboarding": {
+   "id": "snowboarding",
+   "answer": "Snowboarding",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The first man to win Olympic gold in this sport lost his medal over a marijuana test, then got it back days later.",
+     "verdict": "ok",
+     "evidence": "Ross Rebagliati won the first men's Olympic gold in 1998; the IOC voted to disqualify him on February 11 over THC and an appeal restored the medal on February 13. https://en.wikipedia.org/wiki/Ross_Rebagliati",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This sport grew out of a toy that a Michigan father made for his daughters on Christmas Day in 1965.",
+     "verdict": "ok",
+     "evidence": "On Christmas Day in 1965 Sherman Poppen made the first Snurfer in his garage in Muskegon, Michigan, to entertain his young daughters. https://www.americanhistory.si.edu/explore/stories/inventor-sherman-poppen-snurfing-his-way-history",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Only a small share of American ski resorts allowed this sport in the mid-1980s, and a few still ban it today.",
+     "verdict": "ok",
+     "evidence": "In 1985 only seven percent of US ski areas allowed it; as of 2026 Alta, Deer Valley and Mad River Glen still do not. https://en.wikipedia.org/wiki/Snowboarding",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "Shaun White won three Olympic gold medals in this sport's halfpipe event.",
+     "verdict": "ok",
+     "evidence": "Halfpipe gold in 2006, 2010 and 2018. https://www.cbssports.com/olympics/news/shaun-whites-excellent-olympic-adventure-a-look-back-at-his-three-gold-medals",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "snowflake": {
    "id": "snowflake",
    "answer": "Snowflake",
@@ -30949,6 +32743,86 @@
      "verdict": "ok",
      "evidence": "COMPUTE! (1991): each upgraded AP-101S computer has 256,000 32-bit words, roughly 1 MB, about 2.5 times the old memory. https://atarimagazines.com/compute/issue132/92_Space_shuttle_techno.php",
      "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "space-suit": {
+   "id": "space-suit",
+   "answer": "Space Suit",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This gear was sewn for the Apollo missions by seamstresses from the company behind Playtex bras and girdles.",
+     "verdict": "ok",
+     "evidence": "Women who sewed girdles and bras for Playtex (International Latex Corporation) sewed the Apollo suits. https://www.cbsnews.com/news/apollo-11-the-seamstresses-who-helped-put-a-man-on-the-moon/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "An Italian astronaut nearly drowned in this gear in 2013, when more than a liter of water leaked into his helmet.",
+     "verdict": "ok",
+     "evidence": "About 1.5 liters of water in Parmitano's helmet, covering his ears, eyes and nose, in July 2013; PBS NOVA identifies him as Italian and says he could have drowned. https://www.nasa.gov/history/10-years-ago-eva-23-how-a-high-visibility-close-call-cut-short-a-spacewalk/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In 1965, a cosmonaut had to let air out of this gear while floating outside his capsule, because it had swollen too much for him to get back in.",
+     "verdict": "ok",
+     "evidence": "At the end of Leonov's 1965 spacewalk his suit had inflated so much he could not re-enter the airlock; he opened a valve to bleed off pressure. https://en.wikipedia.org/wiki/Alexei_Leonov",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This bulky white outfit gives astronauts air to breathe and keeps them alive when they step outside.",
+     "verdict": "ok",
+     "evidence": "General description; consistent with NASA's account of a spacewalker depending on the suit and helmet for breathing. https://www.nasa.gov/history/10-years-ago-eva-23-how-a-high-visibility-close-call-cut-short-a-spacewalk/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 1,
+     "text": "An engineer worked out how to make this gear bend at the joints after watching a tomato worm in a garden.",
+     "verdict": "loose",
+     "evidence": "Says Colley helped design the Goodrich XH-5 full-pressure suit for the Army Air Force in the 1940s, 'inspired by the segments of a tomato worm Colley observed in his garden'. https://en.wikipedia.org/wiki/Russell_Colley",
+     "problem": "The tomato worm inspired Russell Colley's XH-5, a 1940s high-altitude pressure suit for the U.S. Army Air Force, not a suit for space; it was a forerunner of this gear. The sources opened credit the worm's segments for the design but do not tell a story about working out how to bend the joints.",
+     "fix": "An engineer based a 1940s forerunner of this gear, made for military pilots, on the segments of a tomato worm he saw in his garden.",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The company behind Playtex bras and girdles won a contract to make this gear in the 1960s.",
+     "verdict": "ok",
+     "evidence": "Playtex's parent, International Latex Corporation, was a NASA suit subcontractor from 1962 and won the 1965 Apollo suit competition outright. https://www.mentalfloss.com/science/space/how-playtex-helped-win-space-race",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "An Italian man nearly drowned in this gear in 2013, when more than a liter of water leaked into his helmet.",
+     "verdict": "ok",
+     "evidence": "NASA estimates 1.5 liters of water in Luca Parmitano's helmet on the July 2013 spacewalk, covering his ears, eyes and nose; a separate CBS report describes a 'very real prospect of drowning' (https://www.cbsnews.com/network/news/space/home/spacenews/files/eva_mishap_report.html). https://www.nasa.gov/history/10-years-ago-eva-23-how-a-high-visibility-close-call-cut-short-a-spacewalk/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Fans gave more than $700,000 on Kickstarter in 2015 to help the Smithsonian preserve Neil Armstrong's version of this gear.",
+     "verdict": "ok",
+     "evidence": "The Smithsonian's 30-day Kickstarter, begun July 20, 2015, raised $719,779 from nearly 9,500 people to conserve Neil Armstrong's Apollo 11 suit; passing the $700,000 stretch goal also covered Alan Shepard's suit. https://www.space.com/30339-smithsonian-reboot-the-spacesuit-kickstarter.html",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Fans gave more than $700,000 on Kickstarter in 2015 to help the Smithsonian preserve a famous example of this gear, whose rubber parts were breaking down with age.",
+     "verdict": "ok",
+     "evidence": "Smithsonian Magazine says the 'Reboot the Suit' Kickstarter for Neil Armstrong's suit raised $719,779 from 9,477 donors, and that the suit's rubber lining is increasingly brittle and gives off hydrochloric gas as it ages. Space.com confirms the $719,779 total for a 30-day campaign that began July 20, 2015 (https://www.space.com/30339-smithsonian-reboot-the-spacesuit-kickstarter.html). https://www.smithsonianmag.com/smithsonian-institution/latest-kickstarter-preserve-neil-armstrong-spacesuit-180970316/",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
@@ -32465,6 +34339,54 @@
     }
    ]
   },
+  "sweat": {
+   "id": "sweat",
+   "answer": "Sweat",
+   "checks": [
+    {
+     "position": 1,
+     "text": "In ancient Rome, this was scraped off athletes and gladiators and sold as a medicine.",
+     "verdict": "loose",
+     "evidence": "A 2024 review finds that athletes' scrapings were sold as medicine, mostly from Greek gymnasiums, but no ancient evidence for gladiators. https://earlham.edu/wp-content/uploads/2024/08/Gladiator-Sweat-Paule-2024.pdf",
+     "problem": "The gladiator part is a modern legend, and Pliny describes the trade as a Greek one, not a Roman one.",
+     "fix": "In the ancient Greek world, this was scraped off athletes, along with oil and dust, and sold as a medicine.",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The gene that gives some people dry earwax also leaves this body fluid with almost no smell.",
+     "verdict": "ok",
+     "evidence": "In people with dry earwax the ABCC11 gene is non-functional, which greatly reduces the smell. https://www.the-scientist.com/how-are-earwax-and-body-odor-linked-72476",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The human body has two to four million glands that make this fluid, and they are packed most tightly on the palms and soles.",
+     "verdict": "ok",
+     "evidence": "People have about 2 to 4 million eccrine glands, packed most densely on the palms and soles. https://my.clevelandclinic.org/health/body/eccrine-glands",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This salty fluid cools your skin on a hot day or during a hard workout.",
+     "verdict": "ok",
+     "evidence": "It is mostly water and electrolytes, including sodium and chloride, and cools the body in warm conditions or during exertion. https://my.clevelandclinic.org/health/body/eccrine-glands",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Lie detector tests check for tiny amounts of this fluid on the fingers, because stress brings it out.",
+     "verdict": "ok",
+     "evidence": "Polygraphs measure electrodermal activity with electrodes on the palm or fingers; skin conductance depends largely on the sweat-producing eccrine glands, which respond to arousal. https://www.comsol.com/blogs/the-science-behind-lie-detector-tests",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "sydney-opera-house": {
    "id": "sydney-opera-house",
    "answer": "Sydney Opera House",
@@ -33679,6 +35601,54 @@
     }
    ]
   },
+  "the-flintstones": {
+   "id": "the-flintstones",
+   "answer": "The Flintstones",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The main characters of this family show used to sell Winston cigarettes in its commercials.",
+     "verdict": "ok",
+     "evidence": "The first two seasons were co-sponsored by Winston cigarettes and the characters appeared in several Winston commercials. https://en.wikipedia.org/wiki/The_Flintstones",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This show held the record for the longest-running prime-time cartoon until The Simpsons passed it in 1997.",
+     "verdict": "ok",
+     "evidence": "February 8, 1997 report: The Simpsons was about to break this show's record as the longest-running prime-time animated show with episode 167. https://www.spokesman.com/stories/1997/feb/08/whoa-dude-bart-homer-near-milestone/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Children's vitamins shaped like this show's characters went on sale in 1968, but one of the main characters was left out until the 1990s.",
+     "verdict": "ok",
+     "evidence": "The vitamins date from 1968; Betty was left out until December 1995. https://www.mentalfloss.com/article/26157/brief-history-flintstones-vitamins",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This cartoon follows a prehistoric family in the town of Bedrock, where the father shouts \"Yabba dabba doo!\"",
+     "verdict": "ok",
+     "evidence": "Set in the Stone Age town of Bedrock; Fred's catchphrase is 'Yabba Dabba Doo!'. https://en.wikipedia.org/wiki/The_Flintstones",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Jackie Gleason considered suing over this show, because it was so much like his own sitcom, The Honeymooners.",
+     "verdict": "loose",
+     "evidence": "Reports that Corden said Gleason wanted to pursue a lawsuit, and that lawyers told Gleason he could probably get the show pulled, but he decided against it. https://metv.com/stories/jackie-gleason-nearly-sued-hanna-barbera-over-the-flintstones",
+     "problem": "The story is secondhand: it rests on a fan site and the recollection of Gleason's friend Henry Corden, with no direct quote from Gleason or legal filing. The clue states it as plain fact.",
+     "fix": "Jackie Gleason is said to have considered suing over this show, because it was so much like his own sitcom, The Honeymooners.",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "the-godfather": {
    "id": "the-godfather",
    "answer": "The Godfather",
@@ -34529,6 +36499,44 @@
     }
    ]
   },
+  "the-shining": {
+   "id": "the-shining",
+   "answer": "The Shining",
+   "checks": [
+    {
+     "position": 1,
+     "text": "For foreign versions of this film, the director had a stack of typed pages remade with a different saying in each language.",
+     "verdict": "ok",
+     "evidence": "At Kubrick's request the typed phrase changes in foreign versions, with different sayings in German, Spanish and Italian. https://www.mentalfloss.com/entertainment/movies/25-things-you-might-not-know-about-shining",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The author of the original novel disliked this film so much that he wrote his own TV version of the story in 1997.",
+     "verdict": "ok",
+     "evidence": "King disliked the film and wrote the teleplay for the 1997 miniseries as his own adaptation. https://www.slashfilm.com/2336163/stephen-king-90s-horror-series-the-shining-answer-movie-disliked/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "A room number was changed for this film, because the hotel shown in it worried that guests would refuse to stay in the real room.",
+     "verdict": "ok",
+     "evidence": "Timberline Lodge, the hotel's exterior, asked for 217 to become 237 so guests would not avoid the real room 217. https://www.mentalfloss.com/entertainment/movies/25-things-you-might-not-know-about-shining",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "In this film, Jack Nicholson chops through a bathroom door with an ax and shouts \"Here's Johnny!\"",
+     "verdict": "ok",
+     "evidence": "Nicholson improvised \"Here's Johnny!\" while breaking down a bathroom door with an ax. https://www.mentalfloss.com/entertainment/movies/25-things-you-might-not-know-about-shining",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "the-silence-of-the-lambs": {
    "id": "the-silence-of-the-lambs",
    "answer": "The Silence of the Lambs",
@@ -35101,6 +37109,44 @@
      "verdict": "ok",
      "evidence": "The poster hung 'on the wall of Fox Mulder's office' and 'on Mulder's wall for the first three seasons'; David Duchovny and Gillian Anderson play Mulder and Scully. The series premiered in 1993. https://supercluster.com/editorial/the-bizarre-tale-of-the-classic-x-files-i-want-to-believe-poster",
      "checkedOn": "2026-11-29",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "theremin": {
+   "id": "theremin",
+   "answer": "Theremin",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The inventor of this instrument also built a listening device that spied on the American ambassador in Moscow for seven years.",
+     "verdict": "ok",
+     "evidence": "The inventor's bug, The Thing, hung for seven years in the US ambassador's Moscow office, from 1945 to 1952. https://en.wikipedia.org/wiki/Leon_Theremin",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "The inventor of this instrument showed it to Lenin in the 1920s, and Lenin tried playing it himself.",
+     "verdict": "ok",
+     "evidence": "The inventor recalled taking it to Lenin's Kremlin office, where Lenin finished playing Glinka's \"Skylark\" by himself. The page gives no date, but Lenin died in 1924 and the instrument dates from about 1920. https://theappendix.net/posts/2013/09/when-lenin-played-the-theremin",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "This instrument's eerie wail helped set the mood in the 1951 science fiction film The Day the Earth Stood Still.",
+     "verdict": "ok",
+     "evidence": "Its sound \"gave The Day The Earth Stood Still score its signature creepiness\". https://www.wrti.org/post/story-behind-really-creepy-sound-film-score-day-earth-stood-still",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This electronic instrument is played without being touched, by moving your hands near two metal antennas.",
+     "verdict": "ok",
+     "evidence": "Played by moving the hands near two antennas, one for pitch and one for volume, without touching it. https://www.wrti.org/post/story-behind-really-creepy-sound-film-score-day-earth-stood-still",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
@@ -35805,6 +37851,44 @@
     }
    ]
   },
+  "top-gun": {
+   "id": "top-gun",
+   "answer": "Top Gun",
+   "checks": [
+    {
+     "position": 1,
+     "text": "Sales of Ray-Ban's Aviator sunglasses jumped by about 40 percent after this film came out.",
+     "verdict": "ok",
+     "evidence": "When the film opened in 1986, \"sales of aviators increased by 40 percent\". https://www.grailed.com/drycleanonly/aviator-sunglasses-top-gun-history",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This film's director wrote a $25,000 check on the spot to get an aircraft carrier to turn around, because he wanted better light.",
+     "verdict": "ok",
+     "evidence": "Tony Scott wrote a $25,000 check so the carrier would return to its earlier course and he could film jets backlit by the sun; also told by AOL (https://www.aol.com/articles/top-gun-director-tony-scott-161541240.html). https://theaviationist.com/2012/08/20/tony-scott",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "The Navy set up recruiting tables outside some theaters that were showing this film.",
+     "verdict": "ok",
+     "evidence": "Time reported Navy \"recruiting exhibits outside cinemas\" playing the film in cities such as Los Angeles and Detroit; AFI also notes recruiter booths at select theaters (https://catalog.afi.com/Film/57496-TOP-GUN). https://content.time.com/time/subscriber/article/0,33009,962933-1,00.html",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "In this 1986 film, Tom Cruise plays a hotshot fighter pilot called Maverick.",
+     "verdict": "ok",
+     "evidence": "Released May 16, 1986, with Tom Cruise as naval pilot Pete \"Maverick\" Mitchell. https://catalog.afi.com/Film/57496-TOP-GUN",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
   "tornado": {
    "id": "tornado",
    "answer": "Tornado",
@@ -36197,6 +38281,44 @@
      "verdict": "ok",
      "evidence": "Wikipedia: 'The term tsunami is a borrowing from the Japanese tsunami, meaning harbour wave'; it covers the 2004 Indian Ocean and 2011 Tōhoku tsunamis. https://en.wikipedia.org/wiki/Tsunami",
      "checkedOn": "2026-11-08",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "tug-of-war": {
+   "id": "tug-of-war",
+   "answer": "Tug of War",
+   "checks": [
+    {
+     "position": 1,
+     "text": "The American team quit this event at the 1908 Olympics, complaining that the Liverpool police team wore illegal boots.",
+     "verdict": "ok",
+     "evidence": "Liverpool won the first pull easily, the Americans protested the police team's service boots, the protest was dismissed and the Americans withdrew. https://en.wikipedia.org/wiki/Tug_of_war_at_the_1908_Summer_Olympics",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "A yearly festival in Okinawa holds a giant version of this contest, with equipment that weighs about 40 tons.",
+     "verdict": "ok",
+     "evidence": "The annual Naha event in Okinawa uses a rope that weighs over 40 metric tons. https://en.wikipedia.org/wiki/Naha_Tug-of-war",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "In Squid Game, players compete in this contest on high platforms, and the losing team is dragged over the edge.",
+     "verdict": "ok",
+     "evidence": "Two teams face off on towering platforms and pull until their opponents fall off. https://www.netflix.com/tudum/articles/squid-game-games-explained?inapp=true",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "In this contest, two teams pull on opposite ends of a rope.",
+     "verdict": "ok",
+     "evidence": "Two teams compete by pulling on opposite ends of a rope. https://en.wikipedia.org/wiki/Tug_of_war",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
@@ -38150,6 +40272,44 @@
      "verdict": "ok",
      "evidence": "The Cambridge Computer Lab's own account says the camera was set up in 1991 on the Trojan Room coffee pot so researchers elsewhere in the building could check it from their desks and avoid fruitless trips. https://www.cl.cam.ac.uk/coffee/qsf/coffee.html Guinness World Records lists this Trojan Room camera under 'First webcam' (on the web from November 1993). https://www.guinnessworldrecords.com/world-records/114885-first-webcam",
      "checkedOn": "2026-12-22",
+     "checker": "claude-code-subagent"
+    }
+   ]
+  },
+  "weird-al-yankovic": {
+   "id": "weird-al-yankovic",
+   "answer": "\"Weird Al\" Yankovic",
+   "checks": [
+    {
+     "position": 1,
+     "text": "This musician recorded his first single in a college bathroom, because he liked the echo.",
+     "verdict": "ok",
+     "evidence": "\"My Bologna\" was recorded in 1979 in a restroom across from the campus radio station, using the room's echo; it became a Capitol single (https://en.wikipedia.org/wiki/My_Bologna). https://en.wikipedia.org/wiki/Al_Yankovic",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 2,
+     "text": "This musician finished high school at 16 as the valedictorian, and then studied architecture.",
+     "verdict": "ok",
+     "evidence": "Valedictorian at Lynwood High School, graduated at 16, then earned a degree in architecture. https://www.todayifoundout.com/index.php/2011/02/weird-al-yankovic-was-the-valedictorian-of-his-class-in-high-school/",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 3,
+     "text": "Prince turned down every request this musician made, but Michael Jackson said yes to him twice.",
+     "verdict": "ok",
+     "evidence": "Prince repeatedly refused; Jackson allowed \"Eat It\" and \"Fat\" (he declined a third idea, which does not contradict the clue). https://en.wikipedia.org/wiki/Al_Yankovic",
+     "checkedOn": "2026-12-25",
+     "checker": "claude-code-subagent"
+    },
+    {
+     "position": 4,
+     "text": "This accordion-playing singer turned \"Beat It\" into \"Eat It\" and \"Gangsta's Paradise\" into \"Amish Paradise.\"",
+     "verdict": "ok",
+     "evidence": "Accordion player who parodied \"Beat It\" as \"Eat It\" and \"Gangsta's Paradise\" as \"Amish Paradise\". https://en.wikipedia.org/wiki/Al_Yankovic",
+     "checkedOn": "2026-12-25",
      "checker": "claude-code-subagent"
     }
    ]
